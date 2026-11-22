@@ -1,0 +1,220 @@
+=== Xybwa's_Quest.gmk ===
+resource tree at 1759320, 12 root nodes, ends 1766907 of 1766907
+  Sprites
+    Maps  [group, 3]
+      Abraknyr_MAP_SPR
+      TitleMAP001SPR
+      PlainsColorMAP
+    3DTextures  [group, 2]
+      Shadows and Lights  [group, 5]
+        SquareLight001TEX
+        LightShadow001TEX
+        DarkShadow001TEX
+        SquareShadow001TEX
+        CharacterShadow001TEX
+      Terrain and Objects  [group, 5]
+        SolidTEX001
+        SpriteTEX001
+        SpriteTEX002
+        TESTTEX
+        DistantMountainsTEX001
+    2DRepresentation  [group, 6]
+      BoundarySpr16x16
+      CharacterSprites  [group, 5]
+        CharacterSpr3x3
+        CharacterSpr4x4
+        CharacterSpr6x6
+        CharacterSpr8x8
+        CharacterSpr10x10
+      GreyLightSPR001
+      FencePostSPR
+      FenceBeamSPR
+      WildflowerPatchSPR
+    HUD  [group, 6]
+      QuestSPR
+      MapSPR001
+      XybwaMarkerSPR
+      XybwaArrowSPR
+      XYBWATitleSPR
+      TitleOptionSPR
+    TerrainMapSPR
+    RoomControllerSPR
+    TerrainBoundarySPR
+    PineTreeSPR
+    DoorSPR
+    GrassSPR
+    DistantMountainsSPR
+    InnSPR
+    CaveExitSPR
+  Sounds
+    XybwaTitleTheme_WAV
+  Backgrounds
+    Block800x600
+    Abraknyr_Buffered_MAP
+  Paths
+  Scripts
+    d3d_height_check
+    d3d_height_check_max_x
+    Drawing_Scripts  [group, 5]
+      draw_text_lighted
+      d3d_lighting
+      d3d_camera_settings
+      d3d_camera_limits
+      make_color_rgb_limit
+    HeightGrids  [group, 2]
+      initialize_height_marker
+      Height_Grid_Flat
+    Math  [group, 5]
+      odd_even
+      Snap
+      variable_loop
+      variable_loop_subtract_limit
+      variable_set_limit
+    Modelling_Scripts  [group, 5]
+      Human Body Parts and Such  [group, 1]
+        physical_character_specs
+      General Modelling Scripts  [group, 4]
+        Cel Shading  [group, 3]
+          d3d_model_define_CS_center
+          Extension  [group, 1]
+            d3d_model_add_CS_point
+          d3d_model_reset_CS_center
+        d3d_model_vertex_normal_texture_color_cel_shaded
+        d3d_model_vertex_normal_texture_color_cel_shaded_brightened
+        d3d_model_vertex_normal_texture_color_cel_shaded_mirrored
+      Xybwa  [group, 15]
+        d3d_model_define_XybwaParts
+        d3d_model_draw_XybwaPose
+        Parts  [group, 10]
+          HeadSCR
+          NeckSCR
+          TorsoSCR
+          PelvisSCR
+          UpperArmsSCR
+          ForearmsSCR
+          HandsSCR
+          ThighsSCR
+          ForelegsSCR
+          FeetSCR
+        Poses  [group, 0]
+        d3d_transform_x
+        d3d_transform_all
+        d3d_transform_y
+        d3d_transform_z
+        d3d_transform_locate
+        XybwaBreathingSwaySCR
+        BlinkTEXSCR
+        XybwaWalkingSCR
+        XybwaStandingSCR
+        XybwaRunningSCR
+        d3d_smooth_direction
+      SceneryModels  [group, 12]
+        d3d_model_fence_post
+        d3d_model_grass
+        d3d_model_distant_mountains
+        d3d_model_door
+        d3d_model_short_bush
+        d3d_model_short_bush_2
+        d3d_model_short_bush_3
+        d3d_model_pine_layer
+        d3d_model_tall_cone
+        d3d_model_fence_beam
+        ModelColors  [group, 4]
+          d3d_model_door_color
+          d3d_model_doorknob_color
+          d3d_model_door_frame_color
+          d3d_model_fence_color
+        ModelRotations  [group, 1]
+          d3d_model_pine_tree_rotations
+      d3d_transform_add_rotation
+    Notes  [group, 6]
+      Animations
+      Event_Order
+      Characters_Creatures_and_Such
+      Story
+      Bomb_Generator
+      Places
+    SuperSound  [group, 10]
+      SS_Init
+      SS_LoadSound
+      SS_PlaySound
+      SS_LoopSound
+      SS_StopSound
+      SS_SetSoundFreq
+      SS_SetSoundPan
+      SS_SetSoundVol
+      SS_FreeSound
+      Advanced  [group, 12]
+        SS_IsSoundPlaying
+        SS_IsSoundLooping
+        SS_GetSoundVol
+        SS_GetSoundPan
+        SS_GetSoundFreq
+        SS_GetSoundPosition
+        SS_GetSoundLength
+        SS_SetSoundPosition
+        SS_IsHandleValid
+        SS_IsSoundPaused
+        SS_PauseSound
+        SS_ResumeSound
+    Image_Mapping  [group, 6]
+      TerrainSquareGenerate
+      RoomImageMap
+      ImageMap
+      ImageMappedObjectsSCR
+      PlacedObjectsSCR
+      Jodyeil_Cave_Settings
+    PlayMusicSCR
+    Object_Collision_Scripts  [group, 2]
+      collision_door
+      sidestep_boundary
+  Fonts
+    Arial20
+    Arial10
+  Time Lines
+  Objects
+    Maps  [group, 4]
+      Abraknyr_MAPPER
+      PlainsNODE
+      TitleMAP001OBJ
+      Map001OBJ
+    HudOBJ
+    TerrainOBJParent
+    TerrainBoundaryOBJ
+    BasicBoundaryParent
+    RoomController
+    Characters  [group, 3]
+      CharacterBoundaryParent
+      EnemyBoundaryParent
+      XybwaAndDin  [group, 2]
+        Xybwa
+        Din
+    CameraParent
+    GreyLightOBJ001
+    DEVTemp  [group, 1]
+      ColorPickerOBJ
+    FencePostOBJ
+    GrassOBJ
+    DistantMountains
+    DoorOBJ
+    PineTreeOBJ
+    InnOBJ
+    PineTree2OBJ
+    WildflowerPatchOBJ
+    WildflowerBushOBJ
+    WildflowerPatch2OBJ
+    WildflowerBush2OBJ
+    WildflowerPatch3OBJ
+    WildflowerBush3OBJ
+    FenceBeamOBJ
+    selfdestructorOBJ
+    CaveExitOBJ
+  Rooms
+    Xybwa  [group, 2]
+      Abraknyr_MAP
+      Xybwa_Title_Screen
+    DEVTemp  [group, 1]
+      XybwaPosingRoom
+  Game Information
+  Global Game Settings
+  Extension Packages

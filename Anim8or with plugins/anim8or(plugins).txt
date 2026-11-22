@@ -1,0 +1,46 @@
+***How to properly set up anim8or directories for anim8or v0.95c or higher***
+
+1) If you run anim8or with in a compress folder you will need to unzip /extract anim8or from the zip folder.
+2) Goto the uncompressed folder that contains the anim8or.exe.
+3) Right click inside a blank space inside the folder workspace and select the option New > Folder.
+(step 4) Name the folder as PROJECTS.
+4a) Create new folder named TEXTURE.
+4b) Create new folder named IMPORT.
+4c) Create new folder named IMAGES.
+4d) Create new folder named SCRIPTS.
+4e) Create new folder inside the SCRIPTS folder named Materials.
+5) Now run anim8or v0.95c.
+6) Goto the command menu File > Configure ....
+7) Assign all the directories to the folders you created in (step 4) by pressing the ... button at the end of each row.
+8) Press the ok button then close anim8or.
+9) Next time you run anim8or these folders will be automatically checked first by anim8or each time a project is opened.
+
+***Installing A8S script plugins in to anim8or v0.95 or higher***
+1) Goto the command menu File > Configure ... and enable PRELOAD SCRIPTS then close anim8or.
+2) Place all the anim8or scripts you downloaded into the SCRIPTS folder that you assigned anim8or to search for in the configure menu.
+3) If you have anim8or running in the background the new scripts will not be used until anim8or is closed and restarted.
+3a) Be aware that a console should appear when anim8or runs this is actually normal.
+4) Here is how to find the plugins when using anim8or there are 4 main types of script: "Parametric" ,"Export ,"Command","Material/Basic".
+
+///Parameteric/Shapes///
+
+Parameteric scripts are premodeled shape's that have alterable parameters when doubled clicked ,Parameteric/Shapes have there very own
+button which will display in  OBJECT MODE side tool pallet.
+
+///Export script///
+
+Export scripts can export material and 3d data to new txt based formats ,To export the current active object in anim8or
+goto the command menu object > export then select the new format from the FILE TYPES list within the save menu.
+
+///Command script///
+Command scripts can do various tasks when modeling such as point manipulation.
+To use a Command script goto the command menu scripts > ... the command should be visible with in the drop down menu.
+
+///Material / Basic scripts///
+These scripts do small tasks that don't install when anim8or is run such as create predefined materials or add premodeled mesh's or primitives.
+To use import a material script or run a basic script.
+""note: Only material and basic scripts use both a8s or txt extension""
+Goto the command menu Scripts > run script then in the FILE TYPES list select Text or Anim8or script (*.txt,*.a8s)
+its a good idea to keep these scripts in a separate folder as the other scripts because they don't load when anim8or is run.
+
+anim8or plugin directorie's guide written by Bob_I_Ts

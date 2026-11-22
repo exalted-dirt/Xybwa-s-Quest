@@ -1,0 +1,341 @@
+/* L shape version 2 by R.Watson */
+#plugin("object", "mesh", "L shape");
+#parameter("length h", float, 50, 1, 9999,scale,scale_x);
+#parameter("length v", float, 50, 1, 9999,scale,scale_z);
+#parameter("depth", float, 25, 1, 9999,scale_y);
+#parameter("width h", float, 25, 1, 9999,scale,scale_y);
+#parameter("width v", float, 25, 1, 9999,scale,scale_y);
+#return($lshape);
+#button(24, 24, 2, 0x0000000000, 0x0000000000, 0x0000000000, 0x00001ff800, 0x0000100800, 0x0000100800, 0x0000100800, 0x0000100800, 0x0000100800, 0x0000100800, 0x0000100ff0, 0x0000101010, 0x0000102010, 0x0000104010, 0x0000108010, 0x0000110010, 0x0000120010, 0x0000140010, 0x0000180010, 0x00001fffe0, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000);
+
+shape $lshape;
+float $x,$y,$z,$lx,$lz;
+float $u,$v,$lu,$lv;
+int $index[12],$i,$j;
+point3 $p;
+
+$x = parameter("length h");
+$z = parameter("length v");
+$y = parameter("depth");
+$lx = parameter("width h");
+$lz = parameter("width v");
+
+$lx = $x - ($x - $lx);
+$lz = $z - ($z - $lz);
+
+$lshape.Open();
+
+$p.x = 0;
+$p.y = 0;
+$p.z = 0;
+$index[0] = $lshape.AddPoint($p);
+$p.y = -$y;
+$index[1] = $lshape.AddPoint($p);
+
+$p.y = 0;
+$p.z = -$z;
+$index[2] = $lshape.AddPoint($p);
+$p.y = -$y;
+$index[3] = $lshape.AddPoint($p);
+
+$p.x = $lx;
+$p.y = 0;
+$index[4] = $lshape.AddPoint($p);
+$p.y = -$y;
+$index[5] = $lshape.AddPoint($p);
+
+$p.y = 0;
+$p.z = -$lz;
+$index[6] = $lshape.AddPoint($p);
+$p.y = -$y;
+$index[7] = $lshape.AddPoint($p);
+
+$p.x = $x;
+$p.y = 0;
+$p.z = -$lz;
+$index[8] = $lshape.AddPoint($p);
+$p.y = -$y;
+$index[9] = $lshape.AddPoint($p);
+
+$p.x = $x;
+$p.y = 0;
+$p.z = 0;
+$index[10] = $lshape.AddPoint($p);
+$p.y = -$y;
+$index[11] = $lshape.AddPoint($p);
+
+if ( $z >= $lz && $x >= $lx ) {
+$u = $lx / $x;
+$v = $lz / $z;
+/*top*/
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[0]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[2]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,1)));
+$lshape.VertexN($index[4]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,$v)));
+$lshape.VertexN($index[6]);
+$lshape.CloseFace();
+
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[0]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,$v)));
+$lshape.VertexN($index[6]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,$v)));
+$lshape.VertexN($index[8]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[10]);
+$lshape.CloseFace();
+
+/*bottem*/
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[1]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,1 - $v)));
+$lshape.VertexN($index[7]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,0)));
+$lshape.VertexN($index[5]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[3]);
+$lshape.CloseFace();
+
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[1]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[11]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1 - $v)));
+$lshape.VertexN($index[9]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,1 - $v)));
+$lshape.VertexN($index[7]);
+$lshape.CloseFace();
+}
+
+if ( $z < $lz && $x < $lx ) {
+$u = $x / $lx;
+$v = $z / $lz;
+/*top*/
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[0]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,$v)));
+$lshape.VertexN($index[2]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,1)));
+$lshape.VertexN($index[8]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[6]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,$v)));
+$lshape.VertexN($index[4]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,0)));
+$lshape.VertexN($index[10]);
+$lshape.CloseFace();
+/*bottem*/
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[1]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,1)));
+$lshape.VertexN($index[11]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1 - $v)));
+$lshape.VertexN($index[5]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[7]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,0)));
+$lshape.VertexN($index[9]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1 - $v)));
+$lshape.VertexN($index[3]);
+$lshape.CloseFace();
+/*chunk*/
+
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[1]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[3]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[2]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[0]);
+$lshape.CloseFace();
+
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[3]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[9]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[8]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[2]);
+$lshape.CloseFace();
+
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[9]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[7]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[6]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[8]);
+$lshape.CloseFace();
+
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[7]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[5]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[4]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[6]);
+$lshape.CloseFace();
+
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[5]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[11]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[10]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[4]);
+$lshape.CloseFace();
+
+}
+
+if ( $z <= $lz && $x > $lx) {
+
+$u = $lx / $x;
+$v = $z / $lz;
+
+/*top*/
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[0]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,$v)));
+$lshape.VertexN($index[2]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,$v)));
+$lshape.VertexN($index[4]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[10]);
+$lshape.CloseFace();
+
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,$v)));
+$lshape.VertexN($index[4]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,1)));
+$lshape.VertexN($index[6]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[8]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[10]);
+$lshape.CloseFace();
+
+/*bottem*/
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[1]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[11]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,1 - $v)));
+$lshape.VertexN($index[5]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1 - $v)));
+$lshape.VertexN($index[3]);
+$lshape.CloseFace();
+
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,1 - $v)));
+$lshape.VertexN($index[5]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[11]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[9]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,0)));
+$lshape.VertexN($index[7]);
+$lshape.CloseFace();
+}
+
+if ( $x <= $lx && $z > $lz) {
+
+$u = $x / $lx;
+$v = $lz / $z;
+
+/*top*/
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[0]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[2]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,$v)));
+$lshape.VertexN($index[8]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,0)));
+$lshape.VertexN($index[10]);
+$lshape.CloseFace();
+
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[2]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[4]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,$v)));
+$lshape.VertexN($index[6]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,$v)));
+$lshape.VertexN($index[8]);
+$lshape.CloseFace();
+
+/*bottem*/
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[1]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,1)));
+$lshape.VertexN($index[11]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,1 - $v)));
+$lshape.VertexN($index[9]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[3]);
+$lshape.CloseFace();
+
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[3]);
+$lshape.TexCoordN($lshape.AddTexCoord(($u,1 - $v)));
+$lshape.VertexN($index[9]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1 - $v)));
+$lshape.VertexN($index[7]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[5]);
+$lshape.CloseFace();
+}
+
+if ( $z >= $lz ||  $x >= $lx ) {
+$j = 3;
+for $i = 0 to 4 do {
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[$j - 2]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[$j]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[$j - 1]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[$j - 3]);
+$lshape.CloseFace();
+$j = $j + 2;
+}
+}
+
+$lshape.OpenFace(0,4);
+$lshape.TexCoordN($lshape.AddTexCoord((0,0)));
+$lshape.VertexN($index[11]);
+$lshape.TexCoordN($lshape.AddTexCoord((0,1)));
+$lshape.VertexN($index[1]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,1)));
+$lshape.VertexN($index[0]);
+$lshape.TexCoordN($lshape.AddTexCoord((1,0)));
+$lshape.VertexN($index[10]);
+$lshape.CloseFace();
+
+$lshape.Close();

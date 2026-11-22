@@ -1,0 +1,202 @@
+// File: test_material_properties_1.a8s
+//
+// material properties tests.
+
+#command("object");
+
+void $PrintColor(file $c, string $name, string $name2, point3 $color, float $factor)
+{
+    $c.print("    %s(%4.2f, %4.2f, %4.2f) %s = %4.2f\n",
+             $name, $color.x, $color.y, $color.z, $name2, $factor);
+} // $PrintColor
+
+void $PrintTexture(file $c, int $kind, string $name, material $mat, int $BackSide)
+{
+    texture $tex;
+    int $mode, $amode, $percent;
+
+	if ($BackSide) {
+        $tex = $mat.GetTexture_back($kind);
+    } else {
+        $tex = $mat.GetTexture($kind);
+    }
+    if ($tex != NULL) {
+        $c.print("    %s Texture \"%s\":\n", $name, $tex.name);
+        if ($tex.CubeMap) {
+            $c.print("        Cube Map\n");
+			$c.print("            +X File: \"%s\"\n", $tex.GetCubeMapFileName(FACE_POS_X));
+			$c.print("            -X File: \"%s\"\n", $tex.GetCubeMapFileName(FACE_NEG_X));
+			$c.print("            +Y File: \"%s\"\n", $tex.GetCubeMapFileName(FACE_POS_Y));
+			$c.print("            -Y File: \"%s\"\n", $tex.GetCubeMapFileName(FACE_NEG_Y));
+			$c.print("            +Z File: \"%s\"\n", $tex.GetCubeMapFileName(FACE_POS_Z));
+			$c.print("            -Z File: \"%s\"\n", $tex.GetCubeMapFileName(FACE_NEG_Z));
+        } else {
+            $c.print("        File: \"%s\"\n", $tex.GetFileName());
+        }
+        if ($tex.InvertImage)
+            $c.print("        Inverted Image\n");
+	    if ($BackSide) {
+            $percent = $mat.GetPercent_back($kind);
+            $mode = $mat.GetBlendMode_back($kind);
+            $amode = $mat.GetAlphaMode_back($kind);
+        } else {
+            $percent = $mat.GetPercent($kind);
+            $mode = $mat.GetBlendMode($kind);
+            $amode = $mat.GetAlphaMode($kind);
+        }
+        if ($percent != 100)
+            $c.print("        Percent = %d\n", $percent);        $mode = $mat.GetBlendMode($kind);
+        if ($mode == BLEND_MODE_DECAL) {
+            $c.print("        blend mode = DECAL\n");
+        } else if ($mode == BLEND_MODE_DARKEN) {
+            $c.print("        blend mode = DARKEN\n");
+        } else if ($mode == BLEND_MODE_LIGHTEN) {
+            $c.print("        blend mode = LIGHTEN\n");
+        } else {
+            $c.print("        blend mode = *** ERROR ***\n");
+		}
+        if ($amode == ALPHA_MODE_NONE) {
+            $c.print("        alpha mode = NONE\n");
+        } else if ($amode == ALPHA_MODE_LAYER) {
+            $c.print("        alpha mode = LAYER\n");
+        } else if ($amode == ALPHA_MODE_FINAL) {
+            $c.print("        alpha mode = FINAL\n");
+        } else {
+            $c.print("        alpha mode = *** ERROR ***\n");
+		}
+    }
+} // $PrintTexture
+
+void $PrintAttribute(file $c, attribute $att)
+{
+    int $kind;
+    point3 $p;
+    quaternion $q;
+
+    $c.print("\"%s\": ", $att.GetName());
+    $kind = $att.GetKind();
+    if ($kind == ATTRIB_BOOL) {
+        if ($att.GetBoolValue() != 0) {
+			$c.print("$s", "true");
+        } else {
+			$c.print("$s", "false");
+        }
+    } else if ($kind == ATTRIB_INT) {
+        $c.print("%d", $att.GetIntValue());
+    } else if ($kind == ATTRIB_INT) {
+        $c.print("%d", $att.GetIntValue());
+    } else if ($kind == ATTRIB_FLOAT) {
+        $c.print("%8.5g", $att.GetFloatValue());
+    } else if ($kind == ATTRIB_POINT3) {
+        $p = $att.GetPoint3Value();
+        $c.print("(%6.3f, $6.3f, %6.3f)", $p.x, $p.y, $p.z);
+    } else if ($kind == ATTRIB_QUATERNION) {
+        $q = $att.GetQuaternionValue();
+        $c.print("(%6.3f, $6.3f, %6.3f, %6.3f)", $q.x, $q.y, $q.z, $q.w);
+    } else if ($kind == ATTRIB_STRING) {
+        $c.print("\"%s\"", $att.GetStringValue());
+    } else {
+        $c.print("*** unknown kind ***");
+    }
+    $c.print("\n");
+} // $PrintAttribute
+
+void $PrintMaterialProperties(file $c, material $mat)
+{
+    point3 $color;
+    int $numAttrs, $i;
+	attribute $att;
+
+    $c.print("Material \"%s\":\n", $mat.name);
+    if ($mat.TwoSided)
+        $c.print("  ++++++++++++++++++++++++++++++++ Front Surface ++++++++++++++++++++++++++++++++:\n");
+    if ($mat.LockAmbientDiffuse) {
+        $c.print("    Locked Ambient/Diffuse\n");
+    } else {
+        $PrintColor($c, "Ambient ","Ka", $mat.ambient, $mat.Ka);
+    }
+    $PrintColor($c, "Diffuse ", "Kd", $mat.diffuse, $mat.Kd);
+    $PrintColor($c, "Specular", "Ks", $mat.specular, $mat.Ka);
+    $PrintColor($c, "Emissive", "Ke", $mat.emissive, $mat.Ke);
+    $c.print("    alpha = %4.2f, roughness = %4.2f, brilliance = %4.2f\n",
+             $mat.alpha, $mat.roughness, $mat.brilliance);
+    $PrintTexture($c, TEXTURE_AMBIENT, "Ambient", $mat, 0);
+    $PrintTexture($c, TEXTURE_DIFFUSE, "Diffuse", $mat, 0);
+    $PrintTexture($c, TEXTURE_SPECULAR, "Specular", $mat, 0);
+    $PrintTexture($c, TEXTURE_EMISSIVE, "Emissive", $mat, 0);
+    $PrintTexture($c, TEXTURE_TRANSPARENCY, "Transparency", $mat, 0);
+    $PrintTexture($c, TEXTURE_BUMPMAP, "Bumpmap ", $mat, 0);
+    $PrintTexture($c, TEXTURE_ENVIRONMENT, "Environment ", $mat, 0);
+    $PrintTexture($c, TEXTURE_NORMALMAP, "Normal Map ", $mat, 0);
+    if ($mat.TwoSided) {
+        $c.print("  ++++++++++++++++++++++++++++++++ Back Surface ++++++++++++++++++++++++++++++++:\n");
+		if ($mat.LockAmbientDiffuse_back) {
+			$c.print("    Locked Ambient/Diffuse\n");
+		} else {
+			$PrintColor($c, "Ambient ","Ka", $mat.ambient_back, $mat.Ka_back);
+		}
+		$PrintColor($c, "Diffuse ", "Kd", $mat.diffuse_back, $mat.Kd_back);
+		$PrintColor($c, "Specular", "Ks", $mat.specular_back, $mat.Ka_back);
+		$PrintColor($c, "Emissive", "Ke", $mat.emissive_back, $mat.Ke_back);
+		$c.print("    alpha = %4.2f, roughness = %4.2f, brilliance = %4.2f\n",
+				 $mat.alpha_back, $mat.roughness_back, $mat.brilliance_back);
+		$PrintTexture($c, TEXTURE_AMBIENT, "Ambient", $mat, 1);
+		$PrintTexture($c, TEXTURE_DIFFUSE, "Diffuse", $mat, 1);
+		$PrintTexture($c, TEXTURE_SPECULAR, "Specular", $mat, 1);
+		$PrintTexture($c, TEXTURE_EMISSIVE, "Emissive", $mat, 1);
+		$PrintTexture($c, TEXTURE_TRANSPARENCY, "Transparency", $mat, 1);
+		$PrintTexture($c, TEXTURE_BUMPMAP, "Bumpmap ", $mat, 1);
+		$PrintTexture($c, TEXTURE_ENVIRONMENT, "Environment ", $mat, 1);
+		$PrintTexture($c, TEXTURE_NORMALMAP, "Normal Map ", $mat, 1);
+        $c.print("  ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++:\n");
+    }
+    $numAttrs = $mat.GetNumAttributes();
+    $c.print("    Number Attributes = %d\n", $numAttrs);
+	for ($i = 0; $i < $numAttrs; $i++) {
+        $att = $mat.GetAttribute($i);
+		$c.print("        %2d: ", $i);
+		$PrintAttribute($c, $att);
+    }
+    $c.print("******************************\n");
+} // $PrintMaterialProperties
+
+void $main(void)
+{
+    object $obj;
+	material $mat;
+    file $c;
+    int $i, $j, $numMats, $numObjects;
+
+    $c.open("$console", "w");
+    $c.print("***** begin test_material_properties_1 *****\n");
+
+    $c.print("----- test 1: print all materials and properties in all objects -----\n");
+    $numObjects = project.GetNumObjects();
+    for ($j = 0; $j < $numObjects; $j++) {
+        $obj = project.GetObject($j);
+        $numMats = $obj.GetNumMaterials();
+        if ($numObjects > 1)
+            $c.print("=================================================================\n");
+        $c.print("Object \"%s\" has %d materials.\n", $obj.name, $numMats);
+        for ($i = 0; $i < $numMats; $i++) {
+            $mat = $obj.GetMaterial($i);
+            $PrintMaterialProperties($c, $mat);
+        }
+    }
+    if ($numObjects > 1)
+        $c.print("=================================================================\n");
+    $c.print("----- end test 1 -----\n");
+
+    $c.print("----- test 2: print all materials and properties in project -----\n");
+	$numMats = project.GetNumMaterials();
+	$c.print("Project \"%s\" has %d materials.\n", project.GetName(), $numMats);
+	for ($i = 0; $i < $numMats; $i++) {
+        $mat = project.GetMaterial($i);
+		$PrintMaterialProperties($c, $mat);
+    }
+    $c.print("----- end test 2 -----\n");
+    $c.print("***** end test_material_properties_1 *****\n");
+
+    $c.close();
+} // $main
+

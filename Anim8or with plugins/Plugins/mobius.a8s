@@ -1,0 +1,189 @@
+/*
+  Name: Mobius Strip Primitive Plug-in
+  Copyright: 2006
+  Author: Paul Blythe
+  Date: 27/11/06 11:13
+  Description: Plugin for Anim8or v0.95 that adds a mobius strip primitive
+*/
+#plugin("object", "mesh", "mobius2");
+#parameter("width", float, 0.6, 0.3, 1000.0, scale,scale_x);
+#parameter("height", float, 0.3, 0.15, 500.0, scale,scale_y);
+#parameter("twists", int, 1, 1, 40);
+#parameter("point pairs", int, 40, 40, 800);
+#parameter("mode", int, 0, 0, 4);
+#return($mobius);
+#button(25, 25, 2, 
+  0x0000000000, 0x0000000078, 0x0000000084, 
+  0x0000000102, 0x0000000202, 0x0000000402, 
+  0x0000001804, 0x0000002004, 0x000000c004, 
+  0x0000010008, 0x000007f018, 0x0000084c30, 
+  0x0000104250, 0x0000204190, 0x0000408120, 
+  0x0000408220, 0x0000408c20, 0x000020f020, 
+  0x0000178040, 0x00000c0080, 0x0000020080, 
+  0x0000010080, 0x0000008100, 0x0000004100, 0x0000003e00);
+
+
+shape $mobius;
+float $width;
+float $height;
+int $nTwists;
+int $points;
+int $mode;
+point3 $p;
+point3 $pn;
+point3 $p1;
+
+$width=parameter("width");
+$height=parameter("height");
+$nTwists=parameter("twists");
+$points=parameter("point pairs");
+$mode=parameter("mode");
+
+int $vArray[80];
+int $v;
+int $nv;
+float $a;
+float $b;
+float $xc;
+float $yc;
+float $zc;
+
+$vArray.size = $points*2;
+
+$mobius.Open();
+
+$v=0;
+while ($v<$points*2)
+{
+$a=$v * 2.0 * 3.1415926535897 / (($points*2)-2);
+$b=$v * 3.1415926535897 * $nTwists /(($points*2)-2);
+
+$xc=$width*sin($a);
+$yc=0;
+$zc=$width*cos($a);
+
+if ($mode == 0)
+{
+$p.y=0-$height*cos($b);
+$p.x=$xc + $height*sin($b);
+$p.z=$zc + $height*sin($b);
+
+$vArray[$v]=$mobius.AddPoint($p);
+
+$v=$v+1;
+
+$p.y=$height*cos($b);
+$p.x=$xc - $height*sin($b);
+$p.z=$zc - $height*sin($b);
+
+$vArray[$v]=$mobius.AddPoint($p);
+$v=$v+1;
+}
+if ($mode==1)
+{
+$p1.x = $xc;
+$p1.y = $yc;
+$p1.z = $zc;
+$pn = normalize($p1);
+
+$p.y=0-$height*cos($b);
+$p.x=$p1.x + $pn.x * $height*sin($b);
+$p.z=$p1.z + $pn.z * $height*sin($b);
+
+$vArray[$v]=$mobius.AddPoint($p);
+
+$v=$v+1;
+$p.y=$height*cos($b);
+$p.x=$p1.x - $pn.x * $height*sin($b);
+$p.z=$p1.z - $pn.z * $height*sin($b);
+
+$vArray[$v]=$mobius.AddPoint($p);
+
+$v=$v+1;
+}
+if ($mode == 2)
+{
+$p1.y=0-$height*cos($b);
+$p.x=$xc + $height*sin($b);
+$p.z=$zc + $height*sin($b);
+
+$p1.x=$p.x*cos($a)-$p.z*sin($a);
+$p1.z=$p.x*sin($a)+$p.z*cos($a);
+
+$vArray[$v]=$mobius.AddPoint($p1);
+
+$v=$v+1;
+
+$p1.y=$height*cos($b);
+$p.x=$xc - $height*sin($b);
+$p.z=$zc - $height*sin($b);
+
+$p1.x=$p.x*cos($a)-$p.z*sin($a);
+$p1.z=$p.x*sin($a)+$p.z*cos($a);
+
+$vArray[$v]=$mobius.AddPoint($p1);
+$v=$v+1;
+}
+if ($mode == 3)
+{
+$p.x=$height*sin($b);
+$p.z=$height*sin($b);
+
+$p1.y=0-$height*cos($b);
+$p1.x=$xc+($p.x*cos($a)-$p.z*sin($a));
+$p1.z=$zc+($p.x*sin($a)+$p.z*cos($a));
+
+$vArray[$v]=$mobius.AddPoint($p1);
+
+$v=$v+1;
+
+$p1.y=$height*cos($b);
+$p.x=$height*sin($b);
+$p.z=$height*sin($b);
+
+$p1.x=$xc+($p.x*cos($a)-$p.z*sin($a));
+$p1.z=$zc+($p.x*sin($a)+$p.z*cos($a));
+
+$vArray[$v]=$mobius.AddPoint($p1);
+$v=$v+1;
+}
+
+if ($mode == 4)
+{
+$p.x=$height*sin($b);
+$p.z=$height*cos($b);
+
+$p1.y=0-$height*cos($b);
+$p1.x=$xc+($p.x*cos($a)-$p.z*sin($a));
+$p1.z=$zc+($p.x*sin($a)+$p.z*cos($a));
+
+$vArray[$v]=$mobius.AddPoint($p1);
+
+$v=$v+1;
+
+$p1.y=$height*cos($b);
+$p.x=$height*sin($b);
+$p.z=$height*cos($b);
+
+$p1.x=$xc+($p.x*cos($a)-$p.z*sin($a));
+$p1.z=$zc+($p.x*sin($a)+$p.z*cos($a));
+
+$vArray[$v]=$mobius.AddPoint($p1);
+$v=$v+1;
+}
+
+}
+$v=0;
+while ($v<($points*2)-2)
+{
+$mobius.OpenFace(0, 0);
+$mobius.VertexN($vArray[$v]);
+$mobius.VertexN($vArray[$v+1]);
+$mobius.VertexN($vArray[$v+3]);
+$mobius.VertexN($vArray[$v+2]);
+$mobius.CloseFace();
+
+$v=$v+2;
+}
+
+$mobius.Close();

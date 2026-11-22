@@ -1,0 +1,104 @@
+/*
+  Name: Rock (poo/can/blob/rubbish) Primitive Plug-in
+  Copyright: 2006
+  Author: Felipe Manga
+  Date: 04/06/06 07:23
+  Description: Plugin for Anim8or v0.95 that adds a rock primitive
+*/
+
+#plugin("object", "mesh", "Rock");
+#parameter("Scale", float, 10.0, 0.001, 99999, scale);
+#parameter("Max Points", int, 6, 4, 99999 );
+#parameter("Seed", int, 322433366, -2147483648, 2147483647);
+#parameter("Dynamic", int, 1, 0, 1 );
+
+
+#return($Rock);
+#button(17, 25, 2,
+0x00000000, 0x00000000, 0x0008000f, 0x0008000f,
+0x0002A000, 0x0008000f, 0x00AA000f, 0x0008000f,
+0x002AA400, 0x0008000f, 0x0AAA500f, 0x0008000f,
+0x00008000, 0x0008000f, 0x0008000f, 0x0008000f,
+0x00008000, 0x0008000f, 0x0fffffff, 0x0000000f,
+0x00000000, 0x00000000, 0x00000000, 0x00000000,
+0x00000000);
+shape $Rock;
+int $Seed;
+float $s, $xmr, $ymr, $r;
+int $x, $y, $m, $tr;
+int $T, $u, $l, $pp, $i;
+point3 $p[0];
+$s = parameter("Scale");
+$Seed = parameter("Seed");
+if( parameter("Dynamic") ) $Seed = ($s*1000)*($Seed+1);
+
+$T = $Seed;
+$Seed=0;
+for $pp=0 to 31 do{
+$Seed = $Seed * 2;
+$u = $T / 65537;
+$l = $T % 0xFFFF;
+$T = $pp+(($u-$l)*($l+$u));
+if( ($T % 2) != 0 ) $Seed = $Seed + 1;
+}
+
+$tr = $Seed;
+
+$T = $Seed;
+$Seed=0;
+for $pp=0 to 31 do{
+$Seed = $Seed * 2;
+$u = $T / 65537;
+$l = $T % 0xFFFF;
+$T = $pp+(($u-$l)*($l+$u));
+if( ($T % 2) != 0 ) $Seed = $Seed + 1;
+}
+
+$i = sqrt( $Seed % parameter("Max Points") );
+if( $i < 4 ) $i = $i + 4;
+$m = $i;
+$p.size = $i*$i+$i*2;
+$Rock.Open();
+$i = 0;
+for $y=1 to $m-1 do{
+$ymr = $m;
+$ymr = ($y-2) / $ymr;
+if( $y == 1 ) $ymr=0;
+for $x=1 to $m do{
+$T = $Seed;
+$Seed=0;
+for $pp=0 to 31 do{
+$Seed = $Seed * 2;
+$u = $T / 65537;
+$l = $T % 0xFFFF;
+$T = $pp+(($u-$l)*($l+$u));
+if( ($T % 2) != 0 ) $Seed = $Seed + 1;
+}
+if( $Seed < 0 ) $Seed = -$Seed;
+$xmr = $m;
+$xmr = ($x-1) / $xmr;
+$r = ($Seed%100)/200.0 + 0.5;
+if( $y==1 ) $r = 0;
+$p[ $y*$m+$x ] = ( cos( $xmr*(3.14159265*2) )*$r*$s, $ymr*$s, sin( $xmr*(3.14159265*2) )*$r*$s );
+}
+}
+
+if( $tr < 0 ) $tr = -$tr;
+$r = ($tr%100)/100.0-0.5;
+
+for $x=0 to $m do
+$p[ $m*$m+$x ] = ( $r*$s, (($m-2.0)/($m * 1.0))*$s, $r*$s );
+
+
+for $y=0 to $m-1 do{
+for $x=0 to $m-1 do{
+$Rock.OpenFace(0,0);
+$Rock.VertexN( $Rock.AddPoint( $p[ $y*$m+$x ] ) );
+$Rock.VertexN( $Rock.AddPoint( $p[ $y*$m+$x+1 ] ) );
+$Rock.VertexN( $Rock.AddPoint( $p[ ($y+1)*$m+$x+1 ] ) );
+$Rock.VertexN( $Rock.AddPoint( $p[ ($y+1)*$m+$x ] ) );
+$Rock.CloseFace();
+}
+}
+
+$Rock.Close();

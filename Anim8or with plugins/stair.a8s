@@ -1,0 +1,128 @@
+/* stair version 2 by R.Watson */
+
+#plugin("object", "mesh", "stair");
+#parameter("steps", int, 3, 1, 50);
+#parameter("length", float, 40, 2, 1000.0,scale,scale_x);
+#parameter("height", float, 40, 2, 1000.0,scale,scale_y);
+#parameter("width", float, 15.5, 2, 1000.0, scale_z);
+#parameter("sides Yes:1 No:0", int, 1, 0,1);
+#return($stair);
+#button(24, 24, 2, 0x00000001fe, 0x0000000101, 0x0000000101, 0x0000000101, 0x0000000101, 0x0000000101, 0x0000000101, 0x0000000101, 0x000001ff01, 0x0000010001, 0x0000010001, 0x0000010001, 0x0000010001, 0x0000010001, 0x0000010001, 0x0000010001, 0x0000ff0001, 0x0000800001, 0x0000800001, 0x0000800001, 0x0000800001, 0x0000800001, 0x0000800001, 0x0000ffffff);
+
+shape $stair;
+float $stepv,$steph,$wid, $len, $hig,$step,$t;  
+int $i,$k,$count,$side;
+int $index[208];
+point3 $p;
+
+$side = parameter("sides Yes:1 No:0");
+$step = parameter("steps");
+$len = parameter("length");
+$hig = parameter("height");
+$wid = parameter("width");
+$k = 4;
+$stepv = $hig/$step;
+$steph = $len/$step;
+
+$stair.Open();
+
+if ( $side == 1) {
+$p.x = $len;
+$p.y = 0;
+$p.z = -$wid;
+$index[0] = $stair.AddPoint($p);
+$p.z = 0;
+$index[1] = $stair.AddPoint($p);
+}
+
+$p.x = 0;
+$p.y = 0;
+$p.z = 0;
+$index[2] = $stair.AddPoint($p);
+$p.z = -$wid;
+$index[3] = $stair.AddPoint($p);
+
+for $i = 1 to $step do {
+	$p.y = $p.y + $stepv;
+	$p.z = 0;
+$index[$k] = $stair.AddPoint($p);
+	$p.z = -$wid;
+$index[$k + 1] = $stair.AddPoint($p);
+	$p.x =$p.x + $steph;
+	$p.z = 0;
+$index[$k + 2] = $stair.AddPoint($p);
+	$p.z = -$wid;
+$index[$k + 3] = $stair.AddPoint($p);
+/*h step*/
+	$stair.OpenFace(0, 4);
+$stair.TexCoordN($stair.AddTexCoord((1,$t)));
+	$stair.VertexN($index[$k - 1]);
+$stair.TexCoordN($stair.AddTexCoord((1,$t + (1/$step))));
+	$stair.VertexN($index[$k + 1]);
+$stair.TexCoordN($stair.AddTexCoord((0,$t + (1/$step))));
+	$stair.VertexN($index[$k]);
+$stair.TexCoordN($stair.AddTexCoord((0,$t)));
+	$stair.VertexN($index[$k - 2]);
+	$stair.CloseFace();
+/*v step*/
+	$stair.OpenFace(0, 4);
+$stair.TexCoordN($stair.AddTexCoord((1,$t)));
+	$stair.VertexN($index[($k + 1)]);
+$stair.TexCoordN($stair.AddTexCoord((1,$t + (1/$step))));
+	$stair.VertexN($index[($k + 3)]);
+$stair.TexCoordN($stair.AddTexCoord((0,$t + (1/$step))));
+	$stair.VertexN($index[($k + 2)]);
+$stair.TexCoordN($stair.AddTexCoord((0,$t)));
+	$stair.VertexN($index[($k)]);
+	$stair.CloseFace();
+if ($side == 1) {
+/*front side*/
+	$stair.OpenFace(0, 4);
+$stair.TexCoordN($stair.AddTexCoord(($t,$t)));
+	$stair.VertexN($index[($k - 2)]);
+$stair.TexCoordN($stair.AddTexCoord(($t,$t + (1/$step))));
+	$stair.VertexN($index[($k)]);
+$stair.TexCoordN($stair.AddTexCoord(($t + (1/$step),$t + (1/$step))));
+	$stair.VertexN($index[($k + 2)]);
+$stair.TexCoordN($stair.AddTexCoord((1,0)));
+	$stair.VertexN($index[(1)]);
+	$stair.CloseFace();
+/*back side*/
+	$stair.OpenFace(0, 4);
+$stair.TexCoordN($stair.AddTexCoord(($t,$t)));
+	$stair.VertexN($index[($k - 1)]);
+$stair.TexCoordN($stair.AddTexCoord(($t,$t + (1/$step))));
+	$stair.VertexN($index[($k + 1)]);
+$stair.TexCoordN($stair.AddTexCoord(($t + (1/$step),$t + (1/$step))));
+	$stair.VertexN($index[($k + 3)]);
+$stair.TexCoordN($stair.AddTexCoord((1,0)));
+	$stair.VertexN($index[(0)]);
+	$stair.CloseFace();
+}
+	$t = $t + 1.0/$step;
+	$k = $k + 4;
+}
+$count = $step*4 + 3;
+if ( $side == 1) {
+	$stair.OpenFace(0, 4);
+$stair.TexCoordN($stair.AddTexCoord((0,0)));
+	$stair.VertexN($index[1]);
+$stair.TexCoordN($stair.AddTexCoord((0,1)));
+	$stair.VertexN($index[$count - 1]);
+$stair.TexCoordN($stair.AddTexCoord((1,1)));
+	$stair.VertexN($index[$count]);
+$stair.TexCoordN($stair.AddTexCoord((1,0)));
+	$stair.VertexN($index[0]);
+	$stair.CloseFace();
+	$stair.OpenFace(0, 4);
+$stair.TexCoordN($stair.AddTexCoord((0,0)));
+	$stair.VertexN($index[0]);
+$stair.TexCoordN($stair.AddTexCoord((0,1)));
+	$stair.VertexN($index[3]);
+$stair.TexCoordN($stair.AddTexCoord((1,1)));
+	$stair.VertexN($index[2]);
+$stair.TexCoordN($stair.AddTexCoord((1,0)));
+	$stair.VertexN($index[1]);
+	$stair.CloseFace();
+}
+$stair.Close();

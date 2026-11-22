@@ -1,0 +1,136 @@
+/* slope version 2 by R.Watson */
+
+#plugin("object", "mesh", "slope");
+#parameter("hight", float, 40, 5, 9999,scale,scale_y);
+#parameter("length", float, 40, 5, 9999,scale,scale_x);
+#parameter("start width", float, 15, 0.5, 500,scale_z);
+#parameter("end width", float, 15, 0.5, 500,scale_z);
+#parameter("start scale", float, 10, 0.5, 100.0,scale_x);
+#parameter("end scale", float, 10,0.5, 100.0,scale_y);
+
+#return($slope);
+#button(24, 24, 2, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000002, 0x0000000006, 0x000000000a, 0x0000000012, 0x0000000022, 0x0000000042, 0x0000000082, 0x0000000102, 0x0000000202, 0x0000000404, 0x0000000808, 0x0000001010, 0x0000002020, 0x0000004040, 0x0000008080, 0x0000010100, 0x0000020200, 0x0000040400, 0x0000080800, 0x00001ff000, 0x0000000000);
+
+shape $slope;
+float $slh,$slv,$wis,$wie, $len, $hig,$u,$v;  
+int $index[8];
+point3 $p;
+
+$hig = parameter("hight");
+$len = parameter("length");
+$wis = parameter("start width");
+$wie = parameter("end width");
+$slh = parameter("start scale");
+$slv = parameter("end scale");
+
+$slv = $hig - $slv;
+
+$u = $slh / $len;
+$v = $slv / $hig;
+
+$slope.Open();
+
+$p.x = 0;
+$p.y = 0;
+$p.z = -$wis/2;
+$index[0] = $slope.AddPoint($p);
+
+$p.x = $len;
+$p.y = $hig;
+$p.z = -$wie/2;
+$index[1] = $slope.AddPoint($p);
+
+$p.z = $wie/2;
+$index[2] = $slope.AddPoint($p);
+
+$p.x = 0;
+$p.y = 0;
+$p.z = $wis/2;
+$index[3] = $slope.AddPoint($p);
+
+$p.x = $slh;
+$p.y = 0;
+$p.z = -$wis/2;
+$index[4] = $slope.AddPoint($p);
+
+$p.x = $len;
+$p.y =  $slv;
+$p.z = -$wie/2;
+$index[5] = $slope.AddPoint($p);
+
+$p.z = $wie/2;
+$index[6] = $slope.AddPoint($p);
+
+$p.x = $slh;
+$p.y = 0;
+$p.z = $wis/2;
+$index[7] = $slope.AddPoint($p);
+
+$slope.OpenFace(0,4);
+$slope.TexCoordN($slope.AddTexCoord((0,0)));
+$slope.VertexN($index[0]);
+$slope.TexCoordN($slope.AddTexCoord((0,1)));
+$slope.VertexN($index[1]);
+$slope.TexCoordN($slope.AddTexCoord((1,1)));
+$slope.VertexN($index[2]);
+$slope.TexCoordN($slope.AddTexCoord((1,0)));
+$slope.VertexN($index[3]);
+$slope.CloseFace();
+
+$slope.OpenFace(0,4);
+$slope.TexCoordN($slope.AddTexCoord((0,0)));
+$slope.VertexN($index[7]);
+$slope.TexCoordN($slope.AddTexCoord((0,1)));
+$slope.VertexN($index[6]);
+$slope.TexCoordN($slope.AddTexCoord((1,1)));
+$slope.VertexN($index[5]);
+$slope.TexCoordN($slope.AddTexCoord((1,0)));
+$slope.VertexN($index[4]);
+$slope.CloseFace();
+
+$slope.OpenFace(0,4);
+$slope.TexCoordN($slope.AddTexCoord((0,0)));
+$slope.VertexN($index[5]);
+$slope.TexCoordN($slope.AddTexCoord((0,1)));
+$slope.VertexN($index[1]);
+$slope.TexCoordN($slope.AddTexCoord((1,1)));
+$slope.VertexN($index[0]);
+$slope.TexCoordN($slope.AddTexCoord((1,0)));
+$slope.VertexN($index[4]);
+$slope.CloseFace();
+
+$slope.OpenFace(0,4);
+$slope.TexCoordN($slope.AddTexCoord((0,0)));
+$slope.VertexN($index[2]);
+$slope.TexCoordN($slope.AddTexCoord((0,1)));
+$slope.VertexN($index[1]);
+$slope.TexCoordN($slope.AddTexCoord((1,1)));
+$slope.VertexN($index[5]);
+$slope.TexCoordN($slope.AddTexCoord((1,0)));
+$slope.VertexN($index[6]);
+$slope.CloseFace();
+
+/*edit*/
+$slope.OpenFace(0,4);
+$slope.TexCoordN($slope.AddTexCoord((0,0)));
+$slope.VertexN($index[3]);
+$slope.TexCoordN($slope.AddTexCoord((1,1)));
+$slope.VertexN($index[2]);
+$slope.TexCoordN($slope.AddTexCoord((1,$v)));
+$slope.VertexN($index[6]);
+$slope.TexCoordN($slope.AddTexCoord(($u,0)));
+$slope.VertexN($index[7]);
+$slope.CloseFace();
+
+$slope.OpenFace(0,4);
+$slope.TexCoordN($slope.AddTexCoord((0,0)));
+$slope.VertexN($index[4]);
+$slope.TexCoordN($slope.AddTexCoord((0,1)));
+$slope.VertexN($index[0]);
+$slope.TexCoordN($slope.AddTexCoord((1,1)));
+$slope.VertexN($index[3]);
+$slope.TexCoordN($slope.AddTexCoord((1,0)));
+$slope.VertexN($index[7]);
+$slope.CloseFace();
+
+$slope.Close();

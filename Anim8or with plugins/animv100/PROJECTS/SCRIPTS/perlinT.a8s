@@ -1,0 +1,207 @@
+/*
+  Name: Terrain Primitive 2
+  Copyright: 2006
+  Author: Felipe Manga
+  Date: 03/01/07 3:03PM
+  Description: Plugin for Anim8or v0.95 that adds a terrain primitive
+*/
+
+#plugin("object", "mesh", "Perlin Terrain");
+#parameter("X Tiles", int, 16, 1, 99999);
+#parameter("Z Tiles", int, 16, 1, 99999);
+#parameter("X Scale", float, 10.0, 0.001, 99999, scale, scale_x );
+#parameter("Y Scale", float, 10.0, 0.001, 99999, scale, scale_y );
+#parameter("Z Scale", float, 10.0, 0.001, 99999, scale, scale_z );
+#parameter( "Island", float, 1, 0, 1 );
+#parameter("Seed", int, 322433366, -2147483648, 2147483647);
+#parameter("Smoothing", int, 0, 0, 10 );
+#parameter("Noise", float, 0.1, 0, 1 );
+
+#return($plane);
+#button(17, 25, 2,
+0x00000000, 0x00000000, 0x0fffffff, 0x00010001,
+0x00010101, 0x00010001, 0x00010101, 0x00010001,
+0x00010101, 0x00010001, 0x00015555, 0x00010001,
+0x00010101, 0x00010001, 0x00010101, 0x00010001,
+0x00010101, 0x00010101, 0x0fffffff, 0x00000000,
+0x00000000, 0x00000000, 0x00000000, 0x00000000,
+0x00000000);
+shape $plane;
+int $XTiles, $YTiles, $Seed, $i, $x, $y, $XMul, $Smoothing;
+float $XScale, $YScale, $ZScale, $Island;
+float $Level, $tf, $tx, $ty, $FullDist, $Noise;
+int $T, $u, $l, $pp, $MinX, $MinY, $MaxX, $MaxY;
+point3 $Stack[500];
+int $SP;
+int $ID[0];
+point3 $p;
+float $final[0];
+float $Height[0];
+$XTiles = parameter("X Tiles");
+$YTiles = parameter("Z Tiles");
+$Island = parameter("Island");
+$Noise = parameter("Noise");
+$XMul = $XTiles + 1;
+
+$XScale = parameter("X Scale");
+$YScale = parameter("Y Scale");
+$ZScale = parameter("Z Scale");
+
+$Seed = parameter("Seed");
+$SP = 2;
+$Stack[ 0 ] = ( 0, 0, 0 );
+$Stack[ 1 ] = ( $XTiles, $YTiles, 2 );
+$Height.size = ($XTiles+1) * ($YTiles+1);
+$ID.size = $Height.size;
+$final.size = $Height.size;
+
+for $y = 0 to $Height.size-1 do {
+$Height[ $y ] = 0;
+}
+
+while( $SP ){
+$T = $Seed;
+$Seed=0;
+for $pp=0 to 31 do{
+$Seed = $Seed * 2;
+$u = $T / 65537;
+$l = $T % 0xFFFF;
+$T = $pp+(($u-$l)*($l+$u));
+if( ($T % 2) != 0 ) $Seed = $Seed + 1;
+}
+
+if( fract($Stack[ $SP-1 ].y) > 0.5 ) $Stack[ $SP-1 ].y = ceil($Stack[ $SP-1 ].y);
+else $Stack[ $SP-1 ].y = floor( $Stack[ $SP-1 ].y );
+if( fract($Stack[ $SP-1 ].x) > 0.5 ) $Stack[ $SP-1 ].x = ceil($Stack[ $SP-1 ].x);
+else $Stack[ $SP-1 ].x = floor( $Stack[ $SP-1 ].x );
+if( fract($Stack[ $SP-2 ].y) > 0.5 ) $Stack[ $SP-2 ].y = ceil($Stack[ $SP-2 ].y);
+else $Stack[ $SP-2 ].y = floor( $Stack[ $SP-2 ].y );
+if( fract($Stack[ $SP-2 ].x) > 0.5 ) $Stack[ $SP-2 ].x = ceil($Stack[ $SP-2 ].x);
+else $Stack[ $SP-2 ].x = floor( $Stack[ $SP-2 ].x );
+
+$MinY = $Stack[ $SP-2 ].y;
+$MaxY = $Stack[ $SP-1 ].y;
+$MinX = $Stack[ $SP-2 ].x;
+$MaxX = $Stack[ $SP-1 ].x;
+
+for $y = $MinY to $MaxY do {
+for $x = $MinX to $MaxX do {
+$Level = (($Seed%100-50) / (100.0*$Stack[ $SP-1 ].z));
+$Height[ $y*$XMul + $x ] = $Height[ $y*$XMul + $x ] + $Level;
+}
+}
+if( $MaxY - $MinY >= 2 && $MaxX - $MinX >= 2 ){
+$u = ($MaxY-$MinY)/2 + $MinY;
+$l = ($MaxX-$MinX)/2 + $MinX;
+if( $SP+8 >= $Stack.size ) $Stack.size = $Stack.size * 2;
+$Stack[ $SP+0 ] = ( $MinX, $MinY, $Stack[ $SP-2 ].z ); /* [90] */
+$Stack[ $SP+1 ] = ( $l, $u, $Stack[ $SP-1 ].z+1 );
+
+$Stack[ $SP+2 ] = ( $l, $u, $SP+2 ); /* [06] */
+$Stack[ $SP+3 ] = ( $MaxX, $MaxY, $Stack[ $SP-1 ].z+1 );
+
+$Stack[ $SP+4 ] = ( $l+1, $MinY, $SP+4 ); /* [09] */
+$Stack[ $SP+5 ] = ( $MaxX, $u, $Stack[ $SP-1 ].z+1 );
+
+$Stack[ $SP+6 ] = ( $MinX, $u, $SP+6 ); /* [60] */
+$Stack[ $SP+7 ] = ( $l, $MaxY, $Stack[ $SP-1 ].z+1 );
+$SP = $SP+8;
+}else{ $SP = $Stack[ $SP-2 ].z; }
+
+}
+
+$plane.Open();
+
+$FullDist = sqrt($YTiles*$YTiles+$XTiles*$XTiles);
+
+for $y = 0 to $YTiles do{
+for $x = 0 to $XTiles do{
+$tx = $x/($XTiles*1.0);
+$ty = $y/($YTiles*1.0);
+if( $tx < 0.5 ) $tx = 1-$tx;
+if( $ty < 0.5 ) $ty = 1-$ty;
+$tx = 1-($tx * 2.0 - 1.0); /* 0...1...0 */
+$ty = 1-($ty * 2.0 - 1.0); /* 0...1...0 */
+$tf = $tx*$ty;
+
+/**/
+$Height[ $y*$XMul + $x ] = ($Height[ $y*$XMul + $x ]*($Island-1.0)) + ($Height[ $y*$XMul + $x ] * -$tf)*$Island;
+/*/
+$Height[ $y*$XMul + $x ] = $Level;
+/**/
+}
+}
+
+$Smoothing = parameter("Smoothing");
+for $y = 0 to $Height.size-1 do
+$final[ $y ] = $Height[ $y ]*(1.0+$Smoothing);
+
+for $SP = 1 to $Smoothing do{
+for $y = 0 to $Height.size-1 do
+$Height[ $y ] = $final[ $y ];
+for $y = 0 to $YTiles do{
+for $x = 0 to $XTiles do{
+$Level = 1;
+$p.y = 0;
+if( $y < $YTiles ){ $p.y = $p.y + $Height[ ($y+1)*$XMul + $x ]; $Level = $Level+1; }
+if( $y > 0 ){ $p.y = $p.y + $Height[ ($y-1)*$XMul + $x ]; $Level = $Level+1; }
+if( $x < $XTiles ){ $p.y = $p.y + $Height[ $y*$XMul + $x+1 ]; $Level = $Level+1; }
+if( $x > 0 ){ $p.y = $p.y + $Height[ $y*$XMul + $x-1 ]; $Level = $Level+1; }
+$final[ $y*$XMul + $x ] = $p.y / $Level;
+}
+}
+}
+
+for $y = 0 to $YTiles do{
+for $x = 0 to $XTiles do{
+
+$T = $Seed;
+$Seed=0;
+for $pp=0 to 31 do{
+$Seed = $Seed * 2;
+$u = $T / 65537;
+$l = $T % 0xFFFF;
+$T = $pp+(($u-$l)*($l+$u));
+if( ($T % 2) != 0 ) $Seed = $Seed + 1;
+}
+
+$p.y = ($final[ $y*$XMul + $x ] + (($Seed%100)/500.0*$Noise)) * $YScale;
+
+$T = $Seed;
+$Seed=0;
+for $pp=0 to 31 do{
+$Seed = $Seed * 2;
+$u = $T / 65537;
+$l = $T % 0xFFFF;
+$T = $pp+(($u-$l)*($l+$u));
+if( ($T % 2) != 0 ) $Seed = $Seed + 1;
+}
+$p.x = ($x + (($Seed%100)/100.0*$Noise)) * $XScale;
+
+$T = $Seed;
+$Seed=0;
+for $pp=0 to 31 do{
+$Seed = $Seed * 2;
+$u = $T / 65537;
+$l = $T % 0xFFFF;
+$T = $pp+(($u-$l)*($l+$u));
+if( ($T % 2) != 0 ) $Seed = $Seed + 1;
+}
+$p.z = ($y + (($Seed%100)/100.0*$Noise)) * $ZScale;
+$ID[ $y*$XMul + $x ] = $plane.AddPoint($p);
+}
+}
+
+for $y = 0 to $YTiles-1 do{
+for $x = 0 to $XTiles-1 do{
+$plane.OpenFace(0,0);
+
+$plane.VertexN( $ID[ $y*$XMul + $x ] );
+$plane.VertexN( $ID[ $y*$XMul + $x+1 ] );
+$plane.VertexN( $ID[ ($y+1)*$XMul + $x+1 ] );
+$plane.VertexN( $ID[ ($y+1)*$XMul + $x ] );
+
+$plane.CloseFace();
+}
+}
+$plane.Close();

@@ -1,0 +1,175 @@
+/* 4wall version 2 by R.Watson */
+
+#plugin("object", "mesh", "Four Wall");
+#parameter("H scale", float, 100.0, 1.0, 9999,scale);
+#parameter("V scale", float, 100.0, 1.0, 9999,scale);
+#parameter("depth", float, 10.0, 1.0, 9999,scale_z);
+#parameter("in scale H", float, 10.0, 0.1, 1000,scale,scale_x);
+#parameter("in scale V", float, 10.0, 0.1, 1000,scale,scale_y);
+#parameter("offset H", float, 0.0, -500.0, 500.0);
+#parameter("offset V", float, 0.0, -500.0, 500.0);
+
+#return($wal);
+#button(24, 24, 2, 0x0000ffffff, 0x0000c00001, 0x0000b00003, 0x0000880005, 0x0000860005, 0x0000810009, 0x000080c009, 0x0000802011, 0x0000801ff1, 0x0000800821, 0x0000800821, 0x0000800821, 0x0000800821, 0x0000800821, 0x0000800821, 0x0000800821, 0x0000800821, 0x0000800821, 0x0000800821, 0x0000803ff1, 0x000081c009, 0x0000860005, 0x0000b80003, 0x0000ffffff);
+
+shape $wal;
+float $x,$y,$z,$xh,$yv,$oh,$ov;
+float $a,$b,$c,$u,$v;
+int $index[16],$i,$j;
+point3 $p;
+
+$x = parameter("H scale");
+$y = parameter("V scale");
+$z = parameter("depth");
+$xh = parameter("in scale H");
+$yv = parameter("in scale V");
+$oh = parameter("offset H");
+$ov = parameter("offset V");
+
+if ( $oh >= $xh) {
+$oh = $xh/2 - 0.51;
+}
+if ( -$oh <= -$xh) {
+$oh = -$xh/2 + 0.51;
+}
+if ( $ov >= $yv) {
+$ov = $yv/2 - 0.51;
+}
+if ( -$ov <= -$yv) {
+$ov = -$yv/2 + 0.51;
+}
+if ( $xh*2 >= $x) {
+$xh = $x/2 - 0.145;
+}
+if ( $yv*2 >= $y) {
+$yv = $y/2 - 0.145;
+}
+$wal.Open();
+$p.x = 0;
+$p.y = 0;
+$p.z = 0;
+$index[0] = $wal.AddPoint($p);
+$p.z = -$z;
+$index[1] = $wal.AddPoint($p);
+$p.y = $y;
+$p.z = 0;
+$index[2] = $wal.AddPoint($p);
+$p.z = -$z;
+$index[3] = $wal.AddPoint($p);
+$p.x = $x;
+$p.z = 0;
+$index[4] = $wal.AddPoint($p);
+$p.z = -$z;
+$index[5] = $wal.AddPoint($p);
+$p.y = 0;
+$p.z = 0;
+$index[6] = $wal.AddPoint($p);
+$p.z = -$z;
+$index[7] = $wal.AddPoint($p);
+$p.x = $xh + $oh;
+$p.y = $yv + $ov;
+$p.z = 0;
+$index[8] = $wal.AddPoint($p);
+$p.z = -$z;
+$index[9] = $wal.AddPoint($p);
+$p.y = $y - $yv + $ov;
+$p.z = 0;
+$index[10] = $wal.AddPoint($p);
+$p.z = -$z;
+$index[11] = $wal.AddPoint($p);
+$p.x = $x - $xh + $oh;
+$p.z = 0;
+$index[12] = $wal.AddPoint($p);
+$p.z = -$z;
+$index[13] = $wal.AddPoint($p);
+$p.y = $yv + $ov;
+$p.z = 0;
+$index[14] = $wal.AddPoint($p);
+$p.z = -$z;
+$index[15] = $wal.AddPoint($p);
+
+for $i = 0 to 2 do {
+$wal.OpenFace(0, 4);
+$wal.TexCoordN($wal.AddTexCoord((0,0)));
+$wal.VertexN($index[$j]);
+$wal.TexCoordN($wal.AddTexCoord((0,1)));
+$wal.VertexN($index[$j + 2]);
+$wal.TexCoordN($wal.AddTexCoord((1,1)));
+$wal.VertexN($index[$j + 10]);
+$wal.TexCoordN($wal.AddTexCoord((1,0)));
+$wal.VertexN($index[$j + 8]);
+$wal.CloseFace();
+$wal.OpenFace(0, 4);
+$wal.TexCoordN($wal.AddTexCoord((0,0)));
+$wal.VertexN($index[$j + 9]);
+$wal.TexCoordN($wal.AddTexCoord((0,1)));
+$wal.VertexN($index[$j + 11]);
+$wal.TexCoordN($wal.AddTexCoord((1,1)));
+$wal.VertexN($index[$j + 3]);
+$wal.TexCoordN($wal.AddTexCoord((1,1)));
+$wal.VertexN($index[$j + 1]);
+$wal.CloseFace();
+$wal.OpenFace(0, 4);
+$wal.TexCoordN($wal.AddTexCoord((0,0)));
+$wal.VertexN($index[$j + 1]);
+$wal.TexCoordN($wal.AddTexCoord((0,1)));
+$wal.VertexN($index[$j + 3]);
+$wal.TexCoordN($wal.AddTexCoord((1,1)));
+$wal.VertexN($index[$j + 2]);
+$wal.TexCoordN($wal.AddTexCoord((1,0)));
+$wal.VertexN($index[$j]);
+$wal.CloseFace();
+$wal.OpenFace(0, 4);
+$wal.TexCoordN($wal.AddTexCoord((0,0)));
+$wal.VertexN($index[$j + 8]);
+$wal.TexCoordN($wal.AddTexCoord((0,1)));
+$wal.VertexN($index[$j + 10]);
+$wal.TexCoordN($wal.AddTexCoord((1,1)));
+$wal.VertexN($index[$j + 11]);
+$wal.TexCoordN($wal.AddTexCoord((1,0)));
+$wal.VertexN($index[$j + 9]);
+$wal.CloseFace();
+$j = $j + 2;
+$i = $i + 1;
+}
+$wal.OpenFace(0, 4);
+$wal.TexCoordN($wal.AddTexCoord((0,0)));
+$wal.VertexN($index[7]);
+$wal.TexCoordN($wal.AddTexCoord((0,1)));
+$wal.VertexN($index[1]);
+$wal.TexCoordN($wal.AddTexCoord((1,1)));
+$wal.VertexN($index[0]);
+$wal.TexCoordN($wal.AddTexCoord((1,0)));
+$wal.VertexN($index[6]);
+$wal.CloseFace();
+$wal.OpenFace(0, 4);
+$wal.TexCoordN($wal.AddTexCoord((0,1)));
+$wal.VertexN($index[0]);
+$wal.TexCoordN($wal.AddTexCoord((1,1)));
+$wal.VertexN($index[8]);
+$wal.TexCoordN($wal.AddTexCoord((1,0)));
+$wal.VertexN($index[14]);
+$wal.TexCoordN($wal.AddTexCoord((0,0)));
+$wal.VertexN($index[6]);
+$wal.CloseFace();
+$wal.OpenFace(0, 4);
+$wal.TexCoordN($wal.AddTexCoord((1,0)));
+$wal.VertexN($index[7]);
+$wal.TexCoordN($wal.AddTexCoord((0,0)));
+$wal.VertexN($index[15]);
+$wal.TexCoordN($wal.AddTexCoord((0,1)));
+$wal.VertexN($index[9]);
+$wal.TexCoordN($wal.AddTexCoord((1,1)));
+$wal.VertexN($index[1]);
+$wal.CloseFace();
+$wal.OpenFace(0, 4);
+$wal.TexCoordN($wal.AddTexCoord((0,0)));
+$wal.VertexN($index[14]);
+$wal.TexCoordN($wal.AddTexCoord((0,1)));
+$wal.VertexN($index[8]);
+$wal.TexCoordN($wal.AddTexCoord((1,1)));
+$wal.VertexN($index[9]);
+$wal.TexCoordN($wal.AddTexCoord((1,0)));
+$wal.VertexN($index[15]);
+$wal.CloseFace();
+$wal.Close();

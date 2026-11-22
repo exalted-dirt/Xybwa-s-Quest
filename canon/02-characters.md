@@ -1,0 +1,233 @@
+# Characters
+
+*Tag legend in [../CANON.md](../CANON.md). Everything here is now sourced from the full
+transcripts, including the `Xybwa story continuity` file read in full on 2026-10-31.*
+
+## Cast at a glance
+
+| Character | Role | Name means | Status |
+|---|---|---|---|
+| Xybwa | Protagonist, called to be a judge | small fire, torch | Alive |
+| Elju | Priest of Hadol; guardian and mentor | — | Alive |
+| Agnemnas | Antagonist; former disciple of Elju | lost memory | Alive |
+| Aliton (Al) | Xybwa's father; treasure- and bounty-hunter; hired to spy on him | strong oak | Alive, joins mid-story |
+| Tipherac (Tiph) | Xybwa's mother; left him at the temple | beautiful flower | Dead before the story |
+| Yara | Feral girl, Xybwa's age; first love | forest honeycomb | Dies mid-story |
+| Hamal | Old cellmate; dies, is buried with Xybwa, revives | compassion | Dies, then alive |
+| Kireen | Prophet sent to dig Xybwa out of his grave | ray of light | Alive |
+| Din | Xybwa's red koorog | faithful friend | Alive |
+| Xyhura | The Creator | was-is-will be | Never seen in body |
+
+---
+
+## Xybwa **[C]**
+
+Twelve years old. Left as an infant on the temple doorstep in Hadol, adopted and raised by
+Elju. Brave, and frightened — both at once, all the way through.
+
+- **Name.** Diminutive of *xybwiss* (fire): "small fire," so flame, torch, lamp.
+- **What he knows about himself.** He knows he was adopted. He does **not** know the story:
+  not who left him, not why, not that his father is alive. **[C]**
+- **Calling.** Called by Xyhura out of sleep at night, the way Samuel was, and refuses at first
+  because of his youth, the way Jeremiah did. He is one of the judges.
+- **Possessions.** A real wooden sword — a toy that becomes a functional weapon at the end of
+  the opening scenario. Din. **[C]**
+- **Arc.** From playing at heroism in a cave with a wooden sword, to killing something real that
+  was only defending its young, to a mission he never asked for. He is falsely imprisoned far
+  from home, buried alive in a cheap crate beside a corpse, and dug out. He loses Yara. He gains
+  a father, and has to decide what to do about the years in between.
+
+## Elju **[C]**
+
+The resident priest of Hadol. Found Xybwa and raised him. Mentor, father figure, teacher of the
+texts, the history of the people, and the ways of Xyhura.
+
+- **Model.** Eli, Samuel's mentor: "heavy," apparently quite fat; wishy-washy; never
+  disciplined his own properly.
+- **The flaw you gave him, which I had missed.**
+  **He has taken bribes, from time to time, to pervert his judgment.** Mostly faithful to his
+  office — but not entirely, and not rarely enough. **[C]** This is a better flaw than mere
+  permissiveness: the man who taught Xybwa the law has sold verdicts under it.
+- **The other flaw.** He never disciplined Agnemnas, though he raised him. And he disapproves of
+  Xybwa going into the Hollow but never actually stops him — the same permissiveness, smaller
+  stakes, same man. **[C]**
+- **What he is not.** Not Agnemnas' father, and not a villain. You were explicit. His failures
+  are weakness, not malice. **[C]**
+- **What he does not know.** He never knew Tipherac personally; she was from out of town and
+  simply chose his temple as a safe place to leave a baby. So Elju cannot explain Xybwa's
+  origins, which is why the explanation has to come from Aliton. **[C]**
+- **Guilt.** He feels responsible for Agnemnas and is determined not to repeat the mistake with
+  Xybwa. **[C]**
+
+## Agnemnas **[C]**
+
+The antagonist. An orphan from infancy, raised by Elju after his parents were killed. Once a
+promising disciple. Now late middle age, so the land has grown up around his reputation: Xybwa
+will never have known him personally.
+
+- **Name.** *agne* (lost) + *minas* (memory): "lost memory." Dual meaning you chose — the
+  forgotten knowledge his parents hunted, and the parents themselves, who died when he was a
+  baby and of whom he has no memory at all.
+- **Parents.** Archaeologists of pre-kingdom Abraknyr — people who dug up the antiquities of
+  earlier civilizations. Their work was a violation of a lesser precept of Xyhura (not one of
+  the ten): the command not to learn the ways of the surrounding nations and their gods. In a
+  confrontation with a rival faction they were killed.
+- **The heresy.** He witnessed genuine miracles and reasoned his way to pluralism, then to
+  agnosticism: the Holy Spirit is a force, not a Person — something to be manipulated rather
+  than worshipped. To him Xyhura is an impersonal power source. This is the core of him.
+- **Exposure and prophecy.** His pluralism became known among the priests at the temple. One of
+  his colleagues then prophesied the power he would obtain.
+- **The crime.** He stole the sacred originals from the temple altar — the laws and the gems
+  belonging to the tribes. The result is the land's *Ichabod*: the glory has departed.
+- **[C] No lock was defeated.** He was a priest of standing — Elju's disciple, his pluralism known among the
+  priests, his face familiar to every guard in the precinct — so the temple was open to him and the guard
+  existed for threats from outside the walls. What the theft required was not cunning but the willingness
+  to walk to an altar he had served at. **[I]** That is the stronger shape: nothing dramatic happened, no
+  watchman was bribed, no door was broken, and the horror is how ordinary it was.
+- **[P] The men at the door are still out there.** The guard that night is now a set of ordinary strangers
+  Xybwa can meet on the road, each carrying the one small thing he did. See *the witnesses* in
+  [06-story-continuity.md](06-story-continuity.md).
+- **Authority.** Twofold, and both real: spiritual (a former priest who knows the rituals and
+  laws well enough to pervert them) and political or military (a governorship, a command of
+  troops, the ability to move men). He mingles the holy with the unholy and wields fear as a
+  tool.
+- **The mirror.** He had a priest for a father too.
+
+## Aliton ("Al") **[C]**
+
+Xybwa's father. Treasure-hunter and sometimes bounty-hunter. This is the character the truncated
+transcript hid, and the canon was wrong about him: **he did not abandon Xybwa, and he did not
+know the boy existed.**
+
+- **Working name.** You first called him **Wym**, then replaced it. *Wym* is retired. **[X]**
+- **Name.** *alu* (oak) + *etan* (firm, strong), with *alith* (truth) sounding underneath — a
+  phonetic echo of the Greek for truth, chosen deliberately.
+- **How he meets Xybwa.** He *seems* to stumble on the boy during the quest and offers his
+  skills, saying the adventure will lead to interesting treasure. He is lying about the reason.
+  **[C]**
+- **The lie underneath.** He has been **paid to follow and spy on Xybwa**. He took the job only
+  out of curiosity — wondering whether this boy could possibly be the son he was told had been
+  stillborn. **[C]**
+- **The reveal.** Xybwa discovers he is being spied on; there is a scene of betrayal; and out of
+  that comes the whole story of his abandonment. Then the reunion: Xybwa learns his father has
+  been feeding false information to the people who hired him. **[C]**
+- **His conversion.** He is not a believer at first. Through the road and the boy he becomes
+  fond, then protective, and finally a devoted follower of Xyhura — and a father who follows his
+  son's calling rather than his own trade. **[C]**
+- **Skills.** Detecting hidden things, disarming traps, reading old texts and old men. He is the
+  party member who opens what is locked and finds what is buried.
+- **[I]** He is the story's second conversion, and the quiet one. Agnemnas watched miracles and
+  concluded God is a machine. Aliton watched a boy and concluded God is a father. Same evidence,
+  opposite direction — that symmetry is the spine of the middle act.
+- **[?]** When exactly he learns the truth (that the stillborn story was a lie), and whether it
+  was Tipherac's deathbed confession. See [07-open-questions.md](07-open-questions.md).
+
+## Tipherac ("Tiph") **[C]**
+
+Xybwa's mother. *tipha* (beauty) + *prach* (flower), "beautiful flower." Nicknamed Tiph, which
+should land as a near-miss on "Tiffany" for the player.
+
+**She is not a passive absence. She chose this.**
+
+- **From out of town.** Elju never knew her. She came looking for a place to leave a baby where
+  she knew he would be safe, and chose the temple — the house of God — deliberately. **[C]**
+- **Why she left.** Her relationship with Aliton was strained to breaking: he was absent for
+  long stretches, and she was repulsed by some of what he did for money. He was sometimes a
+  thief, he took bounties on men and captured them by any means, and he was hired to kill
+  dangerous beasts. Every job might have been the one he did not come back from, and she could
+  not face raising a child with an absentee father who might die, or be hanged, or worse. **[C]**
+- **The lie.** She was pregnant and Aliton knew it. During one extended absence she gave birth,
+  left the baby at the temple, and told her husband the child had been stillborn — a late-term
+  miscarriage, already buried while he was away. She never confronted him with the truth of how
+  she felt. **[C]**
+- **How the truth came out.** Aliton learned it years later, and eventually discovered Xybwa
+  only because he was hired to follow him. **[C]** You floated a deathbed confession; that is
+  still open.
+- **How the player learns all this.** Only through Aliton's dialogue with Xybwa. No flashbacks
+  required, no letters necessary. **[C]**
+- **[I]** She is the reason the story's central lie is a *mercy* lie, told by someone with
+  decent motives and no courage — which is exactly the shape of Elju's bribes and of Agnemnas'
+  apostasy. Three characters, one failure mode: good reasons, wrong action.
+
+## Yara **[C]**
+
+A feral girl about Xybwa's age who lives alone in a forest far from the temple, in a tree house
+she built herself. She joins him for a large part of the story. She speaks Xybwa's language, but
+crudely — the words are there, the grammar is a child's. She hunts and forages. Your touchstones:
+Nell, and a female Tarzan.
+
+- **Name.** *yar* (forest) + *yura* (honeycomb), phonetically merged; the source name was
+  *Ya'ara*, shortened in spelling to *Yara*.
+- **Relationship.** She and Xybwa attach hard. A slight romance develops. Aliton cleans her up
+  and begins civilizing her as they travel — manners, speech, clothes.
+- **Fate.** She is killed, and Xybwa has to carry it. His emotional loss is the content.
+- **Her contribution.** Forest skills: tracking, foraging, traps, and herbs that heal or poison.
+  She is the party member who makes the wilderness survivable.
+- **Gaps.** Who raised her, or didn't; when she dies and at whose hand.
+
+## Hamal **[C]**
+
+An old man, Xybwa's cellmate in a prison far from Hadol. Late in life, emaciated from
+malnourishment, and he dies in the cell — of disease and want — which is what makes the escape
+plan possible at all.
+
+- **Name.** *Hamal* (ha-MAAL) = compassion, pity. From Hebrew *chamal*, "to have compassion";
+  you preferred the *Hamal* transliteration. **[C]**
+- **His death is load-bearing.** He dies in the cell; his body is to be taken out in a cheap
+  wooden crate for burial; Xybwa is smuggled out in that same crate, drugged to appear dead.
+  **[C]**
+- **What happens to him.** Buried with Xybwa. Then **he revives** — a side effect of the divine
+  encounter that saves Xybwa, in deliberate reference to the bones of Elisha. He wakes
+  bewildered, struggles out of the grave, does a double take at it, and wanders off into the
+  nearby forest, muttering, with no idea what to do next. **[C]**
+- **Tone.** Comic. You called it "a humorous thought," and the contrast with the burial scene —
+  which is the darkest in the game — is the point. **[C]**
+- **Later.** A reunion with Xybwa is possible and available, not yet written. **[?]**
+- **Backstory.** Copilot's "former scholar or minor noble who fell from grace" is unratified.
+  **[P]**
+
+## Kireen **[C]**
+
+A prophet. Sent by Xyhura to dig Xybwa out of a filled grave at night. *kireen* (kee-REEN) =
+ray of light, from Hebrew *keren*.
+
+- **Presence.** He rescues Xybwa, gives him guidance or prophecy, and then the player may never
+  see him again — except in whatever village or town he happens to live in, where he can offer
+  more wisdom or side work. **[C]**
+- **Origin of the beat.** You noted the burial-and-rescue derives from an episode of *The
+  Twilight Zone* or *The Outer Limits* — the two are hard to tell apart.
+- **[P]** A prophet named "ray of light" sets up a clean payoff: the manifestation Makrin'ra
+  ("the great light from above") is the thing Kireen is a small copy of. Let him say it once —
+  that he is a *kireenwa*, a glimmer, not the light.
+
+## Din **[C]**
+
+Xybwa's pet koorog — a "giant spider" as the boy sees it, though the species is about the size of
+a large dog, and the leg span is what makes it look huge. A **red** koorog: more orange than
+red, with legs of dark red-orange, almost blood-like but rustier in tone. Trainable only by very
+dedicated trainers; domesticated koorogs are genuinely rare, which is why most people find them
+frightening or repulsive. Nicknamed **Din-din** — a twelve-year-old's silliness, which is the
+joke. *Din* = friend, companion, with a connotation of faithfulness.
+
+## Xyhura **[C]**
+
+The almighty Creator of the universe. Never seen in bodily form. Communicates audibly at times,
+and through dreams and visions. Name is a phonetic reimagining of the Hebrew YHWH and a fusion of
+the past, present, and future of the verb "to be" — so the name is a sentence about time. Always
+"capitalized" with the glyph in text, except in willful or ignorant disrespect.
+
+*(Your older notes call Him "Jehovah" and the nation Israel-parallel material "YHWH"; the canon
+in-world name is Xyhura throughout. The medieval setting and Israelite structure stand.)*
+
+---
+
+## Group dynamics worth protecting **[I]**
+
+- **The three fathers.** Elju (who raised him), Aliton (who is his, and was kept from him), and
+  Xyhura (who called him). The emotional spine is Xybwa learning what each of the three is good
+  for, and that none substitutes for the others.
+- **The mirror.** Agnemnas is what Xybwa becomes if he treats the calling as a career.
+  Agnemnas had a priest for a father too.
+- **Three mercy-lies.** Tipherac lies to spare herself a confrontation; Elju takes money to bend
+  verdicts; Agnemnas rewrites God into a mechanism. All three are the same small betrayal of
+  something entrusted, and Xybwa is the boy who keeps having to live inside the consequences.

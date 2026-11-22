@@ -1,0 +1,300 @@
+newmtl PantsTEX
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/PantsLeather.jpg"
+
+newmtl UpperShoeTEX
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/UpperShoeLeather.bmp"
+
+newmtl LowerShoeTEX
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/LowerShoeFixed.bmp"
+
+newmtl PantsTEX_LowerTorso
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/PantsLeather.jpg"
+
+newmtl BeltTEX
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/BeltTEX.bmp"
+
+newmtl UpperTorsoLowerC
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/LowerTorsoUpperTEX.bmp"
+
+newmtl UpperTorsoOuterC
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/UpperTorsoOuter.jpg"
+
+newmtl Skin
+d 1
+Ns 1
+Ni 0
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/SkinTex.jpg"
+
+newmtl UpperTorsoLowerC_UpperTorso
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/UpperTorsoLowerTEX.bmp"
+
+newmtl Skin_RightUpperArm
+d 1
+Ns 1
+Ni 0
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/SkinTex.jpg"
+
+newmtl Skin_RightForearm
+d 1
+Ns 1
+Ni 0
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/SkinTex.jpg"
+
+newmtl UpperShoeTEX_RightWristband
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/ShoeLeather.jpg"
+
+newmtl Wood01
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/3DCanvasTextureWood-Bokote.bmp"
+
+newmtl Skin_RightFist
+d 1
+Ns 1
+Ni 0
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/SkinTex.jpg"
+
+newmtl Skin_LeftUpperArm
+d 1
+Ns 1
+Ni 0
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/SkinTex.jpg"
+
+newmtl Skin_LeftForearm
+d 1
+Ns 1
+Ni 0
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/SkinTex.jpg"
+
+newmtl UpperShoeTEX_LeftWristband
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/ShoeLeather.jpg"
+
+newmtl Skin_LeftHamd
+d 1
+Ns 1
+Ni 0
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/SkinTex.jpg"
+
+newmtl Skin_Neck
+d 1
+Ns 1
+Ni 0
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/SkinTex.jpg"
+
+newmtl HairTEX
+d 1
+Ns 1
+Ni 0
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/HalfHairFixedRotatedEmbossed.jpg"
+
+newmtl Skin_Head
+d 1
+Ns 1
+Ni 0
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/SkinTex.jpg"
+
+newmtl EarsTEX
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/OuterEarsTEX.jpg"
+
+newmtl EyesTEX
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/EyesTEX.jpg"
+
+newmtl MouthTEX
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/MouthTEX.jpg"
+
+newmtl CheeksTEX
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/CheeksTEX.jpg"
+
+newmtl PantsTEX_RightThigh
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/PantsLeather.jpg"
+
+newmtl PantsTEX_RightForeleg
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/PantsLeather.jpg"
+
+newmtl UpperShoeTEX_RightUpperShoe
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/UpperShoeLeather.bmp"
+
+newmtl LowerShoeTEX_RightShoe
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/LowerShoeFixed.bmp"
+
+newmtl PantsTEX_LeftThigh
+d 1
+Ns 1
+Ni 0
+Ka 0.87843138 0.87843138 0.87843138
+Kd 0.87843138 0.87843138 0.87843138
+Ks 1 1 1
+Km 0
+map_Kd "C:/Users/Corey Finney/Documents/Xybwa's Quest/XQ/Stuff/MOD/CHAR/XY/PantsLeather.jpg"
+

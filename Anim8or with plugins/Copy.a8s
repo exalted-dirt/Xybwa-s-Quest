@@ -1,0 +1,95 @@
+/*
+  Name: Copy Primitive Plugin
+  Copyright: 2006
+  Author: Llyr Carter
+  Date: 10/11/06
+  Description: Plugin for Anim8or v0.95 that adds a spherical cylinder primitive
+
+  you need to name one of your shapes Copytarget for this to work
+  if you change the copy target this shape will update when you resize.
+10/12/2006 - added texture coordinates
+*/
+
+#plugin("object", "mesh", "copy");
+#parameter("x_scale",float,1.0,0.0,100.0,scale,scale_x);
+#parameter("y_scale",float,1.0,0.0,100.0,scale,scale_y);
+#parameter("z_scale",float,1.0,0.0,100.0,scale,scale_z);
+#return($copy);
+
+#button(25, 25, 2, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000003000, 0x0000005800, 0x0000008c00, 0x0000012600, 0x0000022300, 0x0000042180, 0x00000820c0, 0x0000102060, 0x0000182040, 0x00000c2080, 0x0000062100, 0x0000032200, 0x0000018400, 0x000000c800, 0x0000007000, 0x0000002000, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000);
+
+object $curentObject;
+shape $copy;
+shape $fshapes[1];
+shape $targetShape;
+meshdata $targetMesh;
+point3 $currentPoint;
+int $shapeCount;
+int $shapeCounter;
+int $targetMeshPointCount;
+int $targetMeshPointCounter;
+int $targetMeshShapeCount;
+int $targetMeshShapeCounter;
+int $sideCount;
+int $sideCounter;
+int $targetIndex;
+
+int $texTargetIndex;
+point2 $texCoord;
+
+float $x_scale, $y_scale, $z_scale;
+
+$x_scale = parameter("x_scale");
+$y_scale = parameter("y_scale");
+$z_scale = parameter("z_scale");
+
+$curentObject = project.curObject;
+$shapeCount = $curentObject.GetShapes($fshapes);
+
+/*it would be great if parameters could be strings.*/
+string $sTarget;
+$sTarget = "Copytarget";
+
+
+
+for $shapeCounter = 0 to $shapeCount -1 do
+{
+	if( $fshapes[$shapeCounter].name == $sTarget)
+	{
+		$copy.Open();
+		$targetMesh = $fshapes[$shapeCounter].GetMeshData();
+		$targetMeshPointCount = $targetMesh.GetNumPoints();
+		$targetMeshShapeCount = $targetMesh.GetNumFaces();
+		/*add the points.*/
+		for $targetMeshPointCounter = 0 to $targetMeshPointCount -1 do
+		{
+			$currentPoint = $targetMesh.GetPoint($targetMeshPointCounter);
+			$currentPoint.x = $currentPoint.x * $x_scale;
+			$currentPoint.y = $currentPoint.y * $y_scale;
+			$currentPoint.z = $currentPoint.z * $z_scale;
+			$copy.AddPoint($currentPoint);
+		}
+		/*add the faces*/
+		for $targetMeshShapeCounter = 0 to $targetMeshShapeCount -1 do
+		{
+			$copy.OpenFace(0,FACE_HAS_TEXCOORDS);
+			$sideCount = $targetMesh.GetNumSides($targetMeshShapeCounter);
+			for $sideCounter = 0 to $sideCount - 1 do
+			{
+				$targetIndex = $targetMesh.GetFacePointIndex($targetMeshShapeCounter,$sideCounter);
+				$texTargetIndex = $targetMesh.GetFaceTexCoordIndex($targetMeshShapeCounter,$sideCounter);
+				$texCoord = $targetMesh.GetTexCoord($texTargetIndex);
+				$copy.TexCoordN($copy.AddTexCoord($texCoord));
+
+				$copy.VertexN($targetIndex);
+				
+			}
+			$copy.CloseFace();
+		}
+		$copy.Close();
+	}
+	
+		
+}
+
+

@@ -1,0 +1,218 @@
+/*
+  Name: arch way Primitive Plug-in
+  by Bob_I_Ts
+  www.anim8or.org
+*/
+
+#plugin("object", "mesh", "arch way");
+
+#parameter("width", float, 40.0, 0.5, 1000.0, scale, scale_x);
+#parameter("hight", float, 20.0, 0.5, 1000.0, scale, scale_y);
+#parameter("length", float, 10.0, 0.5, 1000.0, scale_z);
+#parameter("divisions", int, 8, 1, 10);
+#parameter("cieling depth", float, 5.0, 0.1, 1000.0, scale);
+#parameter("angle", float, 90.0, 1, 90);
+
+#return($pac);
+#button(24, 24, 2, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000, 0x00003ffffc, 0x0000200004, 0x0000207e04, 0x0000218184, 0x0000220044, 0x0000240044, 0x0000240024, 0x0000280024, 0x0000280014, 0x000030000c, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000);
+
+shape $pac;  
+float $angle,$depth,$hig,$wid;
+float $dep,$sid;
+float $pi,$div,$x,$y,$sect;
+int $adex[100],$bdex[100],$cdex[100],$ddex[100];
+int $i,$j,$k,$count;
+point3 $p;
+
+$wid = parameter("width");
+$hig = parameter("hight");
+$depth = parameter("length");
+$div = parameter("divisions");
+$dep = parameter("cieling depth");
+$angle = parameter("angle");
+
+$dep = $hig - $dep;
+$sid = $wid/2 - $sid;
+$pi = 3.141592653589793*$angle/360; 
+$j = 1;
+$k = 1;
+
+
+$pac.Open();
+$i = 0;
+
+/*top left and back*/
+$p.x = -$wid/2;
+$p.y = $hig;
+$p.z = 0;
+$pac.AddPoint($p);
+$p.z =  -$depth;
+$pac.AddPoint($p);
+
+/*top right and back*/
+$p.x = $wid/2;
+$p.y = $hig;
+$p.z = 0;
+$pac.AddPoint($p);
+$p.z =  -$depth;
+$pac.AddPoint($p);
+
+/*bottem left and back*/
+$p.x = -$wid/2;
+$p.y = 0;
+$p.z = 0;
+$pac.AddPoint($p);
+$p.z =  -$depth;
+$pac.AddPoint($p);
+
+/*bottem right and back*/
+$p.x = $wid/2;
+$p.y = 0;
+$p.z = 0;
+$pac.AddPoint($p);
+$p.z =  -$depth;
+$pac.AddPoint($p);
+
+for $i = 1 to $div do
+{
+	$sect = $sect + ($pi/($div/2));
+	$x = $sid*sin($sect);
+	$y = $dep*cos($sect);
+	$p.x = $x;
+	$p.y = $y;
+	$p.z = 0;
+	$adex[$i] = $pac.AddPoint($p);
+	$p.z = -$depth;
+	$bdex[$i] = $pac.AddPoint($p);
+	$p.x = -$x;
+	$cdex[$i] = $pac.AddPoint($p);
+	$p.z = 0;
+	$ddex[$i] = $pac.AddPoint($p);	
+	$count = $i;
+}
+$adex[$count+1] = 1;
+$bdex[$count+1] = 1;
+$cdex[$count+1] = 1;
+$ddex[$count+1] = 1;
+
+
+$pac.OpenFace(0, 0);
+$pac.VertexN(1);
+$pac.VertexN(0);
+$pac.VertexN(4);
+$pac.VertexN(5);
+$pac.CloseFace();
+
+$pac.OpenFace(0, 0);
+$pac.VertexN(1);
+$pac.VertexN(3);
+$pac.VertexN(2);
+$pac.VertexN(0);
+$pac.CloseFace();
+
+$pac.OpenFace(0, 0);
+$pac.VertexN(2);
+$pac.VertexN(3);
+$pac.VertexN(7);
+$pac.VertexN(6);
+$pac.CloseFace();
+
+$pac.OpenFace(0, 0);
+$pac.VertexN(0);
+$pac.VertexN($ddex[$count]);
+$pac.VertexN(4);
+$pac.CloseFace();
+
+$pac.OpenFace(0, 0);
+$pac.VertexN($adex[$count]);
+$pac.VertexN(2);
+$pac.VertexN(6);
+$pac.CloseFace();
+
+$pac.OpenFace(0, 0);
+$pac.VertexN($cdex[$count]);
+$pac.VertexN(1);
+$pac.VertexN(5);
+$pac.CloseFace();
+
+$pac.OpenFace(0, 0);
+$pac.VertexN(3);
+$pac.VertexN($bdex[$count]);
+$pac.VertexN(7);
+$pac.CloseFace();
+
+$pac.OpenFace(0, 0);
+$pac.VertexN($ddex[$count]);
+$pac.VertexN($cdex[$count]);
+$pac.VertexN(5);
+$pac.VertexN(4);
+$pac.CloseFace();
+
+$pac.OpenFace(0, 0);
+$pac.VertexN($bdex[$count]);
+$pac.VertexN($adex[$count]);
+$pac.VertexN(6);
+$pac.VertexN(7);
+$pac.CloseFace();
+
+/*hmm*/
+$pac.OpenFace(0, 0);
+$pac.VertexN(0);
+$pac.VertexN(2);
+$pac.VertexN($adex[$j]);
+$pac.VertexN($ddex[$j]);
+$pac.CloseFace();
+
+$pac.OpenFace(0, 0);
+$pac.VertexN(3);
+$pac.VertexN(1);
+$pac.VertexN($cdex[$j]);
+$pac.VertexN($bdex[$j]);
+$pac.CloseFace();
+
+$pac.OpenFace(0, 0);
+$pac.VertexN($ddex[$j]);
+$pac.VertexN($adex[$j]);
+$pac.VertexN($bdex[$j]);
+$pac.VertexN($cdex[$j]);
+$pac.CloseFace();
+
+
+while($j + 1<= $div)
+{
+	$pac.OpenFace(0, 0);
+    	$pac.VertexN($cdex[$k]);
+	$pac.VertexN($cdex[$k+1]);
+	$pac.VertexN($ddex[$j+1]);
+	$pac.VertexN($ddex[$j]);
+	$pac.CloseFace();
+	$pac.OpenFace(0, 0);
+    	$pac.VertexN($adex[$k]);
+	$pac.VertexN($adex[$k+1]);
+	$pac.VertexN($bdex[$j+1]);
+	$pac.VertexN($bdex[$j]);
+	$pac.CloseFace();
+	$pac.OpenFace(0, 0);
+	$pac.VertexN(1);
+	$pac.VertexN($cdex[$j+1]);
+    	$pac.VertexN($cdex[$j]);
+    	$pac.CloseFace();
+	$pac.OpenFace(0, 0);
+    	$pac.VertexN($ddex[$k]);
+	$pac.VertexN($ddex[$k+1]);
+	$pac.VertexN(0);
+    	$pac.CloseFace();
+	$pac.OpenFace(0, 0);
+	$pac.VertexN(2);
+	$pac.VertexN($adex[$k+1]);
+    	$pac.VertexN($adex[$k]);
+    	$pac.CloseFace();
+	$pac.OpenFace(0, 0);
+	$pac.VertexN(3);
+    	$pac.VertexN($bdex[$k]);
+	$pac.VertexN($bdex[$k+1]);
+    	$pac.CloseFace();
+	$j = $j + 1;
+	$k = $k + 1;
+}
+$pac.Close();

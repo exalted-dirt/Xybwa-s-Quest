@@ -1,0 +1,43 @@
+# Created with Anim8or 1.00
+# Object "GenericHead":
+
+newmtl Xybwa.SkinTEX
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1
+Ns 752.6
+map_Ka SkinTex.jpg
+map_Kd SkinTex.jpg
+
+newmtl Xybwa.EarsTEX
+Ka 0.878 0.878 0.878
+Kd 0.878 0.878 0.878
+Ks 1 1 1
+Ns 752.6
+map_Ka OuterEarsTEX.jpg
+map_Kd OuterEarsTEX.jpg
+
+newmtl Xybwa.EyesTEX
+Ka 0.878 0.878 0.878
+Kd 0.878 0.878 0.878
+Ks 1 1 1
+Ns 752.6
+map_Ka EyesTEX.jpg
+map_Kd EyesTEX.jpg
+
+newmtl Xybwa.MouthTEX
+Ka 0.878 0.878 0.878
+Kd 0.878 0.878 0.878
+Ks 1 1 1
+Ns 752.6
+map_Ka MouthTEX.jpg
+map_Kd MouthTEX.jpg
+
+newmtl Xybwa.CheeksTEX
+Ka 0.878 0.878 0.878
+Kd 0.878 0.878 0.878
+Ks 1 1 1
+Ns 752.6
+map_Ka CheeksTEX.jpg
+map_Kd CheeksTEX.jpg
+

@@ -1,0 +1,117 @@
+/* uv block by R.Watson made for learning purpose's*/
+
+#plugin("object", "mesh", "uv block");
+#parameter("x", float, 100.0, 1.0, 9999,scale,scale_z);
+#parameter("y", float, 100.0, 1.0, 9999,scale,scale_z);
+#parameter("z", float, 100.0, 1.0, 9999,scale,scale_z);
+#parameter("u scale", float, 1.0, -1000, 1000,scale_x);
+#parameter("v scale", float, 1.0, -1000, 1000,scale_y);
+#parameter("offset u", float, 0.0, -1.0, 1.0);
+#parameter("offset v", float, 0.0, -1.0, 1.0);
+
+#return($box);
+#button(24, 24, 2, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000000000, 0x0000001800, 
+0x0000001800, 0x0000000000, 0x0000000000, 0x0000001800, 0x0000001800, 0x0000001800, 
+0x0000001800, 0x0000001800, 0x0000001800, 0x0000001800, 0x0000001800, 0x0000001800, 
+0x0000001800, 0x0000001800, 0x0000001800, 0x0000001800, 0x0000000000, 0x0000000000, 
+0x0000000000);
+
+shape $box;
+float $x,$y,$z,$a,$b,$c;
+float $u,$v,$ou,$ov;
+int $index[9],$i;
+point3 $p;
+
+$x = parameter("x");
+$y = parameter("y");
+$z = parameter("z");
+$ou = parameter("offset u");
+$ov = parameter("offset v");
+$u = parameter("u scale");
+$v = parameter("v scale");
+
+$u = $u + $ou; /*includes the offset*/
+$v = $v + $ov; /*includes the offset*/
+/* point generation method used in Steve's mesh_1.txt script */
+for $a = 0 to $x step $x do {
+    for $b = 0 to $y step $y do {
+        for $c = -$z to 0 step $z do {
+            $index[$i] = $box.AddPoint(($a, $b, $c));
+            $i = $i + 1;
+        }
+    }
+}
+
+/* uv direction is set to match anim8or viewpoints */
+
+/*left face and texture*/
+$box.OpenFace(0, 4);
+$box.TexCoordN($box.AddTexCoord(($ou,$ov)));
+$box.VertexN($index[0]);
+$box.TexCoordN($box.AddTexCoord(($ou,$v)));
+$box.VertexN($index[2]);
+$box.TexCoordN($box.AddTexCoord(($u,$v)));
+$box.VertexN($index[3]);
+$box.TexCoordN($box.AddTexCoord(($u,$ov)));
+$box.VertexN($index[1]);
+$box.CloseFace();
+
+/*right face and texture*/
+$box.OpenFace(0, 4);
+$box.TexCoordN($box.AddTexCoord(($ou,$ov)));
+$box.VertexN($index[5]);
+$box.TexCoordN($box.AddTexCoord(($ou,$v)));
+$box.VertexN($index[7]);
+$box.TexCoordN($box.AddTexCoord(($u,$v)));
+$box.VertexN($index[6]);
+$box.TexCoordN($box.AddTexCoord(($u,$ov)));
+$box.VertexN($index[4]);
+$box.CloseFace();
+
+/*up face and texture*/
+$box.OpenFace(0, 4);
+$box.TexCoordN($box.AddTexCoord(($ou,$ov)));
+$box.VertexN($index[3]);
+$box.TexCoordN($box.AddTexCoord(($ou,$v)));
+$box.VertexN($index[2]);
+$box.TexCoordN($box.AddTexCoord(($u,$v)));
+$box.VertexN($index[6]);
+$box.TexCoordN($box.AddTexCoord(($u,$ov)));
+$box.VertexN($index[7]);
+$box.CloseFace();
+
+/*bottem face and texture*/
+$box.OpenFace(0, 4);
+$box.TexCoordN($box.AddTexCoord(($ou,$ov)));
+$box.VertexN($index[0]);
+$box.TexCoordN($box.AddTexCoord(($ou,$v)));
+$box.VertexN($index[1]);
+$box.TexCoordN($box.AddTexCoord(($u,$v)));
+$box.VertexN($index[5]);
+$box.TexCoordN($box.AddTexCoord(($u,$ov)));
+$box.VertexN($index[4]);
+$box.CloseFace();
+
+/*front face and texture*/
+$box.OpenFace(0, 4);
+$box.TexCoordN($box.AddTexCoord(($ou,$ov)));
+$box.VertexN($index[1]);
+$box.TexCoordN($box.AddTexCoord(($ou,$v)));
+$box.VertexN($index[3]);
+$box.TexCoordN($box.AddTexCoord(($u,$v)));
+$box.VertexN($index[7]);
+$box.TexCoordN($box.AddTexCoord(($u,$ov)));
+$box.VertexN($index[5]);
+$box.CloseFace();
+
+/*back face and texture*/
+$box.OpenFace(0, 4);
+$box.TexCoordN($box.AddTexCoord(($ou,$ov)));
+$box.VertexN($index[4]);
+$box.TexCoordN($box.AddTexCoord(($ou,$v)));
+$box.VertexN($index[6]);
+$box.TexCoordN($box.AddTexCoord(($u,$v)));
+$box.VertexN($index[2]);
+$box.TexCoordN($box.AddTexCoord(($u,$ov)));
+$box.VertexN($index[0]);
+$box.CloseFace();

@@ -1,0 +1,1 @@
+Next is to work texture coordinates into ground models. Try setting x and y values to half of x1 and y1

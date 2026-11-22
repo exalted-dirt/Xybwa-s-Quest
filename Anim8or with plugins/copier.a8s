@@ -1,0 +1,79 @@
+/* copier.a8s
+   Author: XLoom 2006
+ */
+
+#plugin("object", "mesh", "Meshmultiplier");
+#parameter("Mesh index", int, 1, 1, 100);
+#parameter("Nr of copies", int, 1, 1, 100);
+#parameter("X-Axis increment", float, 10, -500, 500, scale_x);
+#parameter("Y-Axis increment", float, 0, -500, 500, scale_y);
+#parameter("Z-Axis increment", float, 0, -500, 500, scale_z);
+
+#return($multipliedMesh);
+
+shape $multipliedMesh;
+
+object $curObject;
+int $curMeshIndex;
+
+$curObject=project.curObject;  /* Get current object */
+$curMeshIndex=parameter("Mesh index"); /* Index of mesh that must be multiplied */
+
+shape $shape, $shapes[1];      /* Shapes and shape */
+
+$curObject.GetShapes($shapes); /* Get all shapes in current object */
+
+int $shapeIndex;
+$shapeIndex=0;
+
+point3 $increment;
+$increment.x=parameter("X-Axis increment");
+$increment.y=parameter("Y-Axis increment");
+$increment.z=parameter("Z-Axis increment");
+
+while($shapes.size>0) {
+  $shape=$shapes.pop();/* Pop shape from shapes */
+
+  /* Check if shape is selected and that it is a mesh */
+  if($shapeIndex==$curMeshIndex) {
+
+    if($shape.GetKind()==SHAPE_KIND_MESH) {
+
+    int $i, $j, $copyNr;
+
+      /* Start creating copies */
+      for $copyNr=0 to (parameter("Nr of copies")-1) do {
+      point3 $position;
+      $position=$position+$increment;
+
+        /* Copy points (vertices) */
+        for $i=0 to ($shape.GetNumPoints()-1) step 1 do {
+          point3 $newPoint;
+          $newPoint=$shape.GetPoint($i)+$position;
+
+          $multipliedMesh.AddPoint($newPoint);
+        }
+
+        /* Copy faces */
+        for $i=0 to ($shape.GetNumFaces()-1) step 1 do {
+
+          $multipliedMesh.OpenFace(0, 0);
+
+          for $j=0 to ($shape.GetNumSides($i)-1) step 1 do {
+
+            int $pointIndex;
+            $pointIndex=$shape.GetFacePointIndex($i, $j) + ($copyNr * $shape.GetNumPoints());
+
+            $multipliedMesh.VertexN($pointIndex);
+          }
+
+          $multipliedMesh.CloseFace();
+
+        }
+
+      }
+
+    }
+  }
+  $shapeIndex=$shapeIndex+1;
+}

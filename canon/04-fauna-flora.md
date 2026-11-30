@@ -145,7 +145,9 @@ forms, which is how the folk taxonomy in the next section got started in the fir
 
 **Deliberately not *rog*.** The canon's rule is that *rog* covers arthropods *because of the
 exoskeleton*, and this animal has no shell — only hardened barb tips. Calling it a shelled thing would
-be the one place the language lies. The centipede is a *rog*. The slime is not.
+be the one place the language lies. The centipede is a *rog*. The slime is not. **And it is not *sab*
+either**, which is now a real answer rather than a shrug: that class is named for a hide, and there is no
+pelt on this animal to take (see [01](01-vrak-language.md) §10).
 
 **[X] Struck from the naming.** *Sapar* ("the great basin") and *Apar* ("earth") were the first
 attempt and are dead: they named it for the bowl, which is the one feature it hides. The root **sap**
@@ -323,11 +325,16 @@ will actually meet.**
 ### The name **[P]**
 
 **Aparseb** — *apar* + *seb*, "soil-turner". It is a **description rather than a word**, and that is the
-language being honest: Vrak has no term for *beast* at all (§10's missing list), so the animal is named
-for the job it does, the way the slime is named for the fruit it resembles. Those are the bestiary's two
-youngest names, made two different ways — **a comparison and a job** — and both are compounds with no
-root behind them. It says the same thing twice: the Vrak name what they meet by what it looks like or
-what it does, and save the old roots for things they have always had.
+language being honest: **the animal is named for the job it does**, the way the slime is named for the
+fruit it resembles — **a comparison and a job**, both compounds with no root behind them. It says the
+same thing twice: the Vrak name what they meet by what it looks like or what it does, and save the old
+roots for things they have always had.
+
+**[C] What has changed since is the class word, and the argument has to change with it.** This entry used
+to rest on a gap — "Vrak has no term for *beast* at all" — and the gap closed when *sab* was coined (the
+hide and the beast at once), so *Aparseb* is no longer the best the language can do, and no longer the
+newest name either: *kersab*, "horn-beast," is later and uses *sab* outright. **The name stands; what it
+was offered as evidence for does not.**
 
 *Mire coon*, *bank coon* and *water raccoon* are **glosses, not names**, and they cannot even be rendered
 in Vrak yet — the lexicon has no word for **water**, none for **mud**, none for **bank**. *Aparseb* is
@@ -520,22 +527,23 @@ bud, or a finger, without moving its body in. A short frame turns on the spot. A
 pin** — put a boot on it and twenty legs are still working. Speed, reach, no bulk, and a venom that
 makes the next hour useless. Nothing about it is strong. Everything about it is quick.
 
-### The name **[P]** — two registers
+### The name **[C]** — one name, and a label the scribes keep
 
-**The written name is an entomologist's name, and that was the fault in it.** *saprog* is accurate the
-way a museum label is accurate: it says where the animal lives and what it is made of, which is exactly
-the information nobody needs while standing in a nursery. The canon's own habit is the other way round —
-*Hadol* / *Xyhudol*, *Gavar* / *Manarog-gav* — so this gets the same treatment, and for the same reason:
-**the register tells you who is talking.**
+**It was the written name, and that was the fault, so it is not a name any more.** *saprog* is accurate
+the way a museum label is accurate: it says where the animal lives and what it is made of — the
+information nobody needs while standing in a nursery. Keeping it as a "register" did not save it, because
+the canon's two registers exist for a written form that says something the street cannot: *Xyhudol*
+against *Hadol*, *Manarog-gav* against *Gavar*. *saprog* says **less** than *dakar*, not more.
 
-| | Name | Built from | Who says it |
+| | Word | Built from | Who uses it |
 |---|---|---|---|
-| Written | **saprog** | sap + rog, "the bowls' shelled one" | scribes, maps, anyone distinguishing it from other shelled things |
-| Spoken | **dakar** | *dakar*: to pierce, to sting; **a sting** | everyone else, always |
+| The name | **dakar** | *dakar*: to pierce, to sting; **a sting** | everyone, always |
+| The label | *saprog* | sap + rog, "the bowls' shelled one" | a catalogue entry, a map legend, a temple list — a page, never a mouth |
 
-**The formal name describes where it lives; the everyday one describes what it does to you** — which is
-the right way round, because *when you need the word you are usually already being bitten.* A name that
-has to be explained is not the name a swamp worker uses when he sees one on a rim.
+**What a Vrak says is what the animal does to him**, which is the right way round, because *when you need
+the word you are usually already being bitten.* **The label still has work** — a scribe sorting the
+shelled things needs a line that says *this one, at the bowls* — and a label is allowed to be dull, as
+long as nobody calls it the animal's name.
 
 **And the language was missing the root.** Vrak had no word for piercing at all — not a sting, not a
 needle, not a spear going in — which is strange for a language with barbs, hooks and arrowheads in its
@@ -697,7 +705,7 @@ place, a drained place, a place where nothing buds any more.
 - Whether anybody *keeps* them, the way the coon's nursery deterrent implies a holding pen exists. A
   penned centipede is either a terrible idea or a very good scene.
 
-## The feather-hand **[C]** — **Natkap**, the crag clamp
+## The feather-hand **[C]** — **Natkap**
 
 **A bird taller than a man and a half, standing on its toes, that cannot fly and does not need to.**
 Feathers, a raptor's hooked beak, **legs that stop as stumps under the chest, and three toes to a foot
@@ -707,11 +715,12 @@ flight feathers should be, a **pincer**: two hard jaws closing on each other, th
 **Yours [C]:** a bird throughout, feathered, with the hooked beak; flightless and upright; short, stubby
 legs with three long toes on each foot; the wing's finger bones fused into the clamp; and the chimeric
 read — bird, spider, and something centaur-like about the stance. **Two and a half metres to the crown**,
-the size of the giant flightless birds in the picture books, and **the heaviest thing in this bestiary
-that is not the narog**. Most of that height is chest and neck **on top of the struts**: the body rides
-high, the legs proper are stumps tucked underneath, and the feathers are dun and slate with a paler head,
-so **on a ledge in crag light it reads as a boulder until it moves** — which is how a party gets close
-enough for the fight to be forced.
+the size of the giant flightless birds in the picture books, and ~~**the heaviest thing in this
+bestiary that is not the narog**~~ **(superseded 2026-11-27: the *dam* outweighs it several times
+over — see The standing, below)**. Most of that height is chest and neck **on top of the struts**: the
+body rides high, the legs proper are stumps tucked underneath, and the feathers are dun and slate with a
+paler head, so **on a ledge in crag light it reads as a boulder until it moves** — which is how a party
+gets close enough for the fight to be forced.
 
 **It lives in the mountains, at the mouths of caves — not in them [C].** Crags, overhangs, and above all
 the **apron of dry gravel outside a cave mouth**, above the treeline and above the weather. **It is a
@@ -909,6 +918,61 @@ away in front, rock on both sides, **one way past, and the bird standing in it.*
   Baiting it out should feel like a discovery, and it should work exactly once.
 - **The clamp is the fear and the beak is the damage.** Keep them separate in the player's head: one is
   health, the other is control. It is the difference between a hard fight and an unfair one.
+
+## The carrion bird **[C]** — **Gorkan**, the dark wing
+
+**A raven the country grew itself.** Black, heavy-billed, **fifty-five to sixty-five centimetres from
+bill to tail** and a kilo and a half of it — **fair size and some strength**, which is the whole reason
+anyone ever tied a message to one. **[C] Dark, plain and unafraid:** it does not hold ground, does not
+mob, does not come at a person, and **eats carrion** — the dead of the valley, the gut pile, the
+afterbirth, the midden. A bird of the aftermath rather than of the hunt.
+
+**[C] It carries very small parcels and nothing more.** A message tube, a ring knotted in cloth, a pinch
+of something in a pouch: that is the ceiling. Not a bird you load but a bird you **trust with a little**,
+which is why the post uses it for words and not for goods. See the station in [03](03-places.md).
+
+**[C] Wild ones have little to do with Xybwa or his party.** They are not territorial and not
+confrontational; a gorkan will sit on a fence post while the party walks past and go back to what it was
+doing. It is scenery with a beak, and it should stay scenery.
+
+- **[I] Which is what makes it usable as weather.** The one thing a carrion bird tells you is that
+  something nearby is dead or dying, so **a gorkan on a roof is a mood instrument**: a party that notices
+  it has picked up an audience has learned something without being told. Use it once, and never as a
+  jump scare.
+- **[I] And it is why nobody kills them.** The bird that cleans the field and the yard is left alone by
+  custom rather than law — which is also how a post gets its stock without a breeding programme worth
+  describing.
+
+### What it is to the post **[C]**
+
+**This is the courier bird.** A carrion bird trains for food and a painted roof more easily than anything
+else in the country, it is strong enough for a tube, and it is calm enough that a loft full of them is a
+danger to nobody — **the training is the roof insignia and the pay is the feed** (see
+[03](03-places.md)).
+
+**[C] The temple keeps its own line and does not take from the wild.** A post stocked by catching is a
+post with no stock: every bird must be caught, held and taught a roof, and each one lost costs the same
+labour again. So the loft **breeds** — a pair is capital, the young hatch in the loft and never know
+another roof, and **a bird raised there is trained from its first flight**, which is the only reason a
+network of painted roofs works at all. **[I]** A station is therefore a farm without a field: stock
+counted in pairs, a line kept rather than a hunt, and the groomers' work is husbandry as much as
+handling.
+
+**[C] And every station bird is marked, in case one falls.** A dye, a clip in the flight feathers, a
+ring — the station's own mark, so **a bird that comes down three valleys away is still somebody's bird**
+and can be returned, or its fall reported. The parcel is no help in that: **a tube tied to the leg says
+where the bird was going, not where it belongs**, and a bird that has lost it says nothing at all. So the
+mark carries the origin and the parcel carries the destination, and a found bird with one and not the
+other still answers half a question. **[P]** The manner of the mark is a design choice; canon only needs
+it to read at a glance to a groomer and to survive weather.
+
+### The name **[C]**
+
+**Gorkan** — *gor* + *kan*, **"dark wing."** *Kan* is the class word the bestiary already uses, the Vrak
+naming birds for the limb rather than for flight (§10); *gor* is a **new root**, and the lexicon had no
+word for black at all — which is the sort of gap a bird will fill. Plural **nagorkan**. The name says
+what you see and says nothing about the post, which is right: the wild bird had it long before anyone
+tied a tube to its leg.
 
 ## The yamit **[C]** — the sea-barb: a hedgehog built like a sea cow
 
@@ -1413,10 +1477,11 @@ mark outside the sixteen is struck. *HOG-wah*.
   jumper", the canon *-wa* diminutive, and a word that needs exactly three consonants to write. Any
   one alone would be a guess.
 - **[C] Plural: *nahogwa*.**
-- **[?] Classification.** It falls outside both named classes — *rog* is decided by the shell and this
-  animal is furred, *kan* by the wing and it has none. Three of the bestiary's mammals now sit outside
-  the taxonomy (this, the soil-turner, the furrow fox), which suggests the canon has no class word for
-  a furred animal yet.
+- **Classification: *sab*, the hided.** *Rog* is decided by the shell and this animal is furred; *kan*
+  by the wing and it has none — so it falls to the third class, **the one named for the feature that
+  decides it**, and the word is ***sab*** **[P]** (see [01](01-vrak-language.md) §10). **This entry is
+  where the gap was first counted** — three mammals then, five now — and the word that closes it is
+  **hide** rather than fur, because a class built on a coat would have lost the hairless *dam*.
 
 ### Unclean **[C]** — to the Vrak
 
@@ -1450,11 +1515,293 @@ inconsistency — it is how food rules actually behave.
 - **How the town regards it** — pet, pest or meat — is unstated. A leashed animal in a town with a
   granary is usually all three at once, and which one the game shows first is a writing decision.
 
+## The dragon **[P]** — ***Nyrsur***, "river-drowning," worn ***sur***
+
+**Provenance [C].** The author's own painting, made in junior high school and added to the canon on
+2026-11-27. **The two heads are two views of one head:** the sheet is a study, and the profile at the
+upper right is the same animal turned — not a two-headed thing. **The brown is the paint, not the
+animal** (see Colour). **The fan and the horn are anatomy; the rest of the composition is not** —
+and the fan is a **frill**, not a wing (see below).
+
+**What the sheet gets wrong, and why.** The legs are **too long** — a crocodile's are short and
+sprawled; the brown is a palette choice; the horn is **too long and too black**; and **the eye mask is
+a juvenile flourish**, struck. **The long neck is right, for a reason the painting does not show:** it
+is not a reach, it is a **strike**.
+
+### The animal
+
+**A long, low, semiaquatic predator — six to seven metres nose to tail, most of it neck and tail, and
+perhaps a tonne.** That is **half the *dam* and two or three times a *tob***, which is the weight a
+swimmer wants: heavy enough to hold something under, light enough not to sink itself. Built so that
+the body never has to leave the water to kill.
+
+**The legs are short, thick and sprawled.** Elbows and knees out to the sides, belly close to the
+ground, no gait worth the name on dry land. **It does not run:** it **shoves** — along a bank, up a
+slope, into the reeds — and the limbs are for that, and for holding a bank while the water does the
+work.
+
+**The neck is long and folded, and the fold is the point.** Not a swan's reach but a **striking**
+neck, carried in a shallow S with the head low, and it **springs** — the whole length straightening at
+once. So the animal can lie with its body under the surface and its head at the surface, and take
+something at the waterline **without moving its mass.** A heron's trick at a crocodile's size: **the
+neck is the reach, and the body is the ambush.**
+
+**The head is broad and flat, with one short horn** — **pale, darkening at the tip, worn blunt**, and
+good for shoving a rival or levering a carcass rather than for goring. **[C] There is no mask:** the
+black around the eyes in the painting was a juvenile flourish, and the face is plain hide under a
+heavy brow. The eyes read **red** in low light. **The mouth is wide and full of teeth** — gripping and
+holding rather than shearing — and it does not let go.
+
+**The fan is a frill, and it is not a wing [C].** A membrane round the neck on **struts of
+cartilage** — the ribs the painting shows are cartilage, which is why the fan is light enough to carry
+and folds flat — pleated shut against the shoulders and **snapped open in a ring around the head**, so
+that the animal is suddenly **twice as wide as it was.** It is **a threat and a radiator**, and it is
+the painting's pose: reared, frill open, mouth open, **on a bank with its back to the water.**
+
+**[C] A fan, not a limb: it has no wing and cannot fly.** **[I] And the threat is not a bluff:** the
+*tob*'s crest promises what the *tob* cannot do, and this animal can do exactly what the spread says.
+
+**[C] The crest is not hair.** Hair is the mammal's structure — a follicle and a filament — and no
+reptile has one. It is also the *tob*'s material and the *tob*'s trade, and a scaled animal wearing it
+would blur the one coat this bestiary actually sells. **[C] What the painting shows is a ridge of
+enlarged, pointed scales** along the neck and spine — an iguana's spines, a bearded dragon's beard,
+the same keratin as the hide and continuous with it. **[I] So the crest is armour rather than a coat:** it
+does not mat, does not shed and does not hold water, which is what an animal that lives in a river
+wants. **Dark at the tips**, so the ridge reads green-black against the olive back.
+
+### The beard **[C]** — the animal's gauge
+
+**[C] Under the jaw hangs a wattle of bare skin** — not scale and not hair, but the turkey's answer: a
+fold of naked skin over erectile tissue, slack at rest and **filling with blood until it stands out
+from the throat.** **[C] It is not a threat display** — the frill does that — **it is a state**, and it
+reads on **two axes that are kept apart on purpose:**
+
+- **Colour is temperature.** Pale grey when the animal is cold, **purple when it is hot:** the blood in
+  the wattle is the blood warming the animal, so it is showing you its own thermostat.
+- **Size is season.** Slack and short for most of the year; **in breeding condition it fills and hangs
+  low.** **[C] "In season" is a state and not a feeling** — a few weeks a year when the animal is
+  physiologically ready to mate, which shows in the wattle, in a slackened appetite and in how close it
+  lets anything come.
+
+**[C] Which makes it the most useful thing on the animal.** A reptile's speed is its temperature: cold,
+it is a log with teeth, too slow to strike far and too cold to get the fire going; hot, it is the animal
+the frill is warning you about. **So the beard is a thermometer you can read from a boat** — pale, and
+you have time; purple, and you do not.
+
+**[C] And the two axes answer different questions, which is why they are separate.** **Purple and
+short** is an animal that is warm and hunting. **Purple and long** is an animal that is warm and
+**courting** — and a courting *sur* has something on its mind, which is the one time of year it can be
+approached. **[P] Offered, if you want the sound:** in season it calls, low and far-carrying, and that
+is how a river village knows the water has one.
+
+**[C] And it is where the painting's purple belongs:** the tufts hanging under the jaw, not a fan on
+the neck. **The frill is what the animal means to do; the beard is what it is able to do.**
+
+### How it kills
+
+**It takes what comes to drink.** It lies in **still, shallow water** — a reed edge, a lake margin,
+the warm silt of the marsh — body submerged, neck folded, and waits; when something puts its head down
+at the water, the neck springs, the jaws close, and the animal **rolls and holds it under.**
+**Everything it kills is drowned.**
+
+- **The water is the weapon, not the teeth. [I]** The teeth hold; the water kills — which is why the
+  mouth is broad and gripping rather than a blade, and why the animal has no speed to speak of.
+- **The bank is the table.** It hauls the carcass onto a bank to eat, so **a *sur*'s bank is a place
+  with bones on it**, and river people read a bank the way they read a road.
+- **It is territorial about water, not ground. [P]** Two of them will share a long river and fight
+  over a **stretch of shallows.** **The *dam* holds a crossing; the *sur* holds the still water away
+  from one** — the place people must pass and the place animals must drink are not the same place.
+- **The *tob*'s fan does nothing here. [I]** A *sur* does not size up what comes to drink; it takes
+  what comes. So a drover keeps the herd off still water at dusk, and **the *tob*'s crest stays a
+  defence against the *dam*** — one animal that can be bluffed, and one that cannot.
+
+### Fire **[C]** — and it is literal
+
+**The animal breathes fire, and the fire is chemistry.** [I] Two glands behind the jaw: one holds a
+**volatile oil** rendered from the fat of what it eats, the other a **peroxide and a catalyst.** They
+meet in the throat, the reaction throws heat and oxygen into the oil mist, and what leaves the mouth
+is a **short jet of flame** — a bombardier's trick with a fuel that will actually catch. **Not a cone
+and not a stream:** a few paces, a handful of times, and then it is out.
+
+**[I] The cost is the design.** The fuel is made of fat, so **a lean *sur* cannot burn and a fed one
+can**; the glands are good for a handful of shots; and the animal is **afraid of its own fire**, which
+is why it fires away from itself and across water, and why **a struck throat** is the best thing that
+can happen to a man fighting one.
+
+**[I] And it closes the split in the animal's life.** The water is how it **kills**; the fire is how it
+**keeps** — it drowns what it catches and burns anything that comes to take the carcass. **The frill
+is the warning before the fire: an open frill means leave, and the animal would rather you left.**
+
+### Colour **[P]** — not brown
+
+**The brown is the paint [C].** **[P] The animal is olive-green above and cream below** —
+countershaded, because a hunter that lies at the surface is looked at from above by birds and from
+below by fish, and neither should see it. **The frill takes the same two colours** — olive on its
+outer face, which is the back's colour, and cream within. **The horn is pale, dirty yellow, darkening
+at the tip.** **The purple is the beard's** (above) and it is the only bright thing on the animal. So
+the painting's white is the frill's inner face, its purple is the beard, and the brown is the one
+thing on it that is not.
+
+### Name **[P]** — *Nyrsur*, worn *sur*
+
+**The scribes write *Nyrsur*** — *nyr* (the river) + *sur* (to drown, a drowning): **"the river's
+drowning."** Spoken it is ***sur***, the modifier dropping and the thing surviving, as *Manarog-gav*
+wears to *Gavar* and *sabgol* to *gol*.
+
+- **The root: *sur*** — to drown, to hold a thing under; **a drowning.** Paradigm *suru* (drowns) /
+  *surak* (drowned) / *surur* (will drown); pl. *nasur*.
+- **Why the deed and not the horn.** The canon names animals for what they do — *tob* bears, *dam*
+  stands, *dakar* stings — and the *tob* entry already ruled that **a mane is not a deed.** A horn is
+  the same kind of thing: a feature. The method is holding something under until it stops, so the name
+  is the drowning.
+- **Why the scribes add the river.** Their habit is to put the classification in the label (*saprog*,
+  "the bowls' shelled one"), and *Nyrsur* says what it does and where at once. The folk name keeps only
+  the deed, which is the part that matters at the water.
+- **The class is *sab*, the hided — and this is the entry where the key earns its keep.** The class is
+  decided by the covering: **shell, else wing, else hide.** A frill is **skin on cartilage**, not a
+  wing, so a dragon lands with the beasts. **[I] It is worth keeping:** the Vrak word for a dragon
+  carries no promise of flight, because the animal cannot fly.
+
+### What it is not
+
+- **Not two-headed [C].** The sheet is a study.
+- **Not a flyer [C].** It has no wing, only a fan.
+- **Not the *dam*.** That animal is the heaviest thing on four legs, stands in a ford and does not
+  swim; this one swims, and what it spreads is a frill.
+- **[P] And it settles the tutorial's art.** The boy in the Hollow draws **these** — a beast he has
+  heard of and never seen — which is why the horn and the teeth are in the right places and every
+  proportion is wrong, and why **he gives it wings it does not have** and a mask it does not wear.
+  **The animal has no wing; the drawings do, because dragons have wings.**
+
+### Open **[?]**
+
+- **Whether it flies at all.** Recommendation: no. A flying animal this size and this wet is a
+  different and much more expensive creature.
+- **Whether the fire is literal.**
+- **How many, and whether it is solitary.** A river with one in it is a rumour; a river with a pair is
+  a closed road.
+- **Whether the Vrak hunt it**, and what a man is called who has.
+- **Whether it is unclean, or merely dangerous** — different questions here, as the jumper and the
+  *tob* showed.
+- **Its size against the *dam*.** A tonne is a guess that keeps it under the heaviest land animal.
+
+## The tower dragon **[P]** — ***mor***, "the terror"; ***morwa*** in one mouth
+
+**Provenance [P].** No sheet and no painting: this animal comes from the story rather than from a
+drawing, and its *name* belongs to a character rather than to the bestiary — see *the witch's hill*
+in [03-places.md](03-places.md).
+
+### The four limbs, and what they cost
+
+**[C] Two legs and two wings — four limbs, where a heraldic dragon has six.** The wings are the
+**forelimbs**: the same bones as an arm, one to a side, and there is no third pair to walk on. Four
+consequences follow, and all of them are the design:
+
+- **It cannot walk and fly.** On the ground it goes on its **wrists** — wing folded, knuckle down,
+  body hunched forward — a slow, ugly shamble with no gait worth the name. There is no quadruped
+  version of this animal to fall back on.
+- **It cannot take off from flat ground.** The first wingbeat costs more than a standing start can
+  pay, so it **launches from height** and lands where it means to. This is why a tower is not
+  decoration: it is the only place from which the animal can hunt.
+- **It cannot carry.** No hands, and the feet are perching grips. It cannot lift a sheep and cannot
+  lift a person — which is why the treasure under it is not its hoard (see *the bower*).
+- **One strike, then a climb. [I]** The kill is a **drop**: it falls on a thing, grips, and the fall
+  does the work. Miss, and it must laboriously get back up — so it takes what will not dodge, and it
+  waits.
+
+### The size ceiling
+
+**A flying animal is light, and this one is built as high as the ceiling allows.** Body about **2 m**
+nose to tail-tip, **wingspan 7–8 m**, **mass 35–45 kg** — half again a man, and nothing at all like
+the *sur*, which is a tonne because it never has to leave the ground. Hollow bones, a deep keel, and a
+breast that is a third of the body's mass.
+
+**[I] The wingspan is the whole animal.** At seven metres it can cross the valley in a few beats and
+cannot turn inside a room; at two metres of body it can kill a man with one strike and cannot carry
+him off. **[I] Which is the right size for a roof:** big enough that the drop is decisive, small
+enough that it must come down to you.
+
+### No fire, and why **[C]**
+
+**It does not breathe fire.** **[I] The reason is the one thing the two dragons share: the fire is
+what keeps the *sur* on the ground.** The fuel is rendered fat, the glands are heavy, and an animal
+carrying them cannot also carry a breast and hollow bones — so the river dragon gave up flight and
+kept the flame, and this one gave up the flame and kept the air. **The fire and the wings are one
+trade made two ways**, and each animal is the price of the other.
+
+**[I] So what waits on the tower is silent.** No glow, no warning, no sound but the wings — the
+animal is a shape against the sky and then it is on you. **The *sur* announces itself, because a
+warning is cheaper than a fight; this one has nothing to announce with**, which is the whole
+difference between a river and a roof.
+
+### The bower **[P]** — not greed
+
+**It collects bright things, and it is not hoarding.** The behaviour is a **bower**: a display built
+to be looked at, arranged and re-arranged, and the point is to be seen. It is the bird's answer, not
+the miser's. **[I] What it wants is contrast** — pale against dark, hard against soft, one bright
+thing set in a ring of dull ones — so a heap of coins interests it less than a single polished stone
+laid where the light will find it.
+
+**[I] And it cannot rob anybody.** With no hands and no carrying, it takes what it can grip in a foot,
+one piece at a time, from whatever is already in the room. **A bower is built out of what is within
+reach** — and on this tower, everything within reach is hers.
+
+**[I] Which makes the strongroom the quarry and the stock the material.** The arrangement is hers and
+the animal's at once, and the one object it returns to is the one that looks least like the rest:
+**the black stone.**
+
+### It is not tame **[I]**
+
+**It does not bond, does not come when called, and cannot be handled.** It **tolerates** a tower and a
+person because both are useful — height, and a larder that keeps itself stocked — and either could
+stop being useful. **[I] The animal's own account is the honest one:** it is not guarding her gold,
+it is **nesting in it**, and she is simply the largest thing in the room that has not yet been worth
+the drop. See *the witch's hill* in [03](03-places.md) for the arrangement from her side.
+
+### Against *Nyrsur*
+
+| | ***Nyrsur***, the river-drowning | ***mor***, the tower's |
+|---|---|---|
+| Class | *sab* — the frill is not a wing | *kan* — the wings are wings |
+| Build | 6–7 m, about a tonne, sprawled | 2 m body, 7–8 m span, 35–45 kg |
+| Deed | drowns what comes to drink | drops on what comes under it |
+| Fire | fuel, glands, a short jet | none — the fuel would cost it the air |
+| On the ground | shoves; cannot run | shambles on its wrists; cannot launch |
+| Announced by | the frill, the fire, the bank | nothing |
+| Holds | still water | height |
+
+**[I] They are not close kin, and the Vrak key does not care.** The classes are decided by the
+covering — shell, else wing, else hide — so a flightless river animal and a flying one land in
+different classes, which is the key working correctly and being wrong about descent.
+
+### The name **[P]**
+
+**The Vrak word for dread is *mor*, and it is younger than the fear.** The lexicon had no word for it
+at all: *xyb'nif* carries anger and lust, *arira* carries the grave, and nothing carried dread —
+because a people two hundred and fifty years into a broken covenant had never needed to name the
+thing. **[I] The word came in from the hill country with the animal**, a regionalism that spread
+because what it named spread, which is why it is missing from the old vocabulary and in every mouth
+below the hill.
+
+**The country calls it *mor*, "the terror." Minas calls it *morwa*, "little terror"** — *-wa*, the
+canon diminutive that makes *xybwa* a small flame and *tobwa* a foal. **[I] The suffix is the whole
+relation:** one syllable of affection between a woman and the thing that would eat her.
+
+**[?] Open:**
+- How it came to the hill, and whether there are others of its kind.
+- What it eats when nobody is climbing the tower.
+- Whether it can be driven off, and what that would cost.
+- Its age, and whether a young one can fly at all.
+
 ## Imaginary dragons **[C]** — not fauna
 
 The creatures Xybwa "fights" in the tutorial are drawings: poorly drawn dragons, as if the boy
 drew them himself, animated jerkily. They cannot hurt him. They exist to teach the player the
-controls with no stakes at all.
+controls with no stakes at all. **Nothing is drawn on anything [C]:** there is no sheet, no
+charcoal and no wall — **the child's hand is the art style, not an object in the room.** The dragons
+are still **shown**, and the player still fights them; what they are not is **hung up, painted or
+propped anywhere**, so no scrap of *sab* belongs in the Hollow and there is nothing there for the boy
+to have made with his hands.
 
 **[C] The scene, as you describe it.** It happens in the **Hollow**, the cave a short walk from town,
 and the boy is **narrating himself** — a hero on a quest for some hidden treasure — while he fights.
@@ -1475,6 +1822,850 @@ ten tablets in a temple he cannot enter, written in a language he has not been t
 
 **[X]** "Doodle Drakes" — you liked the joke but rejected the name. They do not need a name
 in-world; they are not real.
+
+## The pack-beast **[C]** — ***tob***, "the bearer" **[P]**
+
+**Provenance [C].** The author's own drawing, made long before this canon and added to it on
+2026-11-27 — an **old** sheet, with a large ink blot on the neck repaired by hand before it was shown.
+**The blot is restoration, not design**, and the cross-hatched patches on cheek, shoulder, flank and hip
+are **the coat**: the animal is settled as **spotted**, so the hatching is a pattern rather than the
+artist's shading.
+
+### The animal
+
+**A tall, long-legged, short-coated quadruped built like a draft animal** — deep chest, long neck
+carried out level rather than arched, a long thin tail ending in a brush, and a long blunt-muzzled head
+with small pointed ears and a dark mouth. **Single hard hooves**, not pads and not toes.
+
+**The coat is spotted, in a palette a camel would recognise.** **Golden brown ground, spots a shade
+darker** — a Holstein's pattern in natural colours rather than a breed registry's black and white. The
+spots sit on the cheek, the shoulder, the flank and the hip, which is exactly where the drawing puts its
+hatching.
+
+**The crest is hair, not horn.** A mane of **stiff bristles** runs from the poll over the withers to the
+rump, **short and thin over the neck and thickest from the withers back**, and it is **erectile** — flat
+along the spine at rest, standing when the animal is alarmed or hot. It is a hog's bristle grown long, not
+a set of quills, and it behaves like hair: it **mats, moults, splits at the tips and greys with age**. The
+drawing's ragged left-hand tips are an old animal, not a broken fan. **And it is a maturity feature rather
+than a birth coat:** a *tobwa* is born with a short, soft back and no crest at all (see Foals).
+
+**[C] Size: mule-sized — 1.45–1.55 m at the withers, 380–450 kg.** With the crest up it stands about
+1.75 m, a hand above a man's shoulder; with the crest flat it is a large mule and nothing more. **The
+number is set by the boy, not by the cargo:** Xybwa at twelve is about 1.45 m, so the withers are at his
+eye and the back at his chest — **he can throw a pad on from the ground and mount from a bank**, with no
+handler and no stool. Anything taller needs help, and a story about a child leaving town needs the
+animal to be his to saddle.
+
+**[I] The most important marking is not on the animal: it is the harness's track — and there are two of
+them, because there are two trades.** A **pack** animal has the crest **clipped in a band down the
+spine**, because hair under a pad mats, holds sweat and rubs, and a matted pad is a saddle sore inside a
+week: a working pack animal wears a **pale stripe down its back**, and that stripe is how anyone tells a
+beast that is owned and worked from one that is not. **A foal has no crest to clip**, so the stripe marks
+the working adult and not ownership in general — until its back is furnished there is nothing on the
+animal to read at all.
+
+**[I] A draft animal is not clipped at all, and this is the better detail of the two.** A yoke or a collar
+sits **on the neck and the shoulders**, not on the back — and that is the one stretch of the animal where
+the crest is already **short and thin**, because the neck is the part that bends and a standing mane
+across it would be a liability rather than a periscope. **The animal left the yoke seat bare before anyone
+thought of a yoke.** What little bristle is there is still **parted, not cut**: the harness is set into a
+**parting**, the hair lying either side of the bearing edge, so nothing is pressed flat and nothing mats.
+A pad is the opposite case — it creeps and twists with every step, over the tall part of the crest — which
+is why the pack trade clips and the draft trade only combs. **So the two trades leave different marks** —
+the pack animal a long band, the draft animal a **parting worn permanent at the neck and a bare
+yoke-patch of hide beneath it**, with the rest of the crest full. A team animal therefore keeps its mane,
+its gauge and its silhouette, and looks **wilder** than a string of pack animals; a teamster reads
+condition off the crest the same way a drover reads a string's.
+
+**Which is why the mark has to be read, not just seen.** A pack animal's band grows out over a season —
+which is why a stolen pack animal is hard to hide — and a draft beast's parting fills in faster, but the
+yoke-patch stays pale far longer than the hair takes to cover it. **A working draft animal is also never
+seen without its harness**, so a team animal loose in a field with a bare withers is a runaway and not a
+wild one.
+
+### Foals **[C]** — the coat inverts, and the crest comes late
+
+**[C] A *tobwa* is born spotted like a deer fawn** — a **paler, redder ground** than the adult's gold,
+with **cream spots in rows** down the back and flanks. So the animal is **spotted from birth and never
+plain**; what changes is the polarity. **At maturity the contrast inverts:** the ground goes gold, the
+spots go a shade darker than it, and the neat rows break up into the scattered patches on the drawing. A
+grown *tob* is the negative of the animal it was born as.
+
+**[C] The bristles are a maturity feature.** A foal's spine carries only the short birth coat; the crest
+**comes in as the coat turns**, and the two changes are one event — which is why the yard dates a beast by
+its back rather than by its teeth. **A foal therefore has nothing to clip and nothing to read:** the pale
+stripe of a working animal cannot be put on it, and the gauge that tells a drover whether a beast will
+take a load does not exist yet. **You read a foal the way you read a shaved animal — by the ears and the
+tail** — and a foal cannot be loaded with any confidence at all.
+
+**[I] Which is a small piece of the world's law.** The animal is not a beast of burden until it is
+furnished like one: **the crest and the work arrive together.** A foal is cheap, portable and impossible
+to disguise — it looks like a foal — and a beast bought young is bought on trust in its breeding, which
+is the only reason anyone in this canon cares whose *tob* a *tob* is.
+
+**[I] And it explains the draft patch.** A draft foal is yoked **before** there is a crest to part, so a
+team animal carries a lifelong bare yoke-patch rather than a parting that fills in — the harness made the
+mark before the hair could.
+
+### What the crest is for — three jobs, one structure
+
+**[I] 1. It is a periscope.** A grazer with its head down in tall grass is invisible: the body is under
+the grass and the head is in it. The crest is the only part of the animal that is reliably **above** the
+sward, so the herd keeps track of itself with every head down — and it is tallest at the **withers**
+because that is the highest point of an animal standing in grass, not because shoulders are showy. **It
+thins over the neck for the opposite reason:** the neck is the part that bends all day, and stiff bristles
+laid across a joint that flexes are a liability, so the animal keeps its mane where the spine is straight.
+This is the load-bearing explanation: it is why the structure exists at all, and why the animal is a herd
+animal rather than a solitary one.
+
+**[I] 2. It is the whole defence.** The animal has no horns, no tusks and no canines worth the name.
+**Erecting the crest doubles its silhouette in a second**, and a standing mane at a man's shoulder reads
+as "not worth the argument" to anything that hunts by eye. **It is a bluff and the animal knows it**: a
+*tob* that erects is not going to charge, it is going to stand still and look large — which is why a
+drover's answer to a raised crest is to keep talking and keep walking.
+
+**[P] The animal that bluff is aimed at now has a name.** It is the *dam* (below): a predator that
+**judges size before it commits**, because a lame leg is a death sentence it cannot outrun — so a *tob*
+that erects is telling it a lie it has no way to check. **A *tobwa* has no crest and no lie**, which is
+why foals are kept in the middle of the string.
+
+**[I] 3. It is a crop.** Bristle is what a brush is made of, and the clip supplies **brushes, brooms and
+the stuffing of pads** — the one part of the animal that pays for itself while the animal is still
+alive. Modest, and real: a hog's bristle is the same material, and the same trade.
+
+**[I] And the crest is a gauge, which is what handlers actually use it for.** Flat crest, settled animal;
+crest up, something is wrong. **A pack-beast cannot be loaded while the crest is up** — you wait, or you
+calm it — so in practice the crest is how a drover reads the whole string at a glance, and a standing
+mane in a market is an incident. **Shaving costs the drover that gauge**, which is the trade a working
+animal makes: a pad is worth more than a signal, so a shaved beast is read by its **tail and ears**
+instead, and drovers insist they can. Some can. **A draft team pays nothing for its harness**, so a team
+animal still reads at a glance — which is the sort of thing teamsters are insufferable about.
+
+### Working life
+
+**[C] It is a beast of burden — pack first, draft second — that will tolerate a rider, and the
+distinction is the point.** The canon already has a mount — the migrant centipede, which is fast,
+particular and ridden — and this animal is the opposite trade: **slow, dull, steady and cheap**, walking
+all day at a pace a man can keep and stopping when it is told. A ride animal must be quick and
+responsive; a cargo animal must be neither. **That is why it can be saddled without becoming a mount:**
+it will carry a person the way it carries a load, at the speed of a load.
+
+- **How a load goes on.** Panyards on a frame, or a pad on the **shaved strip**; nothing is tied across a
+  standing crest, because a strap over bristles mats them, and a drover who did it once would not do it
+  twice. **The shaved band is the harness**, in the sense that matters: it is the part of the animal the
+  work is done to. **The draft harness is the same idea without the razor** — see below.
+- **The teams, and the heavier freight. [I]** A single beast carries panyards; **a span pulls a wagon**,
+  and the heaviest work — timber, building stone, the harvest, freight over the crossing — goes in
+  **four**-beast teams. Hitched, it will lean into a collar all day at a walking pace, which is the whole
+  of what a wagon asks. **The harness is set into the part at the neck**, where the bristles are thinnest
+  anyway, which is why the draft teams are the ones that keep a mane, and why the shaved stripe a boy's
+  beast wears is the mark of the *smaller* trade rather than of work itself.
+- **The gait.** A long four-beat walk with a wide stride, and a heavy run with the **crest streaming
+  back** flat along the spine — the one time the mane helps it move, since a flat crest is a fairing. It
+  does not gallop far and does not need to.
+- **The hooves and the road. [I]** A hard single hoof on a heavy animal wears a track into any ground it
+  uses twice — and canon's word for *the track a thing wears by repeated passage* is **gav**, the root
+  under Gavar. **This is the animal that wears it.** The road is a *gav* because the *tob* walks it, in
+  file, and the etymology stops being decorative — and a wagon, which is what turns a worn track into a
+  rut, is the same animal again.
+- **Water is the constraint.** A beast this size working in heat drinks enormously, which is why a route
+  is a list of **stations** and not a line on a map — the same reason the crossing is remembered as
+  wells and cairns rather than as distance (see [03-places.md](03-places.md)).
+
+**[C] Riding: yes, at a walk, and that is the whole of it.** At mule size an adult can sit on it and a
+child rides it comfortably; it will keep a walk and a heavy jog all day and will not gallop usefully,
+which makes it a **transport** animal and leaves the centipede the fast travel. **The saddle is a pad on
+the shaved strip** — no frame, no stirrups worth the name — and the consequence is social rather than
+mechanical: **a boy on a *tob* is riding a beast that is visibly borrowed from work.** Everyone can see
+the shaved back. That is a better detail than a saddle would be.
+
+**[I] The spots earn their keep.** Dark spots on a gold ground **break the outline** exactly where a
+predator's eye looks for a continuous edge, and a *tob* at rest in tall dry grass is a field of shadows
+rather than a shape. The crest says *I am here*; the coat says *I am not one thing*. An animal can
+afford both because they answer different questions — and a spotted animal is the easiest thing in this
+bestiary to draw at gameplay size, which is not nothing.
+
+### Name **[P]** — ***tob***, "the bearer"
+
+**You are right that the spines are the wrong name, and the reason is worth writing down.** The animals
+the Vrak actually meet in a yard are **clipped**; the draft teams that keep a full crest are the
+**minority**, the heavy trade rather than the everyday one, so a name taken from the mane would be true
+of the few and false of the many. And more than that: **this canon names animals for acts, not
+ornaments.** *Hogwa* is the leap, *dakar* is the sting, *garad* is the grazing. The sea-barb is named for
+its barb because the barb is what it **does** — it is the defence. A mane is not a deed; it is a thing
+you cut off, or part around a yoke.
+
+**So the name is the work, and the work is a word the language is missing.** *To bear, to carry a load*
+is on the "still needed" list — the one verb a people with a pack animal cannot do without — so the
+animal **is** the verb: ***tob***, **to bear, to carry; a bearer**. Plural **natob**. A calf is
+***tobwa***, "little bearer," on the canon *-wa*, the same diminutive that gives *hogwa*.
+
+- **[I] Why a bare root and not a compound.** This animal is older than the road and older than the town.
+  The bestiary's compounds are all coinages about **new** things — *Natkap*, *Yadud*, the withdrawn
+  *Nayat* — and its oldest names are single roots: *khol*, *dud*, *rok*, *nif*. A beast that carried the
+  crossing is a root, and a compound would date it.
+- **Dropped, for the record.** ***Nayat* / *Nait***, "the many-barbs" — built for quills, withdrawn with
+  them. ***Gav***, "the track-wearer" — the right idea with the wrong neighbour, since *Gavar* is already
+  the trench, and two *gav* words in one sentence is a puzzle rather than a name. **And a spotted name of
+  any kind:** herders do not name animals for their pattern. Breed-and-pattern naming is a fancier's
+  habit, and this beast has been in the family for as long as anyone has kept anything.
+
+### What it is not
+
+- **[C] Not a horse, and canon has no horses.** The bestiary already says so, in the struck list under
+  the feather-hand. This animal is **the thing the Vrak have instead**, which is why every description of
+  it reaches for the comparison and why the comparison is always slightly wrong: **mule-sized, spotted,
+  no arched neck, no speed worth the name, and its mane grows on the wrong side of the neck.**
+- **[C] Not *rog* and not *kan*: it is *sab*, the hided.** No shell, no wing, so it falls to the third
+  class — and at this size it is the animal that made the gap expensive: **a people with a beast of
+  burden and no word for the class it belongs to** is a hole in the language, not a quirk of the
+  bestiary. **The hole is filled** (see [01](01-vrak-language.md) §10): *sab* is the hide and the beast,
+  because the word is a tanner's, and a tanner's animal is what he takes off it.
+
+### Eaten? **[C]** — no, and not for the jumper's reason
+
+**The Vrak do not eat it, and it is not unclean.** A working animal is **capital**: it ploughs, it
+carries, it walks to market and back, and it is worth more alive than dressed by an order of magnitude.
+So the refusal here is **economic and unremarkable** — nobody has to rule on it, and a family that ate
+one would be pitied rather than censured. That is a different mechanism from the little jumper, whose
+refusal rests on habit or a priest's word, and the difference is worth keeping: **one animal is refused
+because of what it is, the other because of what it is worth.**
+
+**[I] Which makes famine legible.** In a bad year the beast that is never eaten is eaten, and everybody
+in the town knows what it means when a neighbour's pack-beast is missing. No dialogue required.
+
+### Open **[?]**
+
+- **Colour is settled:** golden ground, darker spots. The exact shade, and how far the spots run down the
+  legs, are not — the drawing is ink on paper.
+- **The ink blot.** Repaired on the neck before the sheet was shown, so that patch is restoration. It
+  should not be read as a marking, and it should not be redrawn as one.
+- **The clip.** A band, a full clip, or a pattern? A drover's tradition is a real thing and could be
+  regional — which is a cheap way to make two towns look different.
+- **How fast the crest grows back.** A season is the guess above; it decides whether a stolen animal can
+  be hidden at all.
+- **Riding.** How badly does it tolerate a rider, and does anyone breed for a better one? A mule is better
+  than a horse at being a mule, and the same logic applies.
+- **Foals are settled:** born fawn-spotted, cream spots in rows on a redder ground, the contrast
+  inverting at maturity while the crest comes in with it. Open: **how many years** — the second or third
+  is a guess, and it sets how long a beast is useless; and whether wild foals wear the same coat (they
+  should: camouflage is camouflage, and a wild foal is the one that needs it most).
+- **Who else keeps them.** The neighbours, the marsh peoples, the far bank: a beast this useful does not
+  stay inside one border, and the answer decides whether a stolen animal is a plot device.
+- **Wagons are settled: it pulls them, in teams** (see Working life). What is open is the **harness** —
+  a yoke, a collar or a breast-band — and whether a heavy team is four beasts or six. A harness is a
+  drawing nobody has made yet.
+- **How many in a string.** Three to five reads as a caravan and stays cheap to draw; more is a set
+  piece. **Teams are even** — a span, or two spans — and that is a different picture from a string.
+
+## The standing **[P]** — ***dam***, "the one that stands"
+
+**Provenance [C].** The author's own drawing, made in junior high school and added to the canon on
+2026-11-27. It is captioned in the corner with a **child's spelling of *destruction*** and a line of
+invented letters under it, which are not Vrak and are not trying to be: the caption is the artist's, so
+the sheet is a **description in a foreign hand**, as the pack-beast's is. Everything below is read off
+the drawing; the name is coined from the language rather than read off the page.
+
+### The animal
+
+**A front-heavy brute the size of a small cart, and the proportions are the whole of it.** The
+**shoulders ride half a metre above the hips**, the forelimbs are longer, thicker and heavier than the
+hind, and the head is carried **below the shoulder line** on a neck that comes out flat rather than up.
+**Roughly 2.1–2.3 m at the shoulder, 4 m nose to rump, 1.6–2 tonnes** — the heaviest thing on four legs
+in this bestiary, and the numbers are a guess until a scene needs them.
+
+**The hump over the shoulders is fat, not muscle**, and it is the animal's whole economy: a standing
+predator that can go a week without eating is one that can afford to wait. **[C] The hide is thick, dark
+and nearly hairless — a dark-skinned pachydermal carnivore**, which is your phrase and the better read:
+the drawing's long strokes down the flank are **folds, not fur**, which is what thick skin does over a
+moving shoulder and a heavy leg. **[I] So the black is neither a coat nor a costume:** it is skin. A
+two-tonne animal with hide that turns a claw has no need of camouflage, because nothing on the mountain
+hunts it. **[P] What the darkness is for is the hour** — a dark, slow, quiet animal on dark ground at
+dusk is a shape that does not resolve until it moves — which is also why almost nobody has seen one in
+good light, and why the sheet is a silhouette with the details guessed at.
+
+**The head is short, deep and blunt.** A box of a muzzle with no taper worth the name, and a **gape wide
+enough to close on a *tob*'s throat** — the mouth is the largest feature of the animal, and it is built
+to **hold and crush** rather than to shear. The teeth are even, blunt-tipped and numerous, and the jaw
+is hinged far back so that the head opens like a bucket.
+
+**Two horns rise from the crown and sweep back over the neck** — not forward. They are for **shoving**,
+not goring, and they guard the eyes when the animal pushes through scrub. **The eyes are small, pale and
+set forward** in a narrow cone, which is the most useful thing about it to know.
+
+**The curls beside the head are not whiskers [C].** They are the artist's line, and reading them as
+sensory hairs was my mistake; the sheet has no whiskers on it. **[P] The animal should have them all the
+same**, on its own merits: it works at dusk, when a shape is a guess, and whiskers are how a beast
+measures the gap it is about to put its head into without seeing it. Proposed anatomy, not observed —
+short, coarse, stiff, on the muzzle and the jaw.
+
+**The forefeet carry four long curved claws. The tail is heavy — thick at the base and tapering — and it
+is carried out and low.** **[C] The curl in the drawing is a style choice, not an anatomical detail:**
+it is how a child shows that an animal has a large tail, and the tail is the thing being shown. **[I] So
+the job is the obvious one for a front-heavy animal: a counterweight.** Mass in front of the shoulder has
+to be answered behind it when the animal lunges or rears, or it goes over — and the same tail, swung
+flat, is a fly-whisk at the tip and a switch across the flank. Two jobs, one structure, the same
+arrangement the *tob*'s crest has.
+
+### What it does for a living — it does not chase
+
+**[I] The build forbids pursuit.** Mass in front of the shoulder and short hind legs give it a **lunge,
+a brace and a shove** and nothing else: four or five strides and it is done. So it has three ways of
+eating, and all three come to it.
+
+1. **The weak, out of a herd.** It walks a herd at a walk and takes **the foal, the old and the lame** —
+   the ones that fall behind. That is a culling rather than a hunt, and the herd's condition is legible
+   in whether the beast is fat.
+2. **The water.** It stands at a **ford** and waits — **in** the water as often as beside it, which a
+   thick hide makes cheap — because water is the one place animals must come and cannot spread out. Which
+   makes it a road problem and not a field problem.
+3. **The dead.** It takes kills and carcasses, and it will hold a carcass against anything.
+
+**[I] And its method is the name: it stands.** It does not circle, stalk or drive. It puts itself where
+the traffic is and **does not move**, and what walks into it is pulled down with the forelimbs and held
+with the mouth. **A *dam* that has not moved for two days is a *dam* with something under it**, and the
+hump is why it can afford the two days.
+
+### The crest, and the one animal it was aimed at
+
+**[P] This is what the *tob*'s fan is for.** The pack-beast's second defence is a **lie about size** — a
+standing mane that doubles its silhouette — and a bluff needs someone to tell it to. The *dam* is that
+someone, and it works **because the animal's eyes are bad**: it does not need to see what you are, only
+**how much of you there is**, and a shape that doubles in a second is the one visual fact a dim-eyed
+animal reads at thirty paces. **It judges size before it commits, because it cannot afford a lame leg.**
+The hide means it can take a bite; it cannot take a torn joint, because it has no speed to recover with
+and no second animal to feed it. So something that suddenly stands a hand taller than it did is not
+worth the argument, and the *dam* walks on.
+
+**[I] Which is also the animal's one real weakness.** A *tobwa* has **no crest and cannot lie.** The foal
+is exactly the size it looks and is exactly what a *dam* takes, which is why foals are kept in the
+middle of the string — and why a beast that has learned where a yard keeps its young is a beast that has
+to be killed, on ground of somebody else's choosing.
+
+**[I] And it makes the yoke-patch a hazard.** A team animal's neck is **parted bare** where the harness
+sits, and the neck is where the animal is gripped; so teams are worked in the open, are not taken past a
+ford at dusk, and a teamster's rule about water is husbandry with the reason worn off.
+
+### No sign, and how to be somewhere else
+
+**[C] The animal gives no signal, and the correction improves it.** With the curl gone there is no flag
+and no pose to read: a *dam* at rest is a dark mass in a dark field, and the honest answer to *how do you
+know one is there* is **you do not, until the ground tells you.**
+
+**The ground is the record.** A *dam* leaves what two tonnes leaves: **prints deep enough to hold water**,
+a **wallowed hollow** where it lay, a **drag mark** where a carcass went, flies, and a smell at the water.
+**A ford with any of those on the bank is a ford you cross somewhere else**, which is a reading a drover
+has and a townsman does not.
+
+- **It cannot turn quickly.** The forelimbs carry the mass, so a turn is a shuffle and a step back, and
+  **it cannot back uphill.** Ground above it is worth more than a weapon.
+- **It sees badly, and mostly forward.** The eyes are small, the cone narrow and the detail poor: it
+  finds you by **scent** and confirms you by **movement**, so freezing is what loses it and running is
+  what starts the four strides. The forelimb is on the flank, which makes the approach **above and
+  behind the shoulder** rather than beside it.
+- **It does not pursue.** Four strides and it stops, so **leaving is almost always the answer.** The
+  animal is a place to route around, not a fight to win.
+
+**[P] That is the design decision worth stating:** this is the bestiary's first animal that is **ground**
+rather than an encounter — not a monster to farm, but a reason a road bends.
+
+### Name **[P]** — ***dam***, the standing
+
+**The root is the verb the language was missing: *dam*, to stand, to stand fast; a standing.** It joins
+*tob* ("to bear") as the second animal named for a plain act that had no word, and it is the habit the
+bestiary has had since *dakar* and *garad*: **the animal is the deed.**
+
+- Paradigm on the *abru* model: ***damu*** (stands), ***damak*** (stood), ***damur*** (will stand).
+- Plural ***nadam***, "the standings" — which is also how a drover gives a warning. *There are
+  standings at the ford* says what the animal is and what it is doing in one word.
+- **Why this act and not "the bringer-down."** Because the kill is not what a Vrak sees. What a Vrak
+  sees from a distance is **something that will not move**, and the animal's danger is that fact rather
+  than its teeth. A name for the kill would describe a moment; a name for the standing describes the
+  animal every hour of every day.
+- **[?] The sound is "dahm"**, one syllable, and it sits close to the English word for a barrier across
+  water. The root is not borrowed and the resemblance is not load-bearing — but it is the kind of thing
+  that either reads as a gift or has to be renamed, and that is your ear, not mine.
+- **Dropped: *dum*, "to bring down."** The better sense for the drawing's own title, and it pronounces
+  as English *doom* — which is the one thing a Vrak name must not do.
+
+### What it is not
+
+- **Not *rog*, not *kan* — *sab*, and it is the animal that chose the word.** No shell, no wing, and
+  **not furred either**, which was the worse problem: four coated animals had been waiting on a class
+  word, and a hairless fifth would have broken any word built on coat. **So the class is named for hide,
+  which all five have**, and a fox and a *dam* are one class for the same reason a koorog and an
+  arachnorok are: **the feature decides, and the class is called after the feature.** The gap is filled
+  in [01](01-vrak-language.md) §10.
+- **Not a dragon — and this is where the drawing earns its place.** The Vrak word for a winged thing is
+  *kan*, and this animal has no wings. But the boy in the Hollow fights **dragons he drew himself**, and
+  a twelve-year-old's dragon is not a taxonomic claim: it is a monster with horns, a mouth full of teeth
+  and claws, drawn from something he has heard of and never seen. ~~**[P] The sheet looks like that because it is that drawing's older cousin** — the same animal, in
+the same hand, with the proportions guessed wrong and the horns doubled. It costs nothing, and it
+makes the tutorial's art **a boy's idea of a real beast** instead of an invention: the first monsters
+in the game are badly drawn because he has never met one.~~ **(Struck 2026-11-27: the boy's dragons
+are dragons, not *dam*. The observation moves to The dragon, above, where it belongs.)**
+- **Not the narog.** The narog is longer, and it is not so much a land animal as a bridge with an
+  appetite. This is the heaviest thing that walks on four legs.
+
+### Eaten? **[C]** — no, and for a third reason
+
+**The Vrak do not eat it**, and the reason is neither of the other two. Not **worth** more alive — that
+is the *tob*. Not refused for **what it is** — that is the jumper. **Not worth hunting.** A herder who
+loses a beast to a *dam* moves the herd, not the mountain: the price of the meat is a fight with the
+meat, on ground the meat chose, for a carcass too big to carry and **a hide too thick to work** —
+nothing in the valley tans an inch of it, so a *dam*'s skin is a trophy and not a material. **So the
+refusal is economic in the narrowest sense, and nobody has had to rule on it.** Three animals, three
+reasons, and none of them a law.
+
+### Open **[?]**
+
+- **The numbers.** 2.1–2.3 m and 1.6–2 tonnes are read off a drawing with no scale in it. A smaller
+  animal — 1.4 m, 800 kg — is a different story: something a party can actually fight.
+- **Solitary or paired?** A pair is twice the danger and half the range; a solitary animal is a place.
+- **Where it lairs.** The old drawing put the mountain on the *dam*'s ground; that attachment is cut
+  (see the night raptor), and the animal's own range is still open — high ground, the same mountain
+  from the other side, or the wet ground it holds a crossing on.
+- **Does it come down in winter or stay high?** "Something has changed recently" has a candidate here,
+  in a beast that came down and stayed. Nothing is claimed.
+- **Whether the fan works every time.** A young *dam* may have to learn to respect it; an old one may
+  have learned to ignore it, which is a worse animal and a better rumour.
+- **Whether anyone ever has killed one**, and what a man is called who did. A hide nothing is made from
+  is a trophy and nothing else, which is exactly the sort of thing a town argues about.
+- **What it ate before there were herds.** Carrion alone would do it — which would make the herds the
+  reason it is common rather than the reason it exists.
+- **Whether it is nocturnal or crepuscular.** The darkness is skin now rather than camouflage, so the
+  hour is a separate question. **A night animal is met by accident; a dusk animal can be learned** — the
+  second is the better game and the worse rumour, and the sheet does not say which.
+- **How hairless.** Ink gives "nearly hairless" and no more. A sparse bristle coat over dark hide would
+  look the same at thirty paces and behave differently in a cold snap, which is the one thing the drawing
+  cannot settle.
+- **Whether the hide is black or dark red-brown.** The sheet is ink on paper; the tonality is the medium.
+
+## ***Kersab*** **[C]** — the horn-back: "horn-beast"
+
+**Provenance [C].** Your sketch, added 2026-11-28, probably grown out of a random scribble — which is
+what the sheet looks like, and it is worth saying because the drawing is all the evidence there is: one
+animal, side on, with two boxed notes in your hand, **PACHYDERM HIDE** and **OMNIVORE**. Those two
+words are the design; the rest is read off the pencil.
+
+**[C] The name is Vrak, and it says the horns.** ***Kersab*** — *ker* (horn) + *sab* (hide, and by
+extension the beast: the class word the pack-beast forced into the language) — **"horn-beast,"** plural
+***nakersab***. The horns are the notable thing and not the hide, so the name says so in its first
+syllable and only classifies the animal in its second. ***Horn-back* is the sheet's English handle** —
+the way *the carrion bird* is a handle and not a word a Vrak says — and it may stay as design shorthand,
+never as the animal's name.
+
+### The animal
+
+**A heavy, low barrel with a box for a head.** **Taller at the shoulder than a *tob*, well short of a
+*dam*** — call it 1.3–1.5 m at the shoulder, 2.5 m nose to rump, 800 kg to a tonne, the figures guessed
+until a scene needs them. The legs are **short and columnar**, the feet **broad and flat-toed**, the
+belly slung low: built to stand, not to run, and it has no stride worth describing.
+
+**The head is the character.** A **blunt box of a muzzle** with no taper, a **heavy brow** riding over a
+**small deep-set eye**, and a mouth line that turns **down at the corner** — the sheet gives it a scowl,
+and the scowl is the animal. **[C] And the fan behind the jaw is its ears** — large, cusped, layered,
+carried flat against the head, and the one part of the animal that is not heavy. The hide everywhere else
+is **mottled**, dark blotches on a paler ground, and **the tail is a thin rope with a wisp at the end**,
+too small for the body — the sheet's joke, and it may stay one.
+
+- **[I] Ears that size are a radiator.** A heavy, hairless, dark animal standing in the sun has exactly
+  one problem, and a broad ear is a cooling fin — the elephant's bargain, and the reason this thing can
+  spend a day out in the open doing nothing without cooking.
+- **[I] And the ears are the only tell it has.** It stands still and it looks stupid, but the ears move,
+  so an animal that seems not to be paying attention is paying attention — which is what makes walking
+  up to one a decision rather than an accident.
+
+**Four horn-like growths extend upward, one at each corner of the animal.** **[C] Two pairs, left and
+right:** a pair standing on the **shoulders** and a pair on the **hips**, so the body is bracketed front
+and back — from the side you see two, from the front two, and only from above all four. They are **tall,
+flat and slightly swept back**, tapering to a point. **[C] They grow where the weight is:** shoulder and
+hip are the corners a heavy body is built around, so the guarded parts are the parts that carry the load. **[I] Horn at the base and continuous with the hide there** — canon's rule for horn and hide
+(see the *sur*'s crest) — which is why the growths read as **armour fixed to the frame** rather than as
+decoration bolted on.
+
+**[C] And the two boxed notes are the design.** *Pachyderm hide* — thick, nearly hairless, and already a
+class in the key: **not *rog* and not *kan*, but *sab*, the hided** (the pack-beast is what forced that
+word into the language). *Omnivore* — it eats what it finds: green stuff, roots, carrion, middens, eggs,
+a lamb if the lamb is slow.
+
+### The horns, and the one thing the country has that flies
+
+**[I] A back guarded at both ends is the answer to a hunter that drops.** Canon's flier kills by coming
+down on the spine and cannot fight on the ground; an animal that cannot run or turn has one defence it
+can carry — **make the back a place with four points on it.** The pairs stand over the neck and over the
+hips, the two ends a predator grips, so what is left to land on is the loin between them: **a smaller
+target than a back, on the one animal that cannot turn round.** The horns are the bargain of a slow body —
+**it gave up speed and bought a roof.**
+
+- **[I] Which also makes them a lie about size.** Seen from the front, the shoulder pair doubles the
+  animal's height, and canon already uses that trick on the *tob*'s fan — a bluff only works on something that
+  judges the shape before it commits, and this animal is the shape that gets judged.
+- **[?] Whether they are display as well** — for the same reason, at a distance, and whether they are
+  hotter or colder than the hide. The sheet cannot say, and it does not need to yet.
+
+### It does not attack; it occupies
+
+**[C]/[I] The temper is the scowl, not a charge.** It does not stalk, circle or drive; it walks into a
+garden, a yard or a threshing floor and **eats it**, and then it stands there. Dogs cannot hurt it, a
+stick is an insult, and a spear does not reach through the hide — so the ordinary experience of the
+animal is **not being able to move it.**
+
+- **[I] It kills by weight and by accident** — a wall it leans on, a cart it turns, a person caught
+  between it and a gate. It is dangerous the way a falling beam is dangerous, not the way a predator is.
+- **[I] Which makes it a property crime with legs**, and property crimes are what a levy is sold against.
+  Canon already has the militia paid by the villages it guards and beasts as the best thing that ever
+  happened to the levy; **this is the beast in the pitch** — a thing that eats your beans and cannot be
+  argued with, against which a wall, a gate and a boy with a horn look like money well spent.
+- **[I] Mechanically it is an obstacle, not an encounter.** You do not fight it, you **move** it: fire,
+  smoke, noise, a dog, a gate, a ditch, or patience. If it must be killed, the belly and the joints are
+  the only places the hide is not the answer, and getting to them is the whole fight.
+
+### The hide, and who can afford it
+
+**[I] A hide like that is a tanner's prize and a poor man's impossibility** — shield facing, bucket,
+sandal sole, thong, a door hanging — but killing one is a feat, so the goods are wealth, and a whole hide
+is the sort of thing a village remembers who took. **[I] And it is the animal the class was always
+about:** *sab* is a tanner's word, the hide and the beast at once, and a tanner looking at this thing
+would say the key was written for it, whatever the pack-beast did to the grammar.
+
+### The name **[C]**
+
+***Kersab*** — *ker* + *sab*, **"horn-beast."** ***Ker*** is a **new root**: a horn, the hard growth, the
+point (kehr). It takes the lexicon's commonest shape (CVC, like *gor*, *gav*, *rok*), and it is the word
+the language was missing for every horned thing in the country, not for this animal alone. ***Sab*** is the
+class word — the hide and the beast at once — so the compound **describes and classifies in the same
+breath**, which is the rule the bestiary already names by (see *Natkap*, *Gorkan*). Plural
+***nakersab***. **[P] *Naker*, "the horns," was considered and left:** a name that only names a part
+leaves the beast's class unsaid, and the class is the one thing a Vrak already knows how to hear.
+
+**[X] *Gadar* is retired as this animal's name, and the reason is the point.** It was coined for a "fence"
+of horns, and canonized before you said the horns stand in pairs, left and right, at the shoulders and
+the hips — which is a pen's corners, not a fence's line. Saving it meant **rebuilding the gloss after the
+fact to fit the shape**, and that is exactly what the naming discipline forbids: **a name is read off the
+animal, and the animal is never fitted to the name.** So the word that says *horns* outright replaces it.
+**[C] *Gadar* survives as an ordinary word** — a fence, a wall, the posts that mark a pen — and canon can
+use it for yards, folds and boundaries; it is simply not this beast. **[X] Also struck: *rogdol***,
+"shield-house," the hide-first alternative, since the name now standing names the horns.
+
+### Open **[?]**
+
+- **Whether it is solitary or in small sounders**, and whether a group of them is called anything.
+- **Colour.** The pencil gives mottling and no pigment: grey ground with dark blotches, dun, or red-brown
+  are all open.
+-   **Whether anyone hunts it**, what the horns are good for once cut off, and what the animal is called
+  when it is dead and being sold by the piece.
+
+## The night raptor **[P]** — **NIGHT RAPTOR**, an animal with no Vrak name
+
+**Provenance [C].** The author's own drawing, added to the canon on 2026-11-27, and the location
+sheets for the hollow are the plan of record for everything below. **The raised fist is a pose, not
+anatomy**; the shading is ink; there is no scale on the sheet. What it does show is taken literally,
+as the *dam*'s sheet was: a tall, gaunt, **hairless biped**, with a long neck arching up and over,
+a narrow snout carried **hanging**, a single long spike rising from the crown,
+long arms and five long fingers, a **segmented belly**, digitigrade legs on three clawed toes, a thin
+tail, and **nipples drawn on the chest** — which is the most load-bearing detail on the page.
+
+**The resemblance to the Alien is real, and it is convergence [C].** You drew this animal before you
+had seen anything past the first film, and the colony, the taking-alive and the dark are already on
+the sheet. **[I] So the entry has to say where the canon version differs**, or the resemblance
+becomes a debt: **no egg, no host, no hive mind, no queen.** What the animal does with a captive is
+**keep it**, which is a farmer's act and not a parasite's. The horror is husbandry.
+
+### The animal
+
+**Taller than a man and lighter than one: 2.1–2.3 m standing, 55–70 kg.** The build is all reach and
+no mass — long arms, long hands, long shins, a narrow trunk with the ribs showing — so it is fast in
+a tunnel, weak in a grapple, and **never alone**.
+
+**The eyes are small, deep-set and built for the dark [C].** The sheet's smooth mask is the ink
+losing them: they sit **under a heavy brow**, recessed and lidded, which is why a study at that size
+reads as a face with no features. ~~**It has no eyes.**~~ **(Struck the same day: small eyes, not
+none.)** **[I] What small eyes buy:** a **tapetum** behind the retina throws light back, so the animal is
+**two small points at the height of your knee** in a torch beam and nothing else; the retina is
+rod-heavy and fast, so it sees **movement** well and **shape** badly; and the eyes are set wide, for
+the width of a tunnel rather than for a hunter's cone. **A clear inner lid** wipes them sideways, so
+a mud-caked animal still sees — the one part of the face the ink could not show.
+
+**And it is plainly nocturnal [C].** Daylight **dazzles** it rather than burning it: the pupils
+cannot close far enough, the image washes out, and the animal **stops, turns its head away and
+clicks** until it can see again. **That is the whole of the daylight counter** — the raids are at
+night, open ground at noon is nearly as good as a wall, and a torch is a weapon that does not have to
+touch it.
+
+**The head is a hand.** The neck arches up and over so the head can hang **into** a gap — a pen, a
+crevice, a doorway — while the body stays outside and uncommitted. The snout is long and narrow, and
+the mouth opens at the **tip** in two hooked halves like a beak, with small backward-curving teeth.
+**[I] The mouth is a clamp and not a kill:** it closes on a limb or a throat and holds, and the
+animal's weight does the rest.
+
+**The spike is a horn, and it is the animal's voice.** A thin bony tube rising from the crown, closed
+at the tip and branching off the airway — a hadrosaur's crest, in a cave. **[I] So the colony is
+audible before it is visible:** clicks and low calls shaped by the tube, carrying down a tunnel and
+through a doorway. **A silent hollow is the worse one**, because a silent colony is a hunting one.
+**[P] The horn is also the animal's one blow:** it points up and back, so to use it the animal has to get
+**under** you and drive — which is how a pack of 60 kg animals brings down something that outweighs
+them.
+
+**The belly is plated, and it is the ear.** Transverse scutes run from the chest to the groin, and
+they are two things at once: **wear plates** for dragging through a gap, and the organ that **listens
+to the rock**. **[I] It hears the way a snake does, through the floor**, so a footfall in a passage
+reaches it before a voice does — and the animal's stillness is not patience but attention.
+
+**The hands and feet are one instrument at two sizes.** Five fingers with the middle two long, on an
+arm that reaches further than a man's; three splayed toes with long claws on a leg that is a spring.
+**The tail is thin and prehensile**, a fifth hand for hanging and a balance for the run. **[I] The
+hands explain the farms:** a pen is only as good as the arm that can reach into it.
+
+**The hide is hairless, damp and grey**, permanently stained with the cave's own mud, so a night raptor at
+rest is **the colour of the wall**. It smells of **ammonia** — pens, brood, waste — and the smell is
+the first thing through a door.
+
+### What the Vrak know **[C]**
+
+**They have never met the colony. They have met the raiders**, and everything the Vrak believe about
+this animal comes from a handful of things visible at night, at the edge of a fire, from the far side
+of a wall:
+
+- **A tall hairless shape that stands and does not run.** Seen badly and described badly: too tall,
+  too thin, too long in the arm.
+- **A hand coming through a gap** — not a body, a hand, at the hole in a pen wall, closing on a leg.
+- **Two small points of eyeshine**, at the height of a knee.
+- **A person gone, and no body.** This is the fact the whole revulsion rests on.
+- **A hole in a wall in the morning**, and tracks that stop at rock.
+
+**So the Vrak's account is simple, and it is wrong: it takes the living in order to eat them.** That
+is what a people who have never seen a pen would conclude, and the entry does not hand them the truth
+for free.
+
+**[I] The revulsion needs nothing from the inside.** A people who bury their dead have a rite for a
+death, and this animal **leaves nothing to bury** — so the loss is a hole in the rites as well as in
+the house, and the mourning is done at the threshold. **And it comes into the house**, through a wall,
+at night: a thing that enters is worse than a thing that meets you on the road, and every Vrak knows
+that without being told.
+
+**[C] The classification is unaffected, because it is a body fact.** Hide, no shell, no wing — the
+key is decided by the covering, and a man who sees one for two seconds in a torch has seen enough.
+**It is *sab***, and the Vrak can classify what they cannot understand, which is the taxonomy working
+exactly as it was built to.
+
+### What it does for a living — it keeps
+
+**[I] None of this is known in Abraknyr.** It is the book's reconstruction from the outside — the
+sealed mouth, the spoil, the smell, the animals that go in and never come out — and the valley's
+account stops at the simpler sentence above. **The truth is worse, and in a specific direction:** the
+animal does not take people in order to eat them. It takes them in order to **keep** them.
+
+**[I] The cave decides everything.** No light means no plants and no grazing, so **every calorie in
+the colony came in through a hole**, and meat that comes in through a hole **rots**. There is no
+salt, no smoke and no ice in the dark.
+
+**So the animal keeps its food alive.** That is the whole economy, and it explains every strange
+thing about the colony: the pens, the walls, the patience, and the fact that a raid **takes rather
+than kills**. A dead sheep is a week; a live sheep is a month.
+
+- **The herds.** Sheep, goats, a stolen *tob* foal, and the colony's own **khol** — fat, blind, tame
+  rats that are the surest sign a colony is near, because no wild rat is that slow.
+- **The breeding.** A pen that replaces itself means the colony need not raid every week, and a herd
+  three generations in the dark is **docile, inbred and quiet**. A pen of animals that do not bleat
+  is the most frightening room in the bestiary.
+- **The breaking.** An animal that cannot walk does not need a wall: **a leg is broken at the hock**
+  and the beast is left to lie. **[I] This is husbandry, not cruelty**, which is the distinction the
+  entry turns on — the animal is not enjoying itself, it is **managing stock**.
+- **The people.** A pen does not care what it holds. What is taken from a house at night is taken
+  **alive**, for the same reason and by the same method, and the entry will not pretend otherwise.
+
+**[I] And they eat rarely.** A cave animal with no pursuit and no warmth to spare runs **slow and
+torpid** between meals, so a full pen means a quiet month and an empty one means a raiding one.
+**The colony's state is legible from its larder**, which is the best quest hook in the entry: fill
+the pens and it sleeps, empty them and it comes out.
+
+### The colony — the houses, and the thing this book calls a palace
+
+**[I] The book can describe this; the valley cannot.** Nothing below has been seen by anyone who came
+back, so it is said once here and not at every sentence: this is the book's reconstruction, and the
+reader is holding the only map of the place.
+
+**A hollow with water in it**, and the colony at the wet end: mud needs water, and so does everything
+that lives on meat. **Sixty to a hundred adults**, which is a clan and not a nation.
+
+**Each house is one cell with one hole.** Daubed mud over a frame of rock and bone, sealed except at
+the door, and **the door is the only weakness in it**. **[I] The architecture is the animal's
+behaviour in mud:** everything has one way in, and the thing inside is committed. **A house here is
+a plug with a room behind it**, and a settlement is a ring of plugs around one big one.
+
+**The big one is the hall.** The oldest building, raised over generations, warm and damp and loud,
+and it is **two rooms in one: the nursery and the larder**. It is a palace only in this book — the
+largest thing in the hollow, the only one with a floor — and **there is no word for it in the valley**,
+because no one has seen it.
+**There is no throne in it.** There is a **crèche**, a **meat store**, and the oldest female.
+
+### The drawn plan — three levels, and what is cut **[P]**
+
+**Provenance [C].** Three sheets in the author's hand, captioned in a child's letters and titled
+**NEXIS MOUNTAIN** — a title with **no standing**, since NEXIS is provenance and not a name (see Name
+above). They are read as a **description in a foreign hand**, the way the *dam*'s sheet is, and the
+drawing outranks the prose on **shape** wherever it is not contradicted below.
+
+**What the sheets show.** Three levels joined by tunnels: a **gate yard** of small flat-roofed houses
+with dark doors and small windows; above it a **stepped hall**, three tiers of one block each smaller
+than the one below; and at the top a **summit platform** with a **turnstile** and a **pulley crane**.
+
+**The turnstile and the crane are cut [X].** Nothing in this world makes a bearing, a rope of that
+length or a gate that turns on a post, and **no animal in this bestiary builds either**: machinery is
+the one thing a subhuman colony cannot have, and both are on the sheet because a child wanted the
+mountain to be a fortress. **[I] The colony does not need them** — it needs water, mud, pens and
+dark, and every one of those is a hole in the ground.
+
+**What survives is the terraces [P].** A hollow with water at the wet end fills **upward**: when the
+floor is pens, the next thing built is the next floor. So the three levels stay as a **plan** — a wet
+floor, a middle floor of houses, a hall above — and the numbers, the shapes and the arrangement are
+the game's, not the sheet's.
+
+**The houses will be cruder than the sheet [P].** A raptor builds a **plug with a door**, and the door
+is the only square in it: no drafted frames, no squared windows, no two walls the same height.
+**[I] And the rows of windows are the least likely detail on the page** — the animal is nocturnal and
+the stock is kept in the dark, so a window here is a **vent**, and most walls have none. What light
+there is comes in at the doors.
+
+**The arrangement is not canon [P].** Which terrace holds what, how many houses ring the hall, and
+whether the hall sits at the centre or at one end: all open, and the drawn version is one answer
+among several.
+
+### Queen, lord, harem — the three questions answered
+
+**[I] These are the book's answers to questions the valley cannot ask**, and they are here because the
+player will walk into the hall, not because any Vrak has.
+
+**No queen [P].** A queen needs a reproductive caste — one female breeding and everyone else sterile
+— and this animal does not have one. **Every adult female breeds**, the young are **nursed
+communally** (the nipples prove it is a mammal; communal nursing is what a crèche does), and the
+colony is a **kin group of sisters and their children**. A male leaves at maturity and is taken in
+elsewhere, which is how two colonies are related and why they are not at war. **[I] The centre of the
+colony is therefore the crèche and not a throne**, and the ferocity is a nursery's ferocity: **you
+are not prey, you are near the children.**
+
+**No lord, and no harem [P].** A harem is a male strategy — one male holding off rivals for access to
+females — and there is no such office here: males are workers, they are not fewer, and they hold
+nothing. What reads as a court — one big animal ringed by smaller ones — is **a grandmother and her
+nurses**, whether it is a raiding party in a torch or the hall in the one account. Rank exists, but
+it is **the queue**: the biggest eat first, and size is a record of who has
+eaten best, so the "lord" is simply the animal nearest the meat.
+
+**Yes, farms [P]** — and the reason is **storage**, not appetite. No light, no salt, no ice: **the
+only way to keep meat is to keep it standing.** They are not cruel; they are **good at it**, and that
+is the worse thing to meet.
+
+**[?] The alternative, if you want a boss animal:** a single **matriarch who breeds and is fed
+first**, sessile in the hall and larger than the rest. It is the xenomorph answer, it is legible at a
+glance, and it costs the entry its best idea — that the colony has no centre but the children.
+
+### How it fights
+
+**Never one to one.** Four or five come at once, **from above and behind**, one to a limb, and they
+**do not let go**: the mouth clamps, the hands take hold, and the weight goes backward into the dark.
+**[I] The animal has no killing bite**, so the kill is a **drag** — a throat held under, a skull
+against rock, or the horn driven up from underneath once the prey is down.
+
+**It does not chase.** It **drives** — the animals are walked toward a gap in a wall or a hole in the
+rock, and the herd goes where the gap is. **A raid is not a fight** — it is a hole in a wall in the
+morning and one animal missing, and the rest of the pen never woke.
+
+**And it is helpless in the open.** Dazzled and slow on flat ground, it **stops and clicks** in
+daylight, turns its head away from the light and waits to be left alone. **The counters are light, a
+wall at your back and a doorway you can hold** — and the one thing never to do is follow it into the
+hole, where the dark is its ground and the numbers are its weapon.
+
+**[I] The tell is the hole**, the smell, and — at night, in a torch — **two small points
+of eyeshine** at the height of your knee. A shepherd who finds a **daubed patch** in a stone wall has
+found the colony's front door, and will read it as a repaired wall, because there is nobody to tell
+him otherwise.
+
+### What it is not
+
+- **Not a person, and the Vrak never get that far.** The class is ***sab*** and the Vrak do not
+  hesitate: a hide is a hide, and the key is decided by the covering. **[I] Their objection is not
+  that it is clever but that it leaves nothing** — no body, no grave, no answer — and that is a
+  verdict reachable from the outside, which is why it is the one they hold.
+- **Not *rog*, not *kan*.** No shell, no wing: one more hided animal, and **[I] the first animal in
+  the bestiary that keeps animals** — which is the book's claim and not the valley's, because the
+  valley has never seen a pen.
+- **Not the *dam*.** ~~The *dam* is a place~~ — **the *dam* is one animal holding one crossing**;
+  this is a **crowd**. One is routed around, the other is **left alone**, and the difference is the
+  whole design. **[X] And the drawn attachment is cut:** the hollow is **not the *dam*'s lair**, and
+  the two are separate animals on separate ground (see the *dam*, above).
+- **Not anybody's servant [X].** The first design had a **demonic boss beast** — the sheet captioned
+  ***DESTRUCCIONNE*** — with the NEXIS colony somehow in its service. Cut on both counts: **the *dam*
+  is an animal** (see above), the hollow is not its lair, and **the raptors answer to nothing**.
+  **[I] What is kept is the shape of the old idea without the theology:** one thing on the mountain
+  that everything routes around, and one thing in the mountain that nobody routes at all.
+- **Not a demon.** The faith has a word for a thing that lives in the dark and takes children, and it
+  is not this word. This one is an animal, and the horror is that an animal is enough.
+- **Not the Alien.** No egg, no host, no hive mind, no queen: **the taking is farming**, and the thing
+  in the pen is stock. The resemblance is real and it stops there.
+
+### Name **[P]** — **NIGHT RAPTOR**, and no Vrak name
+
+**NIGHT RAPTOR is the name [C]**, and it replaces **NEXIS**, which is kept here only as provenance: a
+junior-high label, not required, not Vrak. **The change is an improvement the entry can use.** NEXIS
+was a proper name from a child's design; **NIGHT RAPTOR says what the animal is to the people who
+meet it** — a thing that comes in the dark and takes — and it is the only kind of name this world can
+supply, because the world has never been inside. **[I] *Raptor* is a seizer and not a bird**, which is
+the one part of the name that is literally true: the hands do the taking.
+
+**"The daubers" is withdrawn [X].** A name from the inside cannot be a folk name, and this animal
+has no outside either: its cave is across the river and nobody goes there. So the village has **no
+name for it at all**, only a phrase for the loss — *taken into the hollow* — and the creature is
+**them**.
+
+**[I] Which makes it the one animal in this book with no Vrak name**, and the gap is worth more than
+a coinage: every other beast here is named for a deed somebody watched it do, and this one is named
+by **the people who read the book** instead.
+
+**[P] *dub* stays a root and nothing more** — mud, wet earth; to daub, to plaster; a daubing. The
+language needs the word for mud and the entry needs it for walls; **nobody in Abraknyr uses it for
+this animal**, and no compound of it is a word anyone says. The sound is "doob," and **[?] the ear is
+yours** — it sits close to *dud*, the tomato.
+
+### Where it lives **[C]** — across the river
+
+**In the mountains beyond the far bank's settled strip, in a hollow of its own.** **Not** the Hollow
+outside Hadol, which is shallow, daylight and act one's safe place; **not** the quarry; and **not**
+inside the land at all.
+
+**[C] And the reason is theological, which is the better reason.** Xyhura would not lead a people into
+a land occupied by such a horror, so the horror is **outside the gift**. **[I] The river is therefore
+the boundary of the promise**, and the raptors are the argument *for* the crossing rather than
+against it: everything past the water is what the crossing was protection from.
+
+**[I] Three consequences, all cheap:**
+- **Who knows them.** The two gateway houses and the people who work the crossing — not the interior.
+  Hadol has a rumour and a phrase; the far bank has a count of the missing.
+- **Why nobody has mapped the cave.** A rescue is a cross-river expedition, and the people who would
+  have to guide it are the people who have already lost someone to it.
+- **Why the raids are recent.** A clan that has outgrown its hollow comes down to the bank, and the
+  first thing it reaches is the crossing.
+
+~~The drawn plan outranks this prose~~ — **[P] the drawing outranks the prose on shape, not on machinery**
+(see The drawn plan, above), and the plan is the book's, because no one has walked it.
+
+### Open **[?]**
+
+- **Whether this is the "bestial activity" that has risen recently.** It is the best candidate the
+  bestiary has — a clan that has outgrown its hollow raiding further and further — and nothing is
+  claimed.
+- **Whether every female really breeds.** It is the load-bearing claim of the crèche reading, and the
+  alternative is the matriarch above.
+- **How many, exactly**, and how much a colony eats in a month. The numbers above are sized for a
+  dungeon, not counted.
+- **Whether they can be kept.** A night raptor in a pit is a thing somebody in this world would try,
+  and the answer decides whether the animal is a monster or a resource.
+- **What the horn does when it is struck**, and whether the colony's calls carry through rock or only
+  through air.
+- **The colour.** Grey-blue is ink and mud; whether the hide is blue-grey, or pale and stained, is not
+  on the sheet.
+- **Whether the tail grips.** The drawing curls it, and the curl is a style choice until a scene
+  needs a fifth hand.
 
 ## Flora
 

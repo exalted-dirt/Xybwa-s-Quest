@@ -91,6 +91,12 @@ will never have known him personally.
   laws well enough to pervert them) and political or military (a governorship, a command of
   troops, the ability to move men). He mingles the holy with the unholy and wields fear as a
   tool.
+- **[P] What holding costs other people.** His method is **retention** — he keeps what belonged to the
+  people, and what he keeps he can charge for — so his authority is felt as a **toll at the ford, a price
+  on an oath, a corvée, and a seventh year that has not been kept for twelve**. **[I] He is not a tyrant
+  in the ordinary sense: he never asks for obedience, only for payment**, which is why nobody can point to
+  a single act of cruelty and every household is poorer. See *what it costs* in
+  [05](05-religion-artifacts-factions.md).
 - **The mirror.** He had a priest for a father too.
 
 ## Aliton ("Al") **[C]**
@@ -208,6 +214,39 @@ red, with legs of dark red-orange, almost blood-like but rustier in tone. Traina
 dedicated trainers; domesticated koorogs are genuinely rare, which is why most people find them
 frightening or repulsive. Nicknamed **Din-din** — a twelve-year-old's silliness, which is the
 joke. *Din* = friend, companion, with a connotation of faithfulness.
+
+## Minas — the priestess of the hill **[P]**
+
+A Vrak woman of the hill country, twenty years at a pagan high place inside Abraknyr's borders:
+**priestess of a god whose name nobody remembers**, and a curser for hire besides. The one thing
+Agnemnas ever gave her, he gave without telling her what it was. See *the witch's hill* in
+[03-places.md](03-places.md) for the place, the cult and the animal.
+
+- **Name.** *minas*, "memory, remembrance" — a single root used as a name, like *Hamal* and *Din*, so
+  it costs no coinage. **[P] The tie is deliberately loose:** a memorial is what the crossing's stones
+  are, and remembering is what a curse is for, and a woman called *Remembrance* who sells both is a
+  resonance rather than an etymology. **[I] Not every name has to explain its bearer.** It also sounds
+  like the second half of *Agnemnas*, which the country may take for kinship and which is not.
+- **What she is.** Neither fraud nor dupe. **She believes the god answers, and something does answer**
+  — a stolen stone declaring what the nation already says about itself. **[I] A religion built on a
+  loan she does not know she took.**
+- **Her living.** Two engines: the **fee** for curses and blessings, and the **offering** from a
+  congregation that has grown since the curses started landing. **[I] The fee dries up in a bad year;
+  the offering grows with the terror** — which is why she is rich now, and why the animal on her roof
+  is greeted as *morwa*.
+- **The animal.** A tenant, not a pet. She feeds it, it keeps the strongroom, and either could end the
+  arrangement. **[I] She is the only person alive that calls it by a pet name, and she knows exactly
+  what the pet name is for.**
+- **What she costs him.** Nothing at first — he gave her a stone and no lie to carry. **[I] Now she
+  costs him what he has not thought about:** a second account of the same signs, with a congregation
+  behind it, in the region where his is the only other account.
+- **How she breaks.** Not force. **One fact that would take her god away** — that the stone is
+  Abraknyr's, that it was stolen, and that it grants nothing. **[P]** She has probably worked out that
+  such a conversation exists, which is why she will not let one start.
+- **[I] She is the fourth term again** — a witness he made rather than one who freely testifies, and
+  the only one in the book who is entirely sincere about it.
+- **[?]** Her age, her family, how she came to the hill, and whether she would keep the congregation
+  in the dark given the choice.
 
 ## Xyhura **[C]**
 

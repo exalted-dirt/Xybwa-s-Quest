@@ -190,6 +190,130 @@ order: **lake → mountain divide → marsh**, with the remaining small pond whe
   language that name comes from settles what he is**: a local of the marsh's own people, or a stranger
   who stayed. **[?]** And whether any Vrak pilgrim crosses the river for it.
 
+## The desert, and the monument on its fringe **[C]**
+
+*From the elevation you drew, recorded 2026-11-28. **A location, not a plot function:** it is a
+**long-abandoned sun god's temple** whose worship has been **revived very small**, which is why it plays
+as a dungeon. The god's name is settled below and the monument takes it.*
+
+**The region [C].** Abraknyr has a **desert**, because the base map is the **original Zelda map** and
+that map puts sand at its edge. **[I] It is the one region the canon's other places are not:** no
+river to ford, no marsh to cross, no wood to hide in, and nothing the Vrak do for a living works
+here — which makes it the third kind of blank rather than a fourth, **a place every child can name
+and nobody has business in.**
+
+**The site [C].** A temple on the **fringe of the badlands**, where the sand gives out, drawn in
+elevation and carrying the sheet's title ***Flobdys Monument***, which you have ruled out of the new
+design. **It is named for its god now** — ***Atun's Monument*** **[C]** — and the god owns the name, as
+below. What the sheet settles:
+
+- **The front is symmetrical [C].** The elevation is built on a **line of symmetry** down the middle,
+  so the façade repeats either side of the door. That is a fact about the building and about how it
+  gets drawn — **one half can be tiled and mirrored**, which is why the sheet carries the note at all.
+  **[I] It is also the building's only argument:** a front that says *order* in a country that has none.
+- **Two obelisks flank it [C]** — slender, pyramidal-capped, standing clear of the central mass, and
+  of **unequal height** as drawn, the taller carrying a **dark opening near its cap**. One throws a
+  spur of masonry toward the temple; whether that is a fallen bridge, a wall, or the stump of a second
+  storey is **[?]**, and the drawing does not say.
+- **A sun over the door [C].** The disc is the **sun**, and its **rays run downward** across the front
+  of the door — the only figure on the façade, and it is the god. **[C] This is a sun god's temple**, and
+  the resemblance you named is the **Egyptian** one: a rayed disc over an entrance, **bird-headed
+  guardians** either side of it, a house built to face the sky. **[I] The rays are the point of the
+  image:** they come *down*, out of the sky and onto whoever walks in, so the façade is not a portrait
+  of the god but the god **doing what he does** — which is also why the guards face outward and the sun
+  faces the visitor.
+- **The door is guarded by a pair [C].** A **statue of a demigod with a bird's head** stands at the
+  right of the entrance, mirrored by its **symmetrical** counterpart on the left. **[C] They are pagan
+  angelic guards** — the god's door-keepers, the same being twice, and not portraits of the god. **[I]
+  Which is the canon's demonology in stone:** the nations' gods are real powers with real servants
+  behind them, so these are not ornament, and a Vrak who walks between them walks between two things
+  that are actually there. *Demigod* stays the drawing's word rather than a Vrak category; what the
+  canon needs is the fact — **angels of a false god, posted at a door** — and the bird's head is the
+  Egyptian note again, the guards sharing the sky with the sun they serve.
+- **It is a monument, not a house [C].** The sheet marks a human figure **SCALE** at the steps, and the
+  door stands many times that height; the approach is a flight of stairs rather than a path.
+- **And the sand is the ground line [C].** *Sand all around*, drift against the base: the temple is
+  entered at an **upper storey**. **[I] That is what makes it a dungeon instead of a façade to look
+  at** — the building continues under the drift, so the visible part is a **roof**, the way in is a door
+  that was once a window, and the map below the sand is larger than the map above it.
+
+### The guard statue, colored — the tiles **[C]**
+
+*From the colored sheet ("colored bird-man statue tiles"), recorded 2026-11-28. One figure, **facing
+forward** — the guard as the plinth shows him, squared to the steps with the beak coming at whoever
+climbs them. **The other of the pair is this same figure mirrored**, which is what one sheet is for:
+draw it once and flip it.*
+
+**[C] What the sheet shows.** A **bird-headed figure facing forward**: a broad skull with the **beak
+coming toward the viewer**, a **curl marked at the temple**, and the head carried in **red-brown**. A
+**mantle over both shoulders** with a point at the chest; **blue-grey arms** with **red-brown bracers**
+on the forearms; a **belt**; a **short pleated kilt**, its folds drawn as vertical dashes; **blue-grey
+legs**; **red-brown greaves** coming to a point over the knees; and **taloned feet** — three heavy
+claws, bare below the greave. **Two pigments only — a red-brown and a blue-grey on white, black
+outline:** painted stone, not stone.
+
+- **[C] And the pair is one drawing, mirrored.** The left guard is the right guard flipped, the ordinary
+  way of getting two of a thing — and **the same argument the façade makes, *tile one half and mirror
+  it*, applied at the scale of a person.** **[I] Which is why they are the same being twice rather than
+  two portraits:** the symmetry is the method, not a flourish, and the angels of a false god come off
+  one die.
+- **[I] The pigments separate masses, not meanings.** Red-brown sits on everything that **projects** —
+  head, shoulder, forearm, shin, claws — and blue-grey on the long planes of the body and the kilt.
+  Which is what a two-color sprite is for: the eye resolves **a figure in armor** at tile size without a
+  line of detail, and the colors are chosen to keep the silhouette legible rather than to encode a
+  scheme. The palette being Egyptian is a bonus, not the reason.
+- **[I] It is dressed as a posted soldier**, not as an archaic nude: mantle, bracer, greave and kilt are
+  a man's kit for standing outdoors, which makes the pair **door-keepers in the literal sense** — issued
+  what they stand in.
+- **[C] And below the greave it is a bird.** The talons are the part no garment explains — **[I] so the
+  question the elevation left open is settled: not a man in a bird mask, but a being with a bird's
+  feet.** Servants of the god, not costume.
+- **[I] The color is the buried storey's.** Pigment does not survive two hundred years of sand and sun,
+  so the front of the monument is bleached grey and **the paint is what the drift kept** — under the
+  sand, in the door's shadow, down the stair. The player meets the statue **first as a shape, later in
+  color**, and the color is the discovery: the temple was never grey.
+- **[C] The short dashes are drawing marks, not iconography** — on the crown, the chest seam, the waist,
+  the folds, the shin — by the same rule as the cross on Malkat's drape. **[?]** Whether they mark the
+  cuts between tiles, the seams of the sprite, or the joins in the stone is a note to the sheet, not a
+  fact about the guard.
+
+**[P] The god: a sun god, of the Egyptian kind.** The disc is the sun, its rays come down out of it, and
+the door is flanked by bird-headed guardians — not a coincidence of design but the whole shape of the
+thing: **a solar temple with an animal-headed guard corps**, the pattern you recognized. **[I] What the
+resemblance buys the canon is a pagan religion with a *system*** — a visible god in the sky, a house
+built to face him, servants carved at the threshold — as against the hill's one undescribed tenant and
+a fire. Two paganisms, and they are not the same kind of thing.
+
+**The name: *Atun* [C], "the disc."** Named for the object rather than a person, which is what a solar
+cult does when the object is the whole of what it can see; the Vrak take it as a loanword and cannot
+decompose it, so **the god is a picture and a noise to the people who named his monument** — the hill's
+predicament (*Tal*, "he answers," worn to a word nobody translates) arrived at from the other end.
+**[X] Not taken:** *Sahar* ("dawn," the hour rather than the object) and *Nishra* ("eagle," the guards'
+bird). **The monument is *Atun's Monument*, and that is settled.**
+
+**[C] What became of it.** The temple was **long abandoned** — centuries, not decades — and the sand took
+the lower storeys. **Worship has since been revived, and it is very small:** a handful, not a
+congregation. **[I] That is exactly why the place plays as a dungeon.** A cult of twelve cannot sweep a
+monument; it can keep **one chamber** swept, one stair clear and one lamp lit, and leave the rest to
+drift, collapse and animals. **The faithful are not the obstacle — the building is**, and the few people
+in it are camped inside a ruin they cannot afford to repair, which is stranger to walk into than either
+a guarded temple or an empty one.
+
+**[?] Open, and left open:**
+- **How small "very small" is.** A household, a dozen, or a village's worth; whether the revival is
+  local or carried in by pilgrims; and whether it has a priest at all or only a keeper.
+- **What they keep clean.** Which chamber, which stair, which lamp — the swept room is where the player
+  first meets anybody, and everything else is the dungeon.
+- **Who built it.** The temple is pagan and older than the Vrak presence; which people raised it, and
+  whether their descendants are the ones reviving the worship, is **[?]**. A desert edge is the
+  likeliest place in Abraknyr for a shrine to somebody the Vrak never converted — and the sheet carries
+  no inscription to say who.
+- **Whether the Vrak use the loanword.** *Atun's Monument* is the owning name; the hill's habit would
+  give the place a **Vrak description** instead — something like "the sand's house" — and which of the
+  two the player hears first is a localization decision, not a canon one.
+- **Whether the badlands fringe is the right screen.** The drawing fixes the site's *shape*, not its
+  square on the map; which colour block is sand is still open in D2.
+
 ## The traversal — what the neighbors remember **[C]**
 
 A whole people on the move cannot be quiet. It takes years, water, herds, wagons and somebody's
@@ -402,11 +526,336 @@ be told in whispers.
 keep for twenty hours. The quarry is not the tutorial's cave either: the Hollow carries act one
 alone, on a fox and a thin roof, and the worked dark can wait for the act that can answer for it.
 
+## The raptors' hollow **[P]** — across the river
+
+**Where it is [C].** Across the river at Two Rocks, through the town and past the last walled field
+on the far bank, then up: a black mouth in a grey slope, half a day's walk above the fields and below
+the ridge. **Not** Songmaiden Hollow, which is shallow, daylight and a short walk from Hadol; **not**
+the quarry; and **not inside the land Xyhura gave** — which is the whole of why it is where it is.
+
+**Why it is out here [C].** Xyhura would not lead a people into a land occupied by such a horror, so
+the horror is **outside the gift**. **[I] On this bank that has a visible edge:** the last field — the
+promise is a ploughed line rather than a drawn one, and the far bank's fields are as far as the
+protection is claimed.
+
+**The edge of the settled strip is a fallow field [I].** The last field on that side is not planted,
+because the people who farm it sleep nearest the mountain, and the road ends at a wall. Nobody
+decreed the boundary; the plough stopped, and the stopping is a more honest frontier than any stone.
+
+**From outside it is three things [I].** A **mouth that breathes** — cold air out of it in summer and
+warm in winter, which is how a cave announces itself before anything is seen; a **smell of ammonia**
+when the wind turns; and **silence**, because the colony is loud only when it is hunting
+(see [04-fauna-flora.md](04-fauna-flora.md)).
+
+**The mouth anyone knows is usually shut [P].** Daubed from the inside, most of the year, so the
+mountain looks like a mountain with a wall in it and the raiders use holes nobody has found. **[I]
+Which is why nobody has gone in far enough to map it:** the one door anyone knows is a wall, and the
+people who tried the others are counted dead.
+
+**The gate does not face it [I].** The blessing and cursing stones are about the crossing — Koornif
+north of the town, Arkoor south, the road between them — and the hollow is *behind* the gate, further
+from the water. **Nobody built the gate against this**, which is worth keeping: the stones answer a
+different question, and the horror is the thing they do not answer.
+
+**The drawing [P].** Three sheets in a child's hand, titled **NEXIS MOUNTAIN** — a title with no
+standing — lay the lair out in **three levels joined by tunnels**: a gate yard of low flat-roofed
+houses, a stepped hall above it, and a summit platform. **[X] The turnstile and the pulley crane on
+the summit are cut:** nothing here makes a bearing or a rope of that length, and no animal builds a
+gate that turns. **[P] What survives is the terraces** — a hollow with water at the wet end fills
+upward, so a wet floor, a middle floor of houses and a hall above is a plan the place can use.
+**The arrangement and the numbers are not canon**, and the houses will be cruder than the sheet: a
+door and a hole, not drafted windows. **[X] Nor is it the *dam*'s lair**, as the first design had it
+(see [04](04-fauna-flora.md)).
+
+**What is inside is the bestiary's [C].** Houses, a hall, pens: all of it reconstructed and none of it
+seen (see [04](04-fauna-flora.md)). **This entry stops at the threshold on purpose** — the place is
+knowable as a mouth, a smell and a count of the missing, and that is the honest state of it.
+
+**Who keeps the count [P].** The two gateway houses and the crossing people: a name, a date, and
+nothing else, because there is nothing to bury. **[I] It is the one ledger in the world that only ever
+grows**, and it is kept by the houses whose whole office is a threshold.
+
+**Name [?].** Working English **the raptors' hollow**; the Vrak name is uncoined, and the reason is
+worth writing down — **the far bank names the ground it can see** (the peak, the scree, the spring)
+and not the thing in the hole. Whatever the mountain is called, the hollow will be called after it.
+
+**[?] Open:**
+- **The Vrak name of the peak**, which is the name the hollow will wear.
+- **How far the raiders range**, and whether they cross the water at all.
+- **Whether the far bank has ever tried to wall the mouth**, and what came of it.
+- **One cave or a system** — the drawn plan would settle it, and the plan is the book's.
+
+## The witch's hill **[P]** — a pagan high place inside the borders
+
+**Where it is [P].** In the hill country on the Vrak side, off the trench road and a day beyond the
+last farm: a black spire with a ringed crown and two horn arms, standing over a valley nobody
+ploughs. **Not across the river** — that bank already carries the Nodo, the raptors' hollow and the
+two gateway houses, and a fourth landmark there would flatten all three. **[I] It belongs to the
+third kind of blank the map already has** (see *Abraknyr*): a place every child can name and nobody
+searches.
+
+**[C] The Vrak word for such ground is *koorira*, "sacred high place"** — the pagan term, deliberately
+never the temple's (*koordol*, "sacred house") — so **the country can name the ground and not the god**,
+which is this hill's predicament in one line (see *Tal* in
+[05](05-religion-artifacts-factions.md)). **[I]** It is the ordinary shape of a conquest: the place was
+there before the language arrived and got a word, the tenant did not.
+
+**It is older than the conquest [I].** The Vrak took the ground and never took the hill. Nobody
+garrisoned it, because a hill with no water and no road is not worth a man; nobody pulled it down,
+because pulling down a god's house is how you get a war you cannot afford. So it stands inside the
+borders, pagan, and the border runs around it rather than through it.
+
+**Whose ground it is [P].** **Arkap** — the house that keeps the second law, the one against a god you
+can make and then operate. **The posting is the design and not a coincidence:** guardian houses were
+settled **against the thing their law forbids**, so the house of the second law was given the high
+places to hold. **Its charge is to keep this ground clear of gods that answer.** **[I] It has been
+failing for twenty years and cannot say so**, because nothing about a stone, a fire and a priestess
+looks like an image until it works. **[I] And the wrong house wears the blame:** *Arkor*, across the
+water, is already the house the nation distrusts and already blamed for bad harvests and the Ichabod
+— and the cursing on this hill will be laid at the cursing house's door, in a parish that is not
+theirs. See [05](05-religion-artifacts-factions.md).
+
+**From outside it is three things [P].** A **fire** on the crown on certain nights, which is the old
+signal, the reason the valley's farms still light one back, and now read as the god's own — it is the
+one thing up there nobody can account for; a **ring of slots** cut around the crown, each a hand's
+breadth wide: the drawing shows them, the cult calls them the god's seats, and a large animal's feet
+happen to fit; and **a woman at the foot**, in a stone house with a swept yard, the only person
+anyone has seen up there in twenty years — and, to the country, a priestess.
+
+**The country calls it the witch's hill [C], and for once the country is right.** **[I] That is the
+unsettling part:** nearly every account in this book is a useful misreading, and this one is a
+description. She is a witch. She does sell curses. The hill is hers. The name still does the work of
+a wall — nobody goes up who is not a client — but it is a fact doing the work, not a lie.
+
+**It is not abandoned [P].** The high place has a **cult**, and has had one longer than anyone can
+say: a priestess, offerings of grain and animals and silver, and a congregation that comes up the old
+path from the valley and the hill farms both. **The god's name survives as a word nobody can read:**
+***Tal***, "he answers," said over the fire every year and untranslatable since the verb went out of
+the language — see [05](05-religion-artifacts-factions.md). **[I] That is not the cult failing but the
+cult's form:** the fire is lit, the offerings are made, and the name outlived its own meaning, which
+is the ordinary fate of a small god in a country that has been taken twice. **The country has no name
+for it at all**, and calls the hill after the woman instead.
+
+**[I] And it is thriving, which is new.** See *what the stone does*: an altar that answers is an
+altar with a congregation, and hers began answering a few years ago.
+
+**What is actually there [P].** One of the stolen things, and not where she left it: the **cursing
+stone**, in the animal's bower at the top of her hoard. **[I] It stood on her altar before the animal
+took it, and nobody thought it strange there:** a crowded shrine takes all comers, and a black stone in
+a cursing shrine needs no explaining at all — see *one among many* in
+[05](05-religion-artifacts-factions.md). **[I] That is the whole of the hiding.** Not a secret: a shelf.
+**[I] There is no tablet here and never was** — see [05](05-religion-artifacts-factions.md) on where
+the ninth law sits now. **[?] The blessing stone is
+not here either.** The two gateway stones should not be cached together; the clear one is the better
+gift, since a pagan power holding the blessing of the crossing is a scandal the player can be sent to
+settle.
+
+**[I] She does not know what the stone is.** She knows what it does, and she believes that is her god.
+
+**What it does, and what she thinks it does [I].** The gateway stones summon nothing; they **stand and
+testify** (see [05](05-religion-artifacts-factions.md)). So the black stone does not add power to a
+word — it makes the word **count**. A curse spoken with the nation's curse in the room is not a
+stronger spell but a **true declaration**, and a true declaration lands.
+
+**[I] And it will only declare what the crossing already says.** It can curse what is already outside
+and bless what is already inside, and nothing more. So her curses fall on the already-cursed and her
+blessings on the already-blessed, which is why her reputation is real and her reach is a lie. **She
+cannot touch Agnemnas, because he is inside** — she has found that out, and told nobody.
+
+**[I] She is not a fraud.** That is the character: she believes the god answers, and something does
+answer, and it is a stolen stone saying what the nation already says about itself. **A woman has
+built a religion on a loan she does not know she took.**
+
+**Her living has two engines [P].** The **fee** — curses and blessings for hire, paid by people from
+below who will not admit they came — and the **offering**, paid by a congregation out of habit and
+fear. The fee is transactional and dies in a bad year. **The offering grows with the terror**, which
+is why the animal is the best thing that ever happened to her revenue, and why *morwa* is said the
+way a partner is greeted.
+
+**The tower is a treasury [P].** The fees and the offerings have to go somewhere, and they go up: the
+strongroom below, the crown above. *Mor* does not hoard — it **bowers**, arranging bright things for
+contrast and returning to the one least like the rest, which is the black stone. **[I] So the object
+the player came for is in a bird's display, and the woman who owns it has to keep climbing up to take
+it back.**
+
+**The animal [P].** A four-limbed flier about two metres long — bestiary, [04](04-fauna-flora.md). It
+is a **tenant, not a pet**: it does not bond, cannot be handled, and tolerates the tower because the
+tower is height and the strongroom is a larder. **It came for the gold, which came from the cult,
+which came from the stone, which came from him.** Nobody below the hill can see that chain. It is true.
+
+**The ascent: a tower built twice [C].** The tower was not built in one piece, and its inside says so.
+**The stair is the antiquity**, cut in the early days of the design: a stone spine from the base to the
+shrine floor, unlit and one body wide, and its narrowness is the tower's first defence, because one stair
+can be held. **The lift came later, after the ascent was finished** — a shaft cut beside the stair, with a
+cage of lath and hide hanging in it on four ropes and a **windlass** at the shrine floor: a drum, a pawl,
+and bars polished by generations of hands. **[C] So the tower has two ways up, of two different ages**, and
+the older one is why the newer one exists: what was built to be climbed by one priestess at a time could
+not carry grain, animals and offerings fast enough to satisfy a congregation.
+
+**The clean route [P].** When everything works, the climb is three stages and none of them is a stair all
+the way. **The stair** to the shrine floor; **above the shrine it is rope** — the shaft, the cage, the
+windlass; **and the top landing opens inside the crown, under the ring**, a stone shelf behind the horn
+arms with the bower lying open on the platform beyond it, so a cage arrives directly under the bird's
+perch. **The cage is *sap*, "a vessel"** — the container root the lexicon already keeps — **so the hill
+has a word for the box and none for the machine**, which is how people name a thing they have to lift.
+**[I] The two horn arms are the hoist's frame:** the ropes run up between them, which is why the silhouette
+the valley knows is a crane as well as a spire. **[I] The vessel is sized for a sack of grain, an animal, a
+client who cannot manage the stair, or a bound boy**, and it is not a coincidence: everything that goes up
+that tower goes up in the same box. **[I] The ropes are the tower's most valuable possession** and are
+inspected, spliced and replaced on a schedule; **the pawl is the part that fails**; and the drum creaks
+loudly enough that **you hear the lift before you see it**, so nobody is ever surprised at the top by a
+visitor.
+
+**The rooms that grew off the stair [C].** In the generations the place has stood, chambers, cells and
+store-lofts were opened off the stair at every level, so **the tower is a spine with growths on it, not
+three floors stacked**. Many are **open to the weather now** — a roof gone, a wall down, a floor fallen
+through — and the openings let the hill in: birds and fliers nest in them, and the rest of the fauna
+follows the birds. **[I] The dilapidation is the tower's ecology**, which is why an animal that needs
+height and prey tolerates the place at all, and why nothing up there is ever quite empty. A repaired
+tower would be a quieter, much less dangerous building, and the priestess cannot afford to repair it.
+
+**And the stair is climbed only when it has to be [C].** It is used **rarely, when the lift is not working
+properly** or the keeper will not run it, and **alternate flights have been erected wherever the original
+is broken or impassable**: a ladder lashed across a missing landing, a run of steps carried up outside a
+collapsed wall, a plank bridge over a gap in the shaft gallery. **[I] Every alternate flight is a repair
+record** — the tower's history of failures is written onto its outside, and the way up is a **route with
+choices in it**, not a staircase. **[C] All of which makes the tower more than a three-layer dungeon.** It
+is a **many-layered, dangerous** vertical — strongroom below, shrine, shaft, the broken rooms, the patch
+flights, the crown above — and going up it is a climb with a map, not a corridor with a lift at the end.
+
+**One rule governs the whole tower [P]: nothing rides while the bird is on the crown.** The keeper reads
+the crown before he touches the drum, and the lift runs while the animal is out hunting. **[I] That rule
+is the hill's clock**, and it is why the whole hill is a place of waiting — the party above, the men
+below and anyone carried between them are all on the bird's schedule, and the one window anybody gets is
+the hours it is away.
+
+**The keeper [P].** Someone has to feed the tenant, and it is not the priestess: a woman who sells words
+does not carry meat up a shaft. **So the tower has a keeper who never comes down** — which is why the
+canon's line stands, that the woman in the stone house is the only person anyone has seen up there in
+twenty years. **The offerings are left at a mark in the yard and are gone by morning.** **[I] His work
+closes the loop the animal opened:** the animals among the offerings go up in the vessel and are put out
+on the crown, so **the bird stays because it is fed and is fed because it is feared** — the terror pays
+for the meat that keeps the terror. **And the lift is his, not hers:** she has the words, he has the rope,
+and the priestess cannot go up without the man who feeds the bird. **[I] That is the only power on the
+hill that is not hers**, and it is the one she cannot buy back, because turning a windlass is labour and
+she will not be seen at it.
+
+**[P] Who he is:** a client who came up to buy a curse and never went home — **the hill keeps what it is
+given**, and the curse that landed on him is why he cannot go back down. Cheaper alternatives, both
+worse: a hill farm's son given to the place as a tithe, or a man who lost his tongue to something.
+**[?]** Whether he stays willingly, whether he can be spoken to at all, and whether he would let a
+prisoner up.
+
+**The terror [P].** It drops on what comes under it, once, and then must labour to climb: shepherds,
+drovers, the occasional client on the path. **[I] The country's account of the deaths is the country's**,
+and it names the hill, the priestess and the priest's patronage, in that order.
+
+**How it is credited to Agnemnas [P].** Three things, none of them a claim:
+
+- **The chain is real, and he built the larder.** The stone made her curses land, the curses made her
+  famous, the fame filled the tower, and the tower drew the animal. **He did not send it. He made it
+  worth coming.**
+- **He never denies it.** A denial is a claim: it admits he is the kind of man who could. Silence keeps
+  both readings open, and he is not lying — he is declining to finish a sentence that is working.
+- **Terror seeks an author, and he is the only named power in the region.** The temple is far, the hill
+  country has no magistrate, and the god on the tower has no name to answer with. The only answer with
+  a face on it is his.
+
+**And the readings split by audience [P].** The **valley farms** think he could stop it if he chose —
+the reading that pays him best and costs nothing to allow. The **priests** think it is a judgment on an
+unfaithful land, which is formally correct: a priest reads signs, and the suffering is real. The **hill
+people** think the witch is his, which is accurate and useless to them.
+
+**What it buys him [P].** Not a dead shrine — the shrine is **alive, and his client runs it.** He needs
+no Warden of the Hill Country while the priestess of the hill owes her congregation to a stone he put
+in her hands. **A client institution is cheaper than an office and harder to remove.**
+
+**[I] And he reads the revival as a portent.** In his own account powers stir when heaven moves, so a
+forgotten god waking in the hill country is not a rival but a **sign of his own advancement** — the
+ground acknowledging the man who is rising. **[I] He is wrong about the cause and right about the
+fact:** something up there did change because of him. He will not look at the mechanism, because a
+destiny is more flattering than an accounting.
+
+**[I] He uses it against the tablets, too.** A land gone back to its old god is a land not ready for
+the law — which is the lie he told her years ago, and now the hill offers him the evidence for free. He
+can point at the tower and say: **this is why the set is not yet whole.**
+
+**What it costs him [I].** The one thing the revival does that he cannot afford: it hands the hill
+country a **second account of the same signs.** The valley can say *the old god's messenger* instead of
+*a judgment on unfaithfulness* — and the second account has a priestess, a congregation and an altar
+that answers. While the hill is poor and few it is a curiosity he can call *the old superstition
+stirring*, which flatters his learning. **The day someone with standing asks which god is doing this,
+his monopoly on reading the land is gone.**
+
+**[I] And Minas is the one who could end him** — not by knowing his plot, which she does not, but by
+holding a competing explanation that fits the evidence better than his does, in a region whose
+evidence is dying shepherds and things out of the sky. **She is a heretic with a working theory, and
+she does not know that is what she is.**
+
+**Why the hill, and what he gave her [I].** He needed the stone somewhere that needed no explaining,
+and a high place does that better than a vault: too holy for a Vrak to search, too foreign for the
+pagans to hand over, with one woman as the only door. **[I] And the reputation inoculates the
+artifact** — a black stone found on the witch's hill is the witch's stone. He did not build a lock; he
+arranged for the truth to sound like the rumour.
+
+**Minas [P].** A Vrak woman of the hill country, priestess of the place for twenty years and curser
+for hire for most of them. **[I] He did not ruin her, and did not have to:** she was already the sort
+of woman who sold words for a living when he found her, and what he gave her was not a wage or a
+vocation but **capacity.** A woman whose curses land does not need a patron. **[I] It is the one gift
+he ever made that cost him nothing and carried no lie** — and it is the one now growing in his own
+garden without his permission.
+
+**Why he cannot destroy it [I].** He means to hand the set back. A man who intends to restore
+Abraknyr has to be able to produce all ten, so the tablets are cached and never burned — and that
+is the tell that he means to win by returning them.
+
+**How the lock opens [P].** Not by force — a hill full of her clients will not let a stranger walk up
+with a weapon — and not by a key. **She wants it to be true.** Her congregation, her living and her
+standing all rest on a god who answers, and the player is carrying the one class of fact that would
+take that away: that the stone is Abraknyr's, that it was stolen, and that it grants nothing — it only
+declares what the crossing already says. **[I] The door opens on a fact that would ruin her, and she
+suspects it might**, which is why she will not let the conversation get there. **[I] This is the one
+place where the game's two collections meet:** one is of objects and one is of accounts, and here the
+account is the lever.
+
+**The foot of the path [C].** The approach is not a stealth problem: the hill's people keep the bottom
+and will not climb, because the thing above them kills whatever moves on the slope. So the boy comes
+down **by falling** and is **taken, not killed, and carried up to Minas** — the one thing the hill has
+that a stranger can be delivered to — while his companions are left above and **the men wait for them
+as well.** The hill is therefore entered **from below, as a prisoner**, not up the path as a client, and
+that inverts the lock above: she can refuse a conversation and not a captive. See the beat sheet in
+[06](06-story-continuity.md).
+
+**Name [?].** Working English **the witch's hill**; the drawing is titled *Black Mountain or The
+Witch's Lair*, which is the artist's name and has no standing. **Not "Black Mountain" in canon** —
+the cursing stone is already the black thing in this story, and *Arkor* is its house. The pagans
+have their own name for the hill; the Vrak name is uncoined.
+
+**[?] Open:**
+- The god's name, if it can be recovered at all, and what the cult believes it is doing.
+- Whether the fire is hers, theirs, or a habit nobody can account for.
+- Whether she has ever been to the crown, or only swept the yard and lit the fire.
+- Whether she would keep the congregation in the dark, given the choice.
+- **Who the men at the foot are** — her clients, the hill farms' men, or the cult's own — and whether
+they answer to her or to the place.
+- **What happens on the crown when the bird comes back** — whether it tolerates a person on the landing
+  inside the ring, and what the keeper does about it. This is now the sharpest form of S18.
+- **The Vrak word for the hoist itself**, if the hill ever needs one; *sap* names the vessel, not the
+  machine, and nobody has wanted a word for the machine yet.
+- **What lives in the broken rooms** — whether they are the tenant's larder, a hazard to be crossed, or
+  both, and whether anything up there is worth looting. Needs a per-floor list before the tower can be
+  played rather than described.
+- **Which alternate flights a body can actually use** — where the stair is impassable, what a patch costs
+  in noise and time, and whether the keeper maintains them or only the ones he needs. This is the escape's
+  arithmetic in S18, and the reason the tower has more than one way down.
+
 ## The temple **[C]**
 
 Home, school, and the crime scene. Holds the altar from which Agnemnas took the originals,
 and the annual great holy day on which the priest displays the laws and the gems to the
-people. **[C]** Vrak: **koorira** ("sacred high place") — proposal, see the lexicon.
+people. **[C]** Vrak: **koordol**, "sacred house" — the ordinary word for a temple; the temple's own
+documents call it **Xyhudol**, "house of Xyhura." *Koorira*, "sacred high place," is the pagan word and
+belongs to the hill and to Malkat's open shrine. See the lexicon.
 
 **[I]** The display rite is the best single set piece in the canon: a whole people gathered
 once a year to see the objects that define them, and then one year the altar is bare. That is
@@ -605,3 +1054,97 @@ the prison on it. `spr_export.png` is 285 × 90 — a sprite strip with 90-pixel
 which is a useful scale anchor: if a character is ~90 px tall, the map at 258 × 90 is
 roughly 3 character-widths per screen and is intended to be shown stretched, as the filename
 says.
+
+## Malkat's open shrine **[C]**
+
+*From the tileset sketch you drew for a kingdom courtyard in the sister game, recorded 2026-11-28.
+**The future is deliberately not built out:** the kingdom era belongs to the other game, and this canon
+takes only the goddess and her statue.*
+
+**Who she is [C].** ***Malkat***, "the queen" — the **queen of heaven** of the ***Kharu***, a farming
+people of the desert edge and the dry plain. **Sky and harvest are both hers:** the **rayed crown** is
+the sky, the **open hand** is the grain, and one goddess answering for bread, drink, children and peace
+is why the cult that fits her gesture is the household kind — cakes, poured drink, incense, brought by
+women. **The name is the Kharu word for "queen," kept by the Vrak as a loanword they cannot decompose**,
+so the Vrak pray to *Queen* in a word they cannot translate and the Kharu never stopped saying.
+Full entry in
+[05](05-religion-artifacts-factions.md).
+
+**[C] No roof.** Her worship is **open-air** — an **open temple area**: an enclosure, a platform, a wall
+and a gate, and the sky for a ceiling. **[I] Which is the right architecture for her:** a queen of heaven
+under a roof is a contradiction, and the rites she answers for were always said out of doors. It also
+means her shrines leave **no building to loot** — a pavement, a plinth, a boundary — so a ruin of her is
+a **statue in a field** rather than a room.
+
+**[C] And the word for the ground is *koorira*.** An enclosure, a wall, a gate and the sky for a ceiling
+is exactly a **sacred high place** in the Vrak sense — the word they keep for pagan ground and never use
+for the temple (*koordol*) — so **a Vrak who comes on her pavement has a word for the place and none for
+the goddess**, whose name is a Kharu loan he cannot decompose. **[I] Which is the conquest in miniature:**
+the ground was named, the queen was not.
+
+**The statue [C].** As drawn: standing on a round plinth, **rays springing from her head**, hair to the
+shoulders, one arm raised with the **palm open and turned up**, the other lifted and open, sandals, and
+drapery falling from the waist in a long panel to the ground. **[C] The cross cut into the drape** beside
+her leg is a **mark on the sketch, not on the goddess** — a registration or damage note from drawing her
+for tiles, not iconography.
+
+- **[C] And one of these stands in this game.** A **ruined statue of Malkat** at a **disused open
+  shrine**, somewhere in the world of *Xybwa's Quest*: the enclosure gone to grass, the pavement under
+  it, the goddess still out in the weather she was built for. **[I] The cult is not dead, only small** —
+  a household cult needs no congregation, no building and no priest, which is how it outlived the
+  conquest that took the Kharu and would outlive the temple's own collapse.
+- **[?] Where.** The desert edge is likeliest, since that is Kharu ground, but a conquered people's
+  shrine can stand in any part of Abraknyr the Vrak took and forgot; the choice should be made against
+  the base map rather than guessed.
+
+## The courier bird station **[C]**
+
+*From your sketch, recorded 2026-11-28. **A building type first, a place second** — see where it sits
+below.*
+
+**What is on the sheet [C].** A tall block with a smaller annex beside it, a **logo painted on the top of
+the building**, a **hatch above the door** where the birds come and go, an **awning over that hatch**, and
+**cages inside, with feed and groomers**. The sheet's own note is the best thing on it — *make an awning
+to prevent poo-poo* — because it says what the building is for: a station is a place birds land, and
+birds landing is a mess.
+
+**How the post works [C].** **Messages are colour-coded with insignia for each destination**, and the
+insignia is **painted on top of the buildings** — so the sender writes a colour, the bird flies to a roof,
+and the station it belongs to is identified from the air.
+
+- **[C] The roof insignia are the birds' training**, not the decoration: a bird is flown to a painted
+  roof until the roof *is* the destination, so **the town's skyline is a map of destinations** and the post
+  is legible from above. **The detail is needed in either era** — kingdom or no kingdom, a courier network
+  runs on roofs its birds have learned. A station is therefore as public as a spire: you can read where a
+  town's mail goes by looking at its roofs, and a town that paints its roof is a town that wants to be
+  found.
+- **[I] Cages, feed and groomers make it a stable with a window in it.** The birds are **stock, not
+  pets**: kept, fed, moulted and worked, and a groomer is a job, which means the station has staff, hours
+  and a smell — and a queue of people who are not soldiers, which is rare in this canon.
+- **[I] The awning is the detail that proves the rest.** A working loft's entrance is fouled every day, so
+  every real one has a board, a lip or a hood over it; the drawing puts all three jobs into one canvas.
+  Build it as a **separate sprite** so it casts a shadow and reads at a glance.
+- **[C] Who runs a post in a land with no king: the temple.** It is the only body with reach — stations at
+  chapels and market towns, birds counted and blessed, the service a perquisite of the priesthood — which
+  also gives the temple a **civil** function beside the annual display, exactly the sort of institution a
+  land of tribes would let one house hold.
+- **[P] Where the first stands: Two Rocks.** The ford town is neutral ground — no tribe's inheritance at
+  stake — and it is the market, the tax post and the place where the roads meet, so it is where messages
+  naturally change hands.
+- **[C] The bird is *Gorkan*** — the raven-like carrion bird of the bestiary: strong enough for a tube,
+  calm enough for a loft, and trained by the painted roofs; see [04-fauna-flora.md](04-fauna-flora.md).
+- **[C] The station breeds its own birds.** A post stocked by catching is a post with no stock — every
+  bird caught, held and taught, and every loss paid for twice — so the loft keeps a **line**: a pair is
+  capital, the young hatch where they will work, and a bird raised in the loft is trained from its first
+  flight. Stock is counted in pairs, and the groomer's job is husbandry as much as handling; see
+  [04-fauna-flora.md](04-fauna-flora.md).
+- **[C] And every station bird is marked, in case one falls.** A dye, a clip in the flight feathers, a
+  ring — the station's own mark, so a bird brought in three valleys away is still somebody's bird. **The
+  tube on its leg says where it was going, not where it belongs**, and a bird that has lost the tube says
+  nothing; the mark is the half of the question the parcel cannot answer.
+- **[C] The word: *spar*, "a count," and *spardol*, "counting house."** The temple counts what it
+  handles — years on knotted cords, birds in a station's ledger — so the act names the room: a station is
+  a **spardol**, and so is any other building where the temple keeps its record, the tax post at the ford
+  included. Written *spardol*, said ***spar***, the way *Xyhudol* is said *Hadol*; see
+  [01-vrak-language.md](01-vrak-language.md) §8.
+- **[?] Still open:** whether there is more than one station and how far the network reaches.

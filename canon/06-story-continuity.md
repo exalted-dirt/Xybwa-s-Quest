@@ -84,6 +84,64 @@ decided**, and it can be dropped between items 5 and 10 without disturbing eithe
 - **[?]** Before or after the prison, and whether the party loses anyone here. Elju's arc and the prison's
   neglect do not depend on it either way.
 
+## The foot of the hill — beat sheet
+
+**Xybwa comes down by falling, and is taken at the bottom.** Your beat: the party is pinned above, and
+the waiting ends with the boy coming down — **not by anyone's plan, by a fall** — and the men at the foot
+collect him and **carry him up to Minas**, while the rest of the party is still on the hill and **the
+men wait for them too.** **[C]** How that standoff ends is **not decided**; see S18 in
+[07-open-questions.md](07-open-questions.md).
+
+1. **The pin.** One path up, from the valley and the hill farms, and above it a flier that drops on
+   whatever comes under it. So the men do the sensible thing: **they sit at the foot and let the hill do
+   the killing.** They do not chase. Climbing is what the animal is for. **[C]**
+2. **Why they are safe standing there [I].** The foot is where the animal's ground ends — it drops on
+   what moves on the slope and then has to labour back up — so the last of the path is the one place on
+   that hill where standing still is safe. **Their patience and their safety are the same fact**, which
+   is why they are content and the party is not.
+3. **The fall, not a plan. [C]** Nothing heroic ends the standoff: a ledge gives, or the scree does, or a
+   bad step in bad light, and the boy lands within reach. **He is taken because he fell**, not because
+   anyone outthought anyone — the canon's habit exactly, where the merciful plan fails and an ordinary
+   accident delivers.
+4. **They carry him up rather than finish him [P].** Not mercy. A curser for hire wants to know **whose
+   words he is carrying** before she decides what he is, and a dead boy cannot be asked. They take him to
+   Minas because the hill's one authority is hers — but **the tower's own rules decide how**, and the how
+   is the scene.
+5. **The wait in the yard [P].** Nothing rides while the bird is on the crown, so the men hold him in the
+   yard until the keeper reads the crown and finds it empty. **Everyone on that hill is waiting on the
+   animal** — the party above, the men below, and now the prisoner between them. It is also the player's
+   first look at a working tower: the two horn arms with the hoist's ropes running up between them, the
+   offering mark swept clean in the yard, and a cage of lath and hide hanging over the shaft.
+6. **The ascent [C].** Three stages, and he is conscious for all of them. **The stair** — unlit, one body
+   wide, the priestess' road and older than the lift — to the shrine floor, where the altar the black stone
+   stood on is bare and the windlass sits by the shaft. **Then the vessel** (*sap*): four ropes, a pawl, a
+   drum, and a keeper who says nothing and turns it. **Then the landing inside the crown**, behind the horn
+   arms — a shelf with the bower lying open beyond it, and the bird's perch directly overhead.
+   **[C] But the tower is not three rooms stacked.** The stair has chambers opening off it at every level,
+   many of them open to the sky now, and things nest in them — the fliers first, then whatever follows
+   them — and where the stair is broken there are **alternate flights** lashed and carried up on the
+   outside. **He is carried through a building that has been failing for a hundred years and patched by
+   hand ever since**, with the habitat the bird lives in all around him and the perch overhead; the clean
+   three-stage climb is what a keeper walks when nothing is wrong.
+7. **What the climb is for [I].** The tower is the hill done in one gesture: **the hoard below, under the
+   shrine, and the god's seat above it**, and the boy is carried up through the middle of his own errand.
+   He does not have to be told what the place believes; he is taken through it.
+8. **What the capture does to the hill's lock [I].** The lock was a conversation she will not have: she
+   wants it to be true, the boy carries the fact that would ruin her, and she can refuse to hear it. **A
+   prisoner she has had brought to her removes the refusal.** The one conversation she cannot afford is
+   now in her house, and it is a man's life rather than a client's fee. The lever still works; she has
+   simply lost the right to decline the meeting.
+9. **The others, and the clock [C].** The rest of the party is still above, and the men settle back down
+   to wait — the same patience, now with a hostage in it. **[P] And the tower has one window of its own:**
+   the voyage up and the conversation both have to happen **before the bird comes back**, and the keeper
+   is the only man on the hill who knows when that is.
+10. **[?] The fight, undecided.** Whether the companions come down fighting, whether the boy gets out of
+    the tower himself, and whether the hill's men ever become an enemy at all. Options and a
+    recommendation in S18 — and the ascent has already shaped the escape: **the stair is held, the vessel
+    is worked by the keeper, and the crown is only empty while the bird is out.** **[I] The disrepair is
+    the escape's material, too:** the rooms off the stair and the patch flights mean the tower has more
+    than one way down, and every one of them is a route through somebody's nest.
+
 ## The prison — beat sheet **[C]**
 
 You described this in detail and it is the most complete sequence in the canon. Nearly every beat

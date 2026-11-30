@@ -602,6 +602,10 @@ Everything here is **[C]** unless marked.
 | achnoru | eye, sight (ak-NOR-oo) |
 | arachnorok | "false eye shelled one" — the eye-marked creature |
 | **yamit** | "sea-barb" — the spined sea grazer; the full compound **Yamyat** survives on paper, the slurred form is what every mouth says **[C]** |
+| gor | black, dark — **new root [C]**, coined with *gorkan*, and the lexicon's first word for black |
+| **gorkan** | "dark wing" — the raven-like carrion bird, and the courier bird of the temple's post; *gor* + *kan* (wing, the bird class); pl. *nagorkan* **[C]** |
+| ker | horn; a horn, a hard point (kehr) — **new root [C]**, the word the lexicon had for nothing horned |
+| **kersab** | "horn-beast" — the horn-back; *ker* + *sab* (hide, the beast), so it describes and classifies in one word; pl. *nakersab* **[C]** |
 
 ### Built things
 
@@ -609,7 +613,20 @@ Everything here is **[C]** unless marked.
 |---|---|
 | dol | house, dwelling (dohl) |
 | ha- | the divine element in compounds and names — *Xyhura*'s middle syllable worn down; the short form of the *xyhu* kept whole in *Xyhudol* |
-| koorira | temple, sanctuary — "sacred high place" **[P]** |
+| **koordol** | "sacred house" — a temple, the ordinary word for one (KOOR-dohl) **[C]** |
+| **koorira** | "sacred high place" — a **pagan** shrine, a hilltop or open holy place; never the temple **[C]** |
+| spar | to count, to tally; a count, a reckoning (spahr) — **new root [C]** |
+| **spardol** | "counting house" — a station, an office, any building where the temple keeps its record (SPAR-dohl); written *spardol*, said ***spar*** **[C]** |
+| **gadar** | fence, wall; a pen, the posts that mark an enclosure (gah-DAR) — **new root [C]**; ~~the name of the horn-back~~ **[X] not the horn-beast's name**, a word for fences and folds only; pl. *nagadar* |
+
+**[C] Why an office is named for a count.** The temple counts what it handles — the years on knotted
+cords (§7a), the birds in a station's ledger — so the act and the room become one word: **spar**, "to
+count, to tally; a count," and **spardol**, *spar* + *dol*, "counting house," modifier first as §9
+requires. It is the general term the canon was missing: a bird station is a *spardol*, so is the tax post
+at the ford, so is the room where the scribes keep the record — and a Vrak who says *spar* alone means
+the one in his own town. **[I]** There is a small joke the language is entitled to: the temple's
+authority is a tally, and it names its buildings after the tally, so the verb that keeps the year now
+keeps the post as well.
 
 ### People and relation
 
@@ -750,7 +767,7 @@ These are slots the canon cannot currently fill. All use only established roots 
 | **nifzar** | tribe, lineage, familial faction | nif (life) + zar (person): persons bound by one life. Pl. nanifzar |
 | **pralith** | a judge | *pur* + *alith* with the *pr-* form before a vowel: "one of the truth." Pl. napralith. Deliberately echoes Aliton's *alith* |
 | **koorzar** | priest | built exactly like *koorog*: sacred + person. Pl. nakoorzar |
-| **koorira** | temple, sanctuary | "sacred high place" — and it justifies the writing direction, since the temple is the high point of a town |
+| **koordol** | temple, sanctuary — "sacred house" | koor (sacred) + dol (house): the ordinary word for a temple, *Xyhudol* being the proper name of the one in Hadol. **[C] Adopted 2026-11-28** in place of *koorira*, which had been glossed "sacred high place" for a building inside a town — and *high place* is this canon's word for the **pagan** site the temple exists against. *koorira* is kept for those shrines, where the gloss is exactly right |
 | **armakireen** | "no great light" — the Ichabod cry | *ar-* negates *makireen* (great light), the same root as Makrin'ra. The cry names exactly what was taken |
 | **tor** | a stool; **four** | a seat on four legs — the first number past *alu* that is furniture, and the first thing that says "settled" rather than "walking" |
 | **kap** | a hand; **five**; **to grasp** | the counting hand itself, and the verb is the same word — *kap*, to close a hand on. Vrak has no separate verb for grasping, because the hand is the verb. *kapar* (ten, "great hand") is this root with the canon *-ar* |
@@ -760,12 +777,15 @@ These are slots the canon cannot currently fill. All use only established roots 
 | **yat** | a peg, a driven point; a barb | the slime's spines, a tent-peg, anything driven in and hard to pull out. *Yadud* (yat + dud, the *t* lost at the seam) is the spike-tomato |
 | **khol** | a rat; loosely any small rodent | one word for a family, the varieties named by where they live rather than by what they are: **dolkhol** (house rat) and **aparkhol** (soil rat). The kh is the guttural of *loch* |
 | **sap** | a bowl, a basin; a thing that holds | proposed for the slime and **not used for it** — its basin is in its back, not its silhouette. Kept because the language has no other word for a vessel |
-| **saprog** | the swamp centipede, in writing | sap + rog, "the bowls' shelled one" — a *rog* by right, since it has an exoskeleton. The scribes' name; see *dakar* for what people actually say. The root that failed as the slime's name earns its keep on the animal that hunts at the bowl (04) |
+| **saprog** | **a label, not a name** — the swamp centipede in a catalogue | sap + rog, "the bowls' shelled one" — a *rog* by right, since it has an exoskeleton. **[C] Demoted 2026-11-28:** it says where the animal lives and what every shelled thing has, and the two-register rule is for a written form that says something the street cannot (*Xyhudol* against *Hadol*, *Manarog-gav* against *Gavar*). *saprog* says less than *dakar*, so it is a scribal label on a list and never the animal's name. The root *sap* is unaffected: the bowl that failed as the slime's name has since earned real work — the vessel, the tower's cage, the bowls the centipede hunts at (04) |
 | **dakar** | to pierce, to sting; **a sting**, a bite | the missing verb of every sharp thing — a thorn, a hook, a wasp, the point of a barbed spine. The swamp centipede is named it outright, pl. *nadakar*, because when you need the word you are already being bitten (04) |
 | **apar** | soil, loose earth, a clod | still needed: *Aparseb* (apar + seb) is the soil-turner, and *par-* is the worn form in *Paryadud*, the field spike-tomato |
 | **kan** | a wing; **birds**, the winged | the class is named for the limb, not for flight or feathers: a bat will be *kan* when one is written, a flightless bird is *kan*, and the Vrak argue about anything in between. The third kind of limb, after leg and hand. Pl. *nakan* (04) |
 | **nat** | a feather, a plume; plumage as a mass | what an arrow needs, which gives it daily work. Pl. *nanat*. *Natkap* (nat + kap) is the feather-hand, the flightless bird with a pincer where its wing should be — hyphenated *Nat-kap* in writing, to keep it off the numeral (04) |
-| **garad** | to scrape, to graze, to rasp; **a graze**, a cropped or scoured mark | the missing verb of everything rough — twin to *dakar* (to pierce) and coined the same way, act and result in one word. Pl. *nagarad*: the lanes a **yamit** crops through a weed bed, and the pale stone it scours, are read like a herd's tracks. **Not its name** — the animal is named for its back, its work is named separately (04) |
+| **garad** | to scrape, to graze, to rasp — **and to write**; **a graze**, a scoured mark — **and a writing** | the missing verb of everything rough — twin to *dakar* (to pierce) and coined the same way, act and result in one word. Pl. *nagarad*: the lanes a **yamit** crops through a weed bed, and the pale stone it scours, are read like a herd's tracks. **Not its name** — the animal is named for its back, its work is named separately (04). **Writing is the same verb, and the word is a fossil:** the oldest writing in this world is **incised stone** — the tablets — so the scribes write on hide with a word that means *scrape*, and nobody hears it, because the law is stone. Craft words outlive their crafts (Greek *graphein*, to write, began as *to scratch*), and this is the one place where the Vrak's oldest technology shows through their newest. **Hurried speech deletes a syllable, as with *tor*:** careful **ga-ra-du**, hurried **gardu** (04) |
+| **garadzar** | a scribe — literally **"mark-person"**; worn ***garzar*** in speech | *garad* (a mark, a writing) + *zar* (person), built exactly like *nifzar* (tribe) and *koorzar* (priest), which is the whole argument for it: **the trade is named the way every other Vrak trade is.** Worn at the seam, the *d* going as the *y* goes in *Yamyat* → *Yamit*. **What the word says about the office:** a scribe **sets a thing before someone who is not there** — *khad* (to set before) carried past the room and past the year — which is why the written record beats the remembered one, and why the office is worth stealing from. **Dropped:** *garadkap*, "the writing hand" — prettier, and it echoes *Natkap*, but *kap* is also five and the name would need hyphenating in every list, a price a trade cannot pay (05) |
+| **sur** | to drown, to hold a thing under; **a drowning** | the missing verb of the water, coined the way *dakar* and *garad* were — act and result in one word. **It is the dragon's deed rather than its shape:** the animal takes something at the waterline and holds it under, so the name is what it does, on the *tob* rule that a feature is not a deed. Paradigm on the *abru* model: **suru** (drowns) / **surak** (drowned) / **surur** (will drown); pl. *nasur*. **The teeth hold and the water kills**, which is why the verb is about the water and not the bite (04) |
+| **Nyrsur** | the dragon — **"the river's drowning"**; worn ***sur*** in speech | *nyr* (the river) + *sur* (a drowning), modifier first, and worn by the ordinary rule: **the modifier drops and the thing survives**, as *Manarog-gav* → *Gavar* and *sabgol* → *gol*. **The scribes' label carries the classification**, which is their habit (*saprog*, "the bowls' shelled one"): *Nyrsur* says what it does and where at once, and it needs no class word, because **the frill is a fan, not a wing**, so the animal is *sab* with the rest of the hided. **Speech keeps only the deed** — *sur*, the drowning — which is the part that matters at the water. **Not named for its horn:** that is a feature, and this lexicon names animals for acts (04) |
 | **yam** | **the sea**, a sea | the gap the language had: *nyr* is a river and there was no word for what it runs into, in the tongue of a people living inland of a coast. *yahm*, one syllable (04) |
 | **yamit** | the spined sea grazer; full form **Yamyat** in writing | yam + yat, "sea-barb" — the sea plus the peg-root, which is literally what a shed quill is. **Worn at the seam:** the two *y*'s collide, the second element loses its onset, and *-yat* becomes *-it*. Pl. *nayamit*. The third worn pair, after Xyhudol/Hadol and Manarog-gav/Gavar (04) |
 
@@ -774,11 +794,89 @@ These are slots the canon cannot currently fill. All use only established roots 
 | **Rukhadak** | the formal name of Two Rocks: **"it was set before"**; the Setting-Before | *ru* (in front) + *khadak* (was set). **Deliberately not a noun.** Vrak has no abstract word for *decision*, because it names the deed and not the state the deed leaves behind — so the town Xyhura named is called by a **verb in the past tense**, and "Decision" or "Choice" is what outsiders translate that sentence into. Worn in speech to **Khadak**, the fourth worn pair after Xyhudol/Hadol, Manarog-gav/Gavar and Yamyat. **The three names descend as memory does:** *Rukhadak* (what He called it), *Khadak* (what people call it), "Two Rocks" (what strangers call it) — covenant, act, object (05) |
 | **Koornif** | the house of the blessing stone; worn **Kornif** | koor (sacred) + nif (life): **"sacred life,"** which is what a blessing asks for. The stone takes the name and the house takes the stone's — the *kornif* stone. **Worn at the seam:** the long *o* shortens against the *n*, as *Yamyat* wears to *Yamit* (05) |
 | **Arkoor** | the house of the cursing stone; worn **Arkor** | *ar-* (negation) + koor (sacred): **"the sacred removed."** Named for what it lacks rather than what it holds, on purpose — in this faith a curse is not a rival power but a withdrawal, which is exactly what the outsiders' balance-reading gets wrong. Black stone, *arkor* (05) |
+| **tob** | to bear, to carry a load; **a bearer** — the pack-beast | the one verb a people with a pack animal cannot do without, and it was on the missing list. The animal **is** the verb, which is this bestiary's oldest habit: *hogwa* is the leap, *dakar* the sting, *garad* the grazing. **Not named for its bristles:** the beasts in a yard are **clipped** and only the draft teams keep a crest, so the feature is absent from most of the animals the word is used for — and a mane is not a deed, whether it is cut off or parted around a yoke. Pl. *natob*; a calf *tobwa* ("little bearer"), on the canon *-wa* — **fawn-spotted at birth and crestless until the coat turns**, so a foal is never plain and never furnished. **Withdrawn:** *Nayat* / *Nait*, "the many-barbs," was built for quills and fell with them (04) |
+| **dam** | to stand, to stand fast; **a standing** — the beast | the missing verb of every wall and every refusal, and the only thing this animal does: it does not chase, it **stands where the traffic is** and lets the herd move around it. The animal **is** the deed, as with *tob*, *dakar* and *garad*. Paradigm on the *abru* model: **damu** (stands) / **damak** (stood) / **damur** (will stand); pl. *nadam*, "the standings," which is also how a drover gives a warning. Fills a slot from the still-needed list, which has no verb for standing. *dum* ("to bring down") was the alternative and was dropped for sounding like English *doom* (04) |
+| **sab** | **(v)** to skin, to flay; **(n) a hide**, a pelt — and **a beast**: the hided | the third class, after *rog* (shelled) and *kan* (winged), and the one the bestiary kept counting its animals against. **The key runs shell, else wing, else hide** — a koorog is a *rog* because the shell is decided first, a bat is a *kan*, and the *tob*, the *dam* and the sea grazer are *sab*. **The noun is the animal**, on the *kap* pattern (the hand and the grasp): **the beast is the hide**, a trapper's view, which also gives the word daily work in a world that dresses pelts. Paradigm on the *abru* model: **sabu** (skins) / **sabak** (skinned) / **sabur** (will skin); pl. *nasab*. **Written *sabnif*** ("hide-life") in the temple's lists and the bestiary's headings, **worn to *sab*** in speech — the first worn pair that drops the **head** instead of the modifier, because this head is a **classifier**: speech keeps the thing (*dol*, *gav*, *khadak*) and drops the category. **[C] It is also the writing skin** — your call, 2026-11-27. **[I] No paper appears anywhere in the canon** — searched for, not decided — so a sheet is hide by default, and the material sense is not a metaphor: **the word's centre is the covering**, on the animal the class and off the animal the sheet. The canon supplies the neighbours — the slime's mucus thickens ink and softens leather (04), and the laws' working copies, if A1's scrolls are kept, are scrolls of *sab* (05). **That is what the formal form is for:** in writing, *sab* alone is a sheet, so the class is written *sabnif* and the ambiguity never reaches the page. **It does not cover paper, bark, wax or slate** — those are not hide and need their own words. **The slime is none of the three**, deliberately, and that stays the point of it (04) |
+| **gol** | to roll, to wind — **up or out**; **a roll** | the missing verb of the format: *sab* gives the material and cannot give the shape. **One verb covers both directions**, as *khad* covers setting down and laying open — you *golu* a sheet up to keep it and *golu* it out to read it, and the word does not care which. Paradigm on the *abru* model: **golu** (rolls) / **golak** (rolled) / **golur** (will roll); pl. *nagol*. **It has daily work far beyond writing** — a bolt of cloth, a coil of rope, a bedroll, a rolled mat — which is why it is a bare root and not a scribe's coinage. **The head of *sabgol*, and the part that survives the wear** (05) |
+| **sabgol** | a scroll: **"hide-roll"**; worn ***gol*** in speech | *sab* (hide, and the sheet it makes) + *gol* (a roll) — **material first, format second**, the order Vrak compounds take. The compound is the scribe's word and the bare head is everyone's, **by the ordinary wear**: the modifier drops and the thing survives, as *Manarog-gav* wears to *Gavar* and *Rukhadak* to *Khadak*. **The two worn pairs now sit side by side and behave oppositely, which is the rule working:** *sabnif* → *sab* drops a **classifier** and keeps the thing; *sabgol* → *gol* drops a **modifier** and keeps the thing. **Speech keeps the thing, always.** It also leaves the material free: a foreigner's paper roll is a *gol* and not a *sabgol*, a distinction a Vrak can make in one word. Pl. *nasabgol* (05) |
+| **dub** | **mud**, wet earth; **to daub, to plaster**; **a daubing** | the material and the act in one root, on the *khad* pattern (a point, and to set a thing down) and the *kap* pattern (a hand, and to grasp): in a cave the only earth you can build with is the earth you can work wet, so the word's centre is **wet earth handled**, and neither sense has to stretch. **It fills the *mud* slot** on the still-needed list and gives the language the verb for plastering, which a people who build in stone and wattle never needed. Paradigm on the *abru* model: **dubu** (daubs) / **dubak** (daubed) / **dubur** (will daub); pl. *nadub*. ~~**The animal is named for what it leaves and not for what it is:** *dub*, pl. **nadub**, "the daubers," because what a Vrak finds is **a wall where a passage was**~~ **(withdrawn 2026-11-27: nobody gets close enough to see the repair, and nobody returns from the colony at all, so **no Vrak names the animal** — *dub* stays a root for mud and for walls, and is not a name) (04).** ~~**dubdol** — *dub* + *dol*, "mud-house," the scribes' word for the hall~~ **(cut 2026-11-27: no survivor could have coined it, and there is no one to name the hall) |
+
+### Agnemnas' four terms **[P]** — 2026-11-27
+
+His doctrine needs no new vocabulary. It is **four ordinary words said in a row**, and that is why
+nobody stopped him: it sounds like a proverb, and a proverb is not a heresy.
+
+| Slot | Vrak | What the word already means | What he means by it |
+|---|---|---|---|
+| vessel | **sap** | a bowl, a basin; a thing that holds (§10) | the object that carries the charge |
+| name | **garad** | a graze, a scoured mark; a writing (§10) | the name cut into the object |
+| debt | **kord** | to tie; a knot; the year-cord's unit (§10) | what the object is owed, and owes him |
+| witness | **zar** | another person; "other" (§8) | the prophecy, which he quotes |
+
+- **The pattern's name.** He calls it **gav** — *the furrow*: the groove every cult wears into the
+  ground by the same passage. He means a rut. Every Vrak who hears him means a road, or the trench.
+- **It is a count of four things you can point at**, which is how Vrak counts (§7): *sap*, *garad*,
+  *kord*, *zar*. Nothing in it is abstract, and *zar* is also the numeral **one** — so the list ends
+  on the word the count begins with.
+- **It is a list, not a sentence.** Every Vrak name is a sentence (§9) and so is every formula —
+  *Nif abrur*. His four terms have no verb and no subject. A scribe would hear the seam at once;
+  nobody else does, because four things in a row sound like housekeeping.
+- **Every word is innocent alone.** "The bowl, the mark, the knot, the other" is what a man might
+  say about a contract, or a marriage. He can recite his whole doctrine in the street.
+- **And every word is inverted.** A bowl receives what is poured; he treats it as a store. A mark
+  speaks to someone who is not there; he takes it as a deed of ownership. A knot is tied in order
+  to be untied; he ties and calls the tying the point. The language's own word for an unpaid thing
+  is the number nine, *arkap*, "not a hand" — and he does not use it, because a short count cannot
+  be collected.
+- **The name is only the cut one.** Vrak has no word for *name* as such: the written and the spoken
+  forms are two registers (§9), and the spoken one has no root. He operates the register he can
+  hold, and *garad* is a mark, which is a thing a man can own.
+- **The fourth term is the one he cannot own**, and it is the term that makes the other three work.
+  Vrak has **no word for witness**: the legal idiom is to *bring a zar*, bring another, because a
+  fact is held by a second mouth. ~~A witness must be free to be *other* — and his are on a
+  payroll.~~ **(corrected below.)**
+- **His witness is the prophecy** — the words spoken over him when he was young, which he has
+  repeated in his own phrasing for most of his life, until his version is the one people remember.
+  He is right that it authorizes him, and wrong about what it authorizes. And **a sentence cannot
+  be cross-examined**, which is why he prefers it to a man: a text never asks him what he means.
+- **And the utterer is gone.** ~~Killing the priest who spoke it would make the words true in the
+  worst way and destroy the only title he holds, so the prophet is the one person in the land he
+  protects — kept in comfort, by the man he condemned, and neither of them says why.~~ **(Struck
+  2026-11-27: preserving a spiritual enemy would be open hypocrisy, and the story needs the
+  silence.)** He died before Agnemnas was anyone — old age, illness, nothing to connect and nobody
+  to blame — so the words outlive him and the meaning does not. **[C]**
+- **The darkness is in the saying, not in the death.** A prophet speaks darkly: the sentence is
+  built to be carried without being finished, which is what makes it portable and what makes it
+  dangerous. The ambiguity was there on the first day; Agnemnas did not create it, he **chose** the
+  reading that made him great. **[I]** That is the charge against him, and no court can try it: he
+  is not a forger but a man who answered an open sentence as though it were closed.
+- **And the crowd is the fourth term's second filling.** Coercion testifies: a town that obeys
+  because it must looks, from outside, exactly like a town that believes, and the loop feeds
+  itself — submission is seen, being seen persuades, persuasion submits. **[I]** But the word is
+  **submits**, not *recognizes*: submission can be compelled and recognition cannot, so the crowd
+  does witness his **authority** — the most visible fact about him — but authority is what a bowed
+  head shows, and right is what only a free man can grant.
+- **And recognition is the one thing his method cannot produce.** Everything he holds is compelled
+  or bought; nothing he holds was **given**, and recognition is only ever given. He can make a
+  thousand people bow and not one of them grant him anything. **[I]**
+- **So he has no fourth term at all.** A coerced witness is not a witness, he is a crowd, and a
+  crowd is a thing a man holds. The four terms come out alike — a vessel, a mark, a knot, a
+  multitude — **four kinds of property.** The list is an inventory after all, and that is why it
+  is a list and not a sentence: it is a **stocklist**, and the one thing it cannot stock is a
+  person free to disagree.
+- **Which is the ending.** The words are said back, in full, before the people who heard them the
+  first time, and they are still open — and the crowd that would have vouched for him is shown how
+  it was made, which voids it. What breaks him is not proof that he was wrong; it is the loss of
+  the right to be certain. **[P]**
+
+| **Tal** | **he answers** | a **verb used as a name**, which is how a title becomes one — the god of the witch's hill, said over the fire every year in a liturgy that can no longer translate it ([05](05-religion-artifacts-factions.md)). **[P] The verb died outside the formula and the name outlived it**; not a proper name at all, since the Vrak never inherited the god's own |
+| **mor** | **dread, terror** | the gap the lexicon had: **no word for fear at all** — *xyb'nif* carries anger and lust, *arira* carries the grave, and nothing carried dread. **[P] A hill-country word, younger than the fear it names**, which spread with the animal that caused it; the diminutive **morwa**, "little terror," is what Minas calls the thing on the tower (03, 04) |
 
 **Still needed, no proposal from me:** glory (unless *makireen* carries it), kingdom, city,
-door/gate, key, scroll, beast, demon, spirit-of-a-false-god, king, war, peace, bread,
-water, mud, bank, road, and roughly every verb except "to cross", "to pierce", "to grasp",
-"to scrape", "to leap" and "to set before."
+door/gate, key, name (as such), witness, demon, spirit-of-a-false-god, king, war, peace, bread,
+water, bank, road, and roughly every verb except "to cross", "to pierce", "to grasp",
+"to scrape", "to leap", "to set before", "to bear", "to stand", "to skin", "to roll", "to write",
+"to daub" and "to drown."
 
 ## 11. Pronunciation sheet
 
@@ -795,6 +893,9 @@ TOR · KAP · KAP-ar · YOO-rah · SEB · KOH-ro · ar-KAP · KOR-dah *(uncertai
 nah KOR-dah kap KAP-ar zahr *(the year, spoken aloud — see §7a)*
 DOOD · YAHT · ya-DOOD · par-ya-DOOD · ah-PAR-seb · KHOL · DOHL-khol · ah-PAR-khol · sah-PROG · dah-KAR · nah-dah-KAR ·
 KAHN · nah-KAHN · NAHT · nah-NAHT · naht-KAHP *(the beast, written Nat-kap)* ·
-gah-RAHD · nah-gah-RAHD · YAHM · yahm-YAHT · yah-MEET · nah-yah-MEET
+gah-RAHD · nah-gah-RAHD · YAHM · yahm-YAHT · yah-MEET · nah-yah-MEET ·
+SAHB · nah-SAHB · sahb-NEEF · GOHL · SAHB-gohl · nah-GOHL ·
+gah-RAH-du · gar-DU · ga-RAHD-zar · gar-ZAHR · SOOR · su-RAK · NEER-soor ·
+DOOB · MOR · MOR-wah
 
 **[?]** I have guessed at six of these. Correct them once and they go in this table for good.

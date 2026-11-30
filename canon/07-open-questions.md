@@ -234,6 +234,14 @@ One of the priests prophesied the power he would obtain. Is that person alive? D
 as warning or as blessing? Is the prophecy from Xyhura or from something else? A false prophet
 who accidentally told the truth is a very good character and the story currently has none.
 
+**[C] Settled 2026-11-27: he is not alive.** The utterer died before Agnemnas was anyone — old
+age, illness, nothing to connect and nobody to blame — because preserving a spiritual enemy would
+be open hypocrisy and because the story needs the silence. The prophecy therefore stays open by
+design: a prophet speaks darkly, and with the speaker gone the sentence can be carried but never
+finished. **[I] What it costs:** the "false prophet who accidentally told the truth" has no one
+left to play him here, and the ambiguity has to do the work a scene would have done. Warning or
+blessing, and the source, stay open on purpose. See [01-vrak-language.md](01-vrak-language.md) §10.
+
 ### S12. When was the theft?
 
 See the chronology table. Ten to fifteen years before the story puts it just before Xybwa's
@@ -388,6 +396,39 @@ tablets, when the militant faction formed, and when bestial activity began to ri
   ready-made source of both diplomacy and accusation, and could carry the theme of the game better
   than any invented enemy. At 251 years their side of it is tradition rather than testimony, which
   makes them easy to dismiss and impossible to answer.
+
+### S18. Does the foot of the hill end in a fight? **[new]**
+
+**What is settled [C].** The party is pinned above, Xybwa comes down **by a fall**, the men at the foot
+take him rather than kill him and carry him **up to Minas**, and then **wait for the rest of the party to
+come down as well.** See the beat sheet in [06-story-continuity.md](06-story-continuity.md).
+
+**What is not.** Whether that waiting is broken by a fight, by a negotiation, or by the boy walking out
+of the tower on his own — and whether the hill's men are ever an enemy at all.
+
+**Options.**
+
+- **(a) No fight at the foot.** The men are a threat that never has to swing: the only thing up there
+  that kills is the animal, and the hill's real power is that Minas can say one word and the
+  congregation acts. The standoff is broken by **the account** — the fact the boy carries — and not by
+  blades.
+- **(b) A fight at first light**, on the flat, to get him back: the companions come down against farm men
+  with tools. Cheap to stage and expensive for the story — a twelve-year-old's party beating villagers
+  dulls the hill's whole idea.
+- **(c) The boy gets out alone** — the bower, the tower, the tenant — and the standoff dissolves when he
+  appears at the crown, which makes his escape the hill's second miracle and leaves the companions where
+  they are, as witnesses. **The ascent sets the arithmetic:** the stair can be held, the vessel needs the
+  keeper, and the crown is empty only while the bird is out — so an escape on foot is a fight, and an
+  escape by rope is a negotiation with the man who feeds the animal. **[I] The tower's disrepair is the
+  third term:** the rooms off the stair and the alternate flights mean the way down is a route rather
+  than a single guarded throat, so an escape can be a climb through broken floors and occupied nests
+  instead of either a fight or a bargain — more dangerous than the stair, and the only way nobody expects.
+
+**Recommendation: (a), with (c) available inside it.** *Mor* is the only thing up there that kills and
+Minas the only thing that decides; giving her farm men to fight with spends both. The men's job is to be
+**the executioner that never has to move** — if she denounces him, the hill kills him without a battle —
+which makes the conversation the dangerous scene and keeps the canon's fight rule intact. If a fight is
+wanted, put it at the tower and against the animal, where the tactics are already built.
 
 ---
 
@@ -651,6 +692,12 @@ the sea, and the **trench** that crosses regions by definition. Placing those tw
 everything else, which is a far better starting point than the colour blocks. **[?]** Which of the
 blue bands in the blockout is the bisecting river — and is there one river or two, the crossing river
 and a second that merely drains the land?
+
+**[C] One biome is now named, at least in English.** The map has a **desert**, taken from the original
+Zelda map, and a **temple on the fringe of its badlands** sits in it with no use assigned —
+*Flobdys Monument* on the sheet, a name you have ruled out of the new design; see
+[03-places.md](03-places.md). Which colour block is the sand
+is still open, and it is the first thing the palette needs before the site can be placed.
 
 ### D3. Koorog combat
 

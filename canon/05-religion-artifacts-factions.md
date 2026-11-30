@@ -72,6 +72,33 @@ consequences, all of them free:
   and the militant faction has a grievance it did not have to invent. Any rite held at the ford would
   have to be held among foreigners, which may be exactly why the temple is at Hadol instead.
 
+### One among many **[P]** — the arithmetic the people get wrong
+
+**The Vrak are monolatrous before they are monotheistic, and in practice they never stopped being
+both.** **[I] The first law's demand is *no other gods before Me*, which is not a denial that other
+powers exist — it is a rule about rank and service**, and a people who heard a denial in it would not
+have needed the rule. **[C] The book assumes the crowded heaven the ancient world actually lived in:**
+one God who is God, and below Him a crowd — some of them real demonic powers, some of them nothing but a
+family's habit — and **the ordinary household does not much care which is which.**
+
+**And the country keeps its own, the way Israel kept its teraphim.** **[I] A household with a household
+god is not a household in rebellion** — it is a household hedging, which is what people do when the
+harvest is a year away and the temple is two days' walk. The temple has never stamped it out; it has
+only ever managed to keep it *subordinate*, which is exactly why the law says *before Me* and not
+*there are none*.
+
+**The pagans, meanwhile, perceive Xyhura in part. [P]** **[I] A great god is legible from outside even
+when His name is not:** the nations have Him among their many, under a name that is nearly right, and
+they are not lying when they say they know Him. **That is the missionary opening and the syncretism
+risk in one sentence**, and the temple has no vocabulary for the difference between a people who
+half-know Him and a people who serve something else.
+
+**So the people's error is arithmetic, not allegiance. [I]** They have Him as one among many; He is the
+only One. **[I] And He is not diminished by being miscounted** — He is not a rival in a contest of
+powers, and a shrine that shelves Him beside a dozen others has not weakened Him, only shortened its
+own account. **The temple's failure is that it has taught the arithmetic badly for two hundred years**,
+and the hill is what that looks like when it is left alone in a parish with a stone in it.
+
 ## The sacred objects
 
 ### The laws: ten sapphire tablets **[C]**
@@ -95,9 +122,18 @@ and not to parallel every biblical detail. **[C]**
   is the shape of the commandment it parallels. **Its preamble names the crossing**, which is why the nation
   dates from it; and it is the house that keeps this law which governs the town at the ford. The law that
   opens *I brought you in* is kept by the house that owns nothing.
-- **[?] The other nine are still deferred** — your call, 2026-11-22, because each tablet's text is content:
-  the player gathers them. **[I]** Law 1 being written already does quiet work for that pass — it fixes the
-  voice the other nine must be in: first person, deed then demand, and nothing a stone could not carry.
+- **[?] The other eight are still deferred** — your call, 2026-11-22, because each tablet's text is
+  content: the player gathers them. **[I]** Law 1 being written already does quiet work for that pass — it
+  fixes the voice the others must be in: first person, deed then demand, and nothing a stone could not
+  carry.
+- **[P] The ninth is written, 2026-11-27.** *"I am Xyhura who brought you into this land. You shall not
+  speak falsely against your neighbour."* **[P] The ten share one recital and differ in the demand**,
+  which is why a tablet found alone in a field can still say whose it is — the opening belongs to the
+  document, not to the law. **[I] This is the only one of the ten that is about speech**, and if it is
+  the one Agnemnas hides rather than gives away, it is because it is the law he breaks every day.
+  **[X] Struck, 2026-11-27: *cached on the witch's hill*.** The hill holds the cursing stone and no
+  tablet — see [03](03-places.md). **[?] Its placement is open again**, and so is whether it is the one
+  he keeps.
 
 **[?] Tablets versus scrolls.** Your earliest notes had each law on a separate **scroll**;
 you later moved to **tablets**. Both survive in your material — "each law written on a
@@ -352,6 +388,28 @@ the tribal name because they hold the colony and the tribe to be one body. Vrak 
 loanword as *na-dol*, "the houses," which is the sort of thing the borrowing language always
 does. See *Nodo, two ways* in [01-vrak-language.md](01-vrak-language.md).
 
+**The desert monument is the second pagan house, and it is inside the borders [C].** A long-abandoned
+temple on the badlands fringe, dedicated to a **sun god**, *Atun*, whose worship has been
+**revived very small**. It is the hill's opposite number: the hill has a crowd, a working altar and a
+priestess; the monument has a handful and a ruin. **[I] Two pagan houses on two different terms** — one
+that answers, one that is only visited — argues the temple's problem better than either would alone.
+See [03-places.md](03-places.md).
+
+**The Kharu and *Malkat* [C].** The ***Kharu*** are a **farming people of the desert edge and the dry
+plain**, conquered early and absorbed unevenly; the Vrak name for them is uncoined, and *gav* is not
+available while *Gavar* is the trench. Their goddess is ***Malkat***, "the queen" — **the queen of
+heaven**, whose domains are **sky and harvest both**, and who is **worshipped in the open**: an
+enclosure, a platform, a wall and a gate, the sky for a ceiling, a statue at the centre. **A ruined
+statue of her stands at a disused open shrine in the quest-era world** — see [03-places.md](03-places.md).
+
+**[I] Why an open cult is the one that survives.** A household religion needs no building to defend and
+no priest to arrest: cakes, poured drink and incense at a boundary stone can be done by anybody, and a
+conquered people keeps its goddess by keeping the gesture. **[I] It also explains what the ruin is** —
+the shrine was never a temple, so what is left of it is a pavement, a plinth and a figure in the weather.
+**[P] The pantheon link:** the same people's temple in the desert is *Atun's Monument*, so the sun and
+the queen of heaven are **one pantheon** — the sun in his abandoned house, the queen of heaven at her
+open shrine — which is what makes an adopted goddess and an abandoned temple one story.
+
 - **[P]** Give one of them a name and one named false god, and let Agnemnas' arc touch it.
   A man who believes the Holy Spirit is a force has no reason to think a demon is anything
   more than a stronger force, and that is the road he is on.
@@ -359,6 +417,97 @@ does. See *Nodo, two ways* in [01-vrak-language.md](01-vrak-language.md).
   prophet-of-a-false-god. Vrak has *xyb'nif* for the prophetic burning, and it explicitly
   covers being possessed by a false deity or a demon — that one word is the seed of the whole
   vocabulary.
+
+## The god of the hill **[P]** — a cult inside the borders
+
+**The problem, stated plainly.** Every other pagan power in this book is a **neighbour** — across a
+river, beyond a march, safely foreign. The high place in the hill country is **inside Abraknyr's
+borders**, older than the borders, and it has a priestess, a congregation, an altar, and a fire lit on
+certain nights. **[I] It is the one rival the temple cannot call foreign**, which is why it needs a
+section of its own instead of a line under *the neighbors*.
+
+**[C] What the Vrak call the ground is *koorira*, "sacred high place"** — the pagan word, deliberately
+not the temple's (*koordol*, "sacred house") — and it is the one piece of this hill the language can
+say outright. **The god has no Vrak name** (*Tal* is a worn verb in a liturgy nobody can translate), the
+priestess has one, and the ground has one: **so the country can say where it is and not who is in it.**
+**[I]** That asymmetry is the whole problem stated in vocabulary — a power the nation can locate, tax,
+avoid and complain about, and cannot address.
+
+**[C] And there is a real power behind it.** The rule for the neighbours holds here: the gods of the
+nations are not fictions but **real demonic powers**, and that magnifies the land's disorder rather
+than explaining it away. **[I] The hill is not a trick and not a memory.** Something answers.
+
+**[P] Its name is *Tal*, "he answers" — and the cult can no longer read the word.** **[I] The Vrak did
+not inherit the god's name; they gave it a description**, which is the ordinary way a title becomes a
+name, and then the verb went out of the language and the description became a noise. **So the
+priestess says *Tal* over the fire every year without being able to translate it**, and the country,
+which has no name for the thing at all, calls the hill after the woman instead. **[I] A god that has
+outlived its own name is a god with no handle on it:** nobody on the hill can command *Tal*, and nobody
+has tried in living memory. They feed it and it answers, which is the whole of the cult.
+
+**[I] What it is the god of is apportioning** — the declaration of who is blessed and who is cursed,
+believed because it appears to work. **That is the second law's subject, and the reason the tower
+stands in the parish it stands in.**
+
+### The second law, and the house that keeps it **[P]**
+
+**The ten are one document and ten demands, and the second demand is about a god you can make and then
+operate.** **[I] Its long clause is the part that matters here:** the recital claims the apportioning
+of curse and blessing — to the third and fourth generation, and to the thousandth — as Xyhura's own,
+given by covenant fidelity and not by payment. **A cult that sells outcomes is claiming the one
+distribution the second law reserves.**
+
+- **[?] The wording stays open**, per the deferral above: the player gathers the text. **[P] What is
+  fixed is its subject** — a god made and handled — and that is enough to place the tower.
+- **[P] The house that guards it is *Arkap*, "the ungrasped"** — *ar-* + *kap* (hand, to grasp), and
+  named for the thing the law protects rather than the thing it forbids: a God you cannot get your
+  hand on. **[C] And the name is the numeral nine:** *arkap*, "not a hand" — one short of *kapar*, the
+  completed ten — so **the house that keeps the law against gods you can handle is named for the number
+  that stops before the count is full.** **[I] Outsiders take the coincidence as the point**, and the
+  house has never corrected anybody.
+- **[P] It holds the hill country, and by design.** Guardian houses were settled **against the thing
+  their law forbids**, so the house of the second law was posted where the high places are. **Its
+  charge is to keep that ground clear of gods that answer.**
+- **[I] It has failed for twenty years and cannot say so.** The cult has been answering since the
+  curses began landing, and nothing about a stone, a fire and a priestess looks like an image until it
+  *works*. **[P] So there is a house that wants this hill cleaned and wants the cleaning kept quiet.**
+- **[I] And the wrong house wears it.** *Arkor*, across the water, is already the house the nation
+  distrusts and already blamed for bad harvests and the Ichabod — **and the cursing on this hill will
+  be laid at the cursing house's door, in a parish that is not theirs.**
+
+### How the temple's people explain it away **[P]**
+
+Six answers, in the order of who gives them:
+
+1. **"It is a judgment, not a god."** Efficacy is Xyhura permitting a lying power to test an unfaithful
+   land; the altar answering is evidence against the land, not for *Tal*. **[I] This is Agnemnas' line,
+   and it is formally orthodox**, which is why it is the one that gets repeated.
+2. **"It answers because it is fed."** A demon gains reach from worship, so the effects are real and
+   are the **crime** rather than the proof. **[I] It concedes everything and convicts anyway**, which is
+   why the priests like it: it cannot be argued with.
+3. **"What answers there is ours."** The true answer, and **it cannot be said** — the thing on that
+   altar is a stolen witness stone declaring what the crossing already says. **[I] Only Agnemnas knows,
+   and saying it would confess the theft.**
+4. **"It is not our parish."** Guardianship is local; the second-law house should have dealt with it;
+   the temple's business is the temple. **[I] Bureaucratic, and not even false.**
+5. **"A woman, a fire, and a credulous valley."** The educated line, and the **most wrong of the
+   six** — because the fire is the one thing up there nobody can account for.
+6. **"Leave it. It keeps the hill quiet."** The cynical line, and the closest to policy.
+
+**[I] Why any of it is needed at all.** The temple's own claim is an altar that answers, and the altar
+at the temple has been **bare for twelve years** — the Ichabod, the glory gone out. **[I] It is hard to
+ask a people to believe in a God who has not answered since the theft while a hill in the next parish
+answers every night.** That is the whole of the trouble, and all six answers are ways of not saying it.
+
+**[?] Open:**
+- **Whether Xyhura is among the many the hill honours**, and whether the cult thinks so at all — a
+  shrine that shelves a great god beside a dozen others has no reason to notice a stolen stone of His in
+  the corner. **[I] A real demon credited with an artifact's work is not a contradiction in a crowded
+  heaven; it is simply what a crowded heaven looks like from outside.**
+- How *Tal* stands to the rest of the hill's pantheon — in union, at odds, or merely older than they are.
+- Whether the name can be recovered, and whether recovering it would change anything.
+- Whether the cult knows it lost the meaning, and what the priestess suspects.
+- Whether the hill is one power or a name over several.
 
 ## The calendar **[C]**
 
@@ -400,3 +549,50 @@ Three distinct offenses, and the writing should keep them distinct:
 
 **[I]** The strongest version of him is a man who never stops believing in the *power* and
 never once considers the *Person*. He is not an atheist. He is worse: he is a technician.
+
+### What it costs **[P]** — the material face
+
+**The three offenses above are the theology, and theology is invisible in a market.** **[I] A player
+raised in a pluralistic society will not feel a category error.** They will feel a fee at a ford, a case
+lost for want of silver, a debt that is never released, a man taken away for the works, and a law nobody
+can read. **So the rule for him is: every spiritual abuse carries a bill.** If he does something to
+heaven, somebody pays for it on the ground, and the player can find the receipt.
+
+**And the verb is the one canon already gave him: he holds.** He did not invent a tyranny; he *kept*
+what belonged to the people — the stones, the law, the road, the record, the year — and **everything he
+holds generates a charge**, because a thing held is a thing you can sell access to. **[I] His cruelty is
+not appetite. It is retention.**
+
+- **The gate became a toll. [P]** With the gateway stones gone there is nothing at the ford that says
+  blessing or curse, so the only thing left at the crossing is the man who charges for it. **[I] The
+  theft's first material consequence is a price list:** tolls on pilgrims (highest at the festival), on
+  drovers, on grain going to market — and the *refusal* of passage, which is a weapon rather than a
+  fee. A village out of favour finds its road shut at harvest.
+- **Justice is for sale. [P]** He is a **judge**, not a king — the era has judges and no throne — so his
+  oppression is procedural rather than theatrical. An oath costs a fee and a priest's hand; a hearing
+  costs a scribe; hide and slime-ink are expensive, so **the record is his.** **[I] The poor do not lose
+  their cases. They never get one.**
+- **The turning was postponed. [P]** *Seb* — the seventh year, the release — has not been kept for twelve
+years, "until the house is whole." **[?] Whether the release is of debts, of bond-service, of the
+  fields, or of all three is yours to fix.** **[I] One year postponed twelve times is a free peasantry
+  turned into tenants**, and it is the largest crime in the book with the smallest footprint: a date that
+  was not observed.
+- **The works. [P]** Corvée for the restoration — stone, timber, road — levied in the weeks that matter.
+  **[I] The tax is paid in the only currency a farmer has, which is time**, and because the works are
+  pious, refusing them is impiety rather than evasion. A man who will not go is not fined; he is
+  **unclean**, and his neighbours must not trade with him.
+- **The law is hearsay. [P]** With the tablets gone, nobody can check what the law says. The school is
+  his, the scribes are his, and every ruling rests on a text the people cannot read. **[I] This is the
+  one that makes the other four possible:** a people who cannot check the law cannot prove they were
+  robbed by it.
+- **Protection is a product. [P]** The land's disorder is rising, so the militia is paid by the villages
+  it guards — and beasts arriving is the best thing that ever happened to the levy. **[I] He does not
+  need to cause a terror to profit from one; he needs only to be the man who answers it.**
+
+**[I] Which is his signature, everywhere in this book: he does not cause the crisis, he prices it.**
+
+**[I] And this is the quest's progression, made legible.** Every artifact he keeps is a charge on
+somebody, so **returning one removes a bill**: the blessing stone back at the ford and the toll becomes a
+gate again; the tablets back and a ruling can be checked against a text. **[P] The measure of the quest
+is not a spiritual meter — it is the number of fees that stop.** A player who never once thinks about
+the Holy Spirit will still feel the world getting cheaper.

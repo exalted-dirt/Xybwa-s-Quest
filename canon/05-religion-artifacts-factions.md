@@ -377,7 +377,7 @@ away. **[C]**
 **The Nodo are the first of them, named.** A distant pagan tribe whose deity takes the form of a
 Violet Koorog; their territory sits beside a Violet Koorog colony ruled by a queen to whom they
 periodically sacrifice **their own people**, and their chief keeps a captured Violet Koorog in a
-dungeon and feeds offenders to it. **[C]** See [04-fauna-flora.md](04-fauna-flora.md).
+dungeon and feeds offenders to it. **[C]** See [the koorog](04-fauna-flora/koorog.md).
 
 **[I]** Their liturgy is the exact negative of the temple's: the Vrak bring *objects* to the
 altar once a year and go home; the Nodo bring *people* to a queen and do not. Whatever Xybwa's

@@ -65,7 +65,7 @@ Three options, and the choice defines the whole middle act:
 ## The ledge — beat sheet **[C]** *(unplaced)*
 
 **A forced fight: Xybwa's party comes on a Natkap guarding its eggs and cannot leave.** The creature is
-canon in [04-fauna-flora.md](04-fauna-flora.md); the beat is yours; **where it sits in the spine is not
+canon in [the feather-hand](04-fauna-flora/feather-hand-natkap.md); the beat is yours; **where it sits in the spine is not
 decided**, and it can be dropped between items 5 and 10 without disturbing either.
 
 - **Why it is unavoidable:** a cave mouth with rock on both sides, dry gravel underfoot, one way past,
@@ -245,7 +245,7 @@ Elju has forbidden it in words and never once enforced the ban.
     is killed by the man whose birds the vixen had been taking, in front of everyone, and nobody stops
     him; one goes to Hadol's **koorog keeper**, the only person in town who has raised a predator on
     purpose, and grows up half-tame; one is never caught, bolts into the dark, and lives wild at the
-    edge of the Hollow. The full entry is in [04-fauna-flora.md](04-fauna-flora.md).
+    edge of the Hollow. The full entry is in [the furrow fox](04-fauna-flora/furrow-fox.md).
 
     **[I]** This is the stronger version of the scene, and worth keeping over a private consolation:
     the boy's first real act becomes **public property** in a town of a few hundred people. He learns

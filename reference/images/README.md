@@ -12,11 +12,11 @@ differently from how it looks at first glance, the note column says which way th
 
 | File | What it is | Recorded in | Status |
 |---|---|---|---|
-| `pack-beast-tob.webp` | The pack-beast: a horse-like quadruped with a tall spiny crest and cross-hatched patches. The **white patch on the neck is a repaired ink blot**, not a marking. | `canon/04-fauna-flora.md`, *The pack-beast — tob* | **[C]**, name **[P]** |
-| `dam-the-standing.webp` | The *dam*: a front-heavy predator with a fat shoulder hump, blunt horned head and a heavy curled tail, captioned in a child's spelling of *destruction* over invented letters. | `canon/04-fauna-flora.md`, *The standing — dam* | **[P]** |
-| `dragon-nyrsur.webp` | The river dragon in poster paint. **The two heads are two views of one head**; **the brown is paint, not hide**; the frill is a **fan, not a wing**; the eye mask is struck as a juvenile flourish. | `canon/04-fauna-flora.md`, *The dragon — Nyrsur* | **[P]** |
-| `horn-back.webp` | The horn-back, pencil: box muzzle, scowling brow, big fan ears, mottled hide, four horns — one at each shoulder and each hip — and taloned feet. Sheet notes: *pachyderm hide*, *omnivore*. | `canon/04-fauna-flora.md`, *Kersab — the horn-back* | **[C]** |
-| `little-jumper-hogwa.webp` | The little jumper design sheet: compacted fur "spikes", large eyes and ears, powerful hind legs, thumbed forepaws, with a skeletal sketch and the letters **HO&WA**. | `canon/04-fauna-flora.md`, *The little jumper — HO&WA* | **[C]** |
+| `pack-beast-tob.webp` | The pack-beast: a horse-like quadruped with a tall spiny crest and cross-hatched patches. The **white patch on the neck is a repaired ink blot**, not a marking. | `canon/04-fauna-flora/pack-beast-tob.md`, *The pack-beast — tob* | **[C]**, name **[P]** |
+| `dam-the-standing.webp` | The *dam*: a front-heavy predator with a fat shoulder hump, blunt horned head and a heavy curled tail, captioned in a child's spelling of *destruction* over invented letters. | `canon/04-fauna-flora/standing-dam.md`, *The standing — dam* | **[P]** |
+| `dragon-nyrsur.webp` | The river dragon in poster paint. **The two heads are two views of one head**; **the brown is paint, not hide**; the frill is a **fan, not a wing**; the eye mask is struck as a juvenile flourish. | `canon/04-fauna-flora/dragon-nyrsur.md`, *The dragon — Nyrsur* | **[P]** |
+| `horn-back.webp` | The horn-back, pencil: box muzzle, scowling brow, big fan ears, mottled hide, four horns — one at each shoulder and each hip — and taloned feet. Sheet notes: *pachyderm hide*, *omnivore*. | `canon/04-fauna-flora/kersab-horn-back.md`, *Kersab — the horn-back* | **[C]** |
+| `little-jumper-hogwa.webp` | The little jumper design sheet: compacted fur "spikes", large eyes and ears, powerful hind legs, thumbed forepaws, with a skeletal sketch and the letters **HO&WA**. | `canon/04-fauna-flora/little-jumper-hogwa.md`, *The little jumper — HO&WA* | **[C]** |
 
 ## The places
 

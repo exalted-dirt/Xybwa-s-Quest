@@ -716,13 +716,15 @@ scene written before it is settled.
 Settled in principle, open in practice, and good. The system is **diegetic**: no menu, no map
 node. You catch the animal or you walk. Canonical and yours — a giant centipede on a fixed cycle,
 following a trench it cut itself, spiked along every segment, boarded by hopping on and grabbing
-hold, indifferent to riders, fed by the tribes who use it, driven by a behaviour whose purpose
-has evaporated. Full account in [04-fauna-flora.md](04-fauna-flora.md); the route in
+hold, indifferent to riders, fed by the tribes who keep it on its course, driven by a behaviour whose
+purpose has evaporated. Full account in [04-fauna-flora.md](04-fauna-flora.md); the route in
 [03-places.md](03-places.md).
 
-**Four decisions this needs before any code:**
+**Four decisions this needed before any code; three remain:**
 
-1. **Is it the last one?** It changes the tone of every ride and the shape of the ending.
+1. ~~Is it the last one?~~ **Settled 2026-11-30: it is** — one animal, plague-grown, and the
+   transport network is a dying system. The annual moult closes the route for part of every year, so
+   *how often it passes* is the timing question that remains.
 2. **How often does it pass,** in game time, and is the schedule visible to the player?
 3. **What happens if you miss it?** Dying in the trench is a fine punishment; waiting an in-game
    day is a bad one. Cheap fix: a visible countdown — dust, tremors, birds going quiet.

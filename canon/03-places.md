@@ -545,7 +545,7 @@ decreed the boundary; the plough stopped, and the stopping is a more honest fron
 **From outside it is three things [I].** A **mouth that breathes** — cold air out of it in summer and
 warm in winter, which is how a cave announces itself before anything is seen; a **smell of ammonia**
 when the wind turns; and **silence**, because the colony is loud only when it is hunting
-(see [04-fauna-flora.md](04-fauna-flora.md)).
+(see [the night raptor](04-fauna-flora/night-raptor.md)).
 
 **The mouth anyone knows is usually shut [P].** Daubed from the inside, most of the year, so the
 mountain looks like a mountain with a wall in it and the raiders use holes nobody has found. **[I]
@@ -565,10 +565,10 @@ gate that turns. **[P] What survives is the terraces** — a hollow with water a
 upward, so a wet floor, a middle floor of houses and a hall above is a plan the place can use.
 **The arrangement and the numbers are not canon**, and the houses will be cruder than the sheet: a
 door and a hole, not drafted windows. **[X] Nor is it the *dam*'s lair**, as the first design had it
-(see [04](04-fauna-flora.md)).
+(see [the night raptor](04-fauna-flora/night-raptor.md)).
 
 **What is inside is the bestiary's [C].** Houses, a hall, pens: all of it reconstructed and none of it
-seen (see [04](04-fauna-flora.md)). **This entry stops at the threshold on purpose** — the place is
+seen (see [the night raptor](04-fauna-flora/night-raptor.md)). **This entry stops at the threshold on purpose** — the place is
 knowable as a mouth, a smell and a count of the missing, and that is the honest state of it.
 
 **Who keeps the count [P].** The two gateway houses and the crossing people: a name, a date, and
@@ -678,7 +678,7 @@ contrast and returning to the one least like the rest, which is the black stone.
 the player came for is in a bird's display, and the woman who owns it has to keep climbing up to take
 it back.**
 
-**The animal [P].** A four-limbed flier about two metres long — bestiary, [04](04-fauna-flora.md). It
+**The animal [P].** A four-limbed flier about two metres long — bestiary, [the tower dragon](04-fauna-flora/tower-dragon-mor.md). It
 is a **tenant, not a pet**: it does not bond, cannot be handled, and tolerates the tower because the
 tower is height and the strongroom is a larder. **It came for the gold, which came from the cult,
 which came from the stone, which came from him.** Nobody below the hill can see that chain. It is true.
@@ -990,7 +990,7 @@ influence is real and is a magnifying pressure on the land's disorder. **[C]**
 
 The corridor the migrant centipede cut for itself over centuries of repeated trips: deep,
 smooth-walled, and long enough to cross more than one region. It is both the animal's route and
-the road the world rides on. See [04-fauna-flora.md](04-fauna-flora.md) for the creature, which is
+the road the world rides on. See [the migrant centipede](04-fauna-flora/migrant-centipede-narog.md) for the creature, which is
 *narog*.
 
 **[C] It is deep and narrow because the animal is.** The narog's legs are short and sprawled, so its
@@ -1025,6 +1025,21 @@ register means something: who says *Manarog-gav* is telling you where he learned
 
 - **[C]** Travelling between regions means the trench, or a great deal of walking. Its schedule
   is the world's transport timetable, which makes the creature's health a public fact.
+- **[C]** Its year has a closed season. The animal **moults once a year**, and the route is
+  **impassable while the new shell hardens** — so the timetable stops for a stretch every year, the
+  crossings are where people wait, and anyone who needs to be elsewhere walks.
+- **[C]** Its lesser cuts are water. **Tributary trenches** run off the main furrow, and where a
+  town straddles one the cut is water-filled and worked as a **canal**, carrying **small boats**
+  between parts of the town. A settlement on Gavar has two kinds of traffic in it, one of them a
+  boat.
+- **[C]** The route ends in the animal's **resting ground** — the pit where it used to stop for
+  **mating and sparring**, and where it now stops because stopping there is what it has always done.
+  What stands at the rim of it, if anything, is open.
+- **[C]** The route is **kept**, not merely used. A conservators' body founded by centipede hunters
+  and foragers after the great plague feeds the animal along its course and keeps poachers off it,
+  on the argument that an underfed narog may leave the trail and become a terror to the region, and
+  that an unregulated harvest is one nobody can protect. See
+  [the narog](04-fauna-flora/migrant-centipede-narog.md).
 - **[P]** Copilot's furnishing, unratified and mostly good: strata visible in the cut walls like a
   geological record of the animal's faithfulness; shed plates, fossilized segments and a faint
   luminous residue along the floor; wildlife that avoids the trench without knowing why; perches and small
@@ -1033,8 +1048,8 @@ register means something: who says *Manarog-gav* is telling you where he learned
   standing in the trench when it passes is fatal.
 - **[P]** Read it from above as a **seam**, not a canyon: a line the land has been worn along, so a
   player learns to spot the route across a valley before they ever see the animal.
-- **[?]** Which regions it connects, how often it passes, and whether there is one trench or a
-  pair — an outbound cut and a return.
+- **[?]** Which regions it connects, how often it passes in game time, and whether there is one
+  trench or a pair — an outbound cut and a return. The tributaries are canon; their layout is not.
 
 ## The overworld map **[?]**
 
@@ -1132,12 +1147,12 @@ and the station it belongs to is identified from the air.
   stake — and it is the market, the tax post and the place where the roads meet, so it is where messages
   naturally change hands.
 - **[C] The bird is *Gorkan*** — the raven-like carrion bird of the bestiary: strong enough for a tube,
-  calm enough for a loft, and trained by the painted roofs; see [04-fauna-flora.md](04-fauna-flora.md).
+  calm enough for a loft, and trained by the painted roofs; see [the carrion bird](04-fauna-flora/carrion-bird-gorkan.md).
 - **[C] The station breeds its own birds.** A post stocked by catching is a post with no stock — every
   bird caught, held and taught, and every loss paid for twice — so the loft keeps a **line**: a pair is
   capital, the young hatch where they will work, and a bird raised in the loft is trained from its first
   flight. Stock is counted in pairs, and the groomer's job is husbandry as much as handling; see
-  [04-fauna-flora.md](04-fauna-flora.md).
+  [the carrion bird](04-fauna-flora/carrion-bird-gorkan.md).
 - **[C] And every station bird is marked, in case one falls.** A dye, a clip in the flight feathers, a
   ring — the station's own mark, so a bird brought in three valleys away is still somebody's bird. **The
   tube on its leg says where it was going, not where it belongs**, and a bird that has lost the tube says

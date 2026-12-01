@@ -165,6 +165,36 @@ laws two through ten, the priestly house guards the first, and two houses guard 
 + 2. Nothing is left over and nothing is doubled. (The old option (c), with every house given an office
 rather than two merely left aside.)
 
+### The stones themselves **[P]** — 2026-12-01
+
+**[C] Nifkhad's stone is blood red** — your call, and the right one, because it is the stone of *You shall not
+kill*: the colour of the thing the law is about, kept in the room where the blood is accounted for.
+
+**[P] What kind of red: sard.** (*'odem*, the first stone of the ephod, which older English calls **sardius**;
+carnelian on a trader's tongue.) Blood-red and **translucent** — and the translucency is an argument, not a taste:
+
+- **The laws pass light.** They are ethereal sapphire, and the rite sets law and gem together as *one object*; a
+gem that blocked light would be the only opaque thing in a pairing built out of it.
+- **The name decides it.** *Nifkhad*, "a life laid open" — a stone you can see through is the only kind that can
+  carry that sense on its surface.
+- **And it is what the room does.** A lamp behind the tablet puts light through the stone, and the stone goes the
+  red of a hurt under skin: the sixth law lit from behind in a worked-out quarry, with the men who broke it
+  standing around it in a row. Nobody has to say anything in that room. The object says it.
+
+**[P] Which makes the black stone the contrast the system needs.** The blessing stone is clear — light passes it
+whole. The cursing stone should be **black glass, obsidian**: opaque in the hand, and **barely translucent at a
+fresh break** — hold the chipped edge to a lamp and a brown light comes through the width of a hair. That is the
+doctrine of the second stone in one property: the sacred is not *absent*, it is **occluded**, and light gets in
+only where the thing has been broken. It also cuts, which is fair for a stone of cursing.
+
+**[I] And the ephod parallel stays honest by staying partial.** The nine law-stones and the priestly one draw from
+ the twelve of the ephod — sard for Nifkhad — while the two gateway stones are deliberately **not** on that list,
+because they mark a threshold rather than a law. Same distinction the arithmetic already makes: ten parts of the
+ law, two marks on the crossing.
+
+**[?] Still open:** the other eight law-stones, and the priestly house's. The gateway pair's optics are settled by
+the contrast above, but not written until you take them.
+
 ### The two gateway tribes **[C]** — 2026-11-22
 
 Nine houses guard a tablet each and the priestly house guards the first. **Two others guard no law at all,
@@ -213,6 +243,21 @@ the far bank — and their office is the crossing itself.
     brutal, but *nif* already carries *nifzar*, the tribe itself, and a house named *no life* is too heavy to
     be worn casually for two centuries; *Kireennif* / *Garadnif* ("light of life" / "life scraped away")
     gives a pretty phonetic pair but makes the curse a specific scourge rather than a withdrawal.
+
+**[?] And the progenitor rule now presses on these two names.** The houses are named for patriarchal progenitors
+(see *Nifkhad*), so *Koornif* reads perfectly as a father's name — "sacred life" is exactly what a parent says
+over a child — while *Arkoor*, "the sacred removed," is not a thing anyone says over a baby. Two ways to keep
+both:
+
+- **(a) The offices displaced the names [P].** Koornif and Arkoor are what the crossing calls the two houses;
+  their founders' birth names are not kept, and they are the only two houses of the twelve remembered by their
+  office instead of their father — which is precisely what guarding no law should cost them.
+- **(b) The names are the words they said [P].** The two founders stood on the flanks of the valley and read,
+  and their houses are named for the utterance and not for the man — blessing to one flank, curse to the other.
+
+I would take **(a)**: it is cheaper, it needs no new characters, and it makes the asymmetry doctrinal rather than
+etymological. Either way the rule tightens to: **the nine houses and the priestly house are named for their
+fathers; the two that guard the crossing are named for the crossing.**
 
 ### What it costs to carry *Arkor* **[I]**
 

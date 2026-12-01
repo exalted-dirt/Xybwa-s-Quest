@@ -709,6 +709,10 @@ law's house, is *nif* + *khad*: **"a life laid open"** as his parents said it, *
 house reads it. Both are true of the same verb, so the second sense is an interpretation and not a rescued
 gloss — which is the only way a double meaning is allowed to stand in this language, and the reason the
 two readings must never be swapped: the name was a hope before it was a law, and the law did not consult it.
+**[?] One exception, and it is the gateway pair:** *Koornif* works as a father's name ("sacred life"), *Arkoor*
+does not ("the sacred removed"). If the office displaced the name there, the rule becomes exact: **nine houses and
+the priestly one are named for their fathers; the two that guard the crossing are named for the crossing.** See
+[05](05-religion-artifacts-factions.md).
 
 | Name | Decomposition | Reading |
 |---|---|---|

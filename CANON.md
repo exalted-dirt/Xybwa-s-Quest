@@ -2192,6 +2192,26 @@ Recorded in [03](canon/03-places.md) (the quarry's ground), [01](canon/01-vrak-l
 [05](canon/05-religion-artifacts-factions.md) (law six, the gems). Still open: the other eleven progenitors, the
 house's place among the twelve, and the colour of its stone.
 
+### 2026-12-01 — Nifkhad's stone is blood red, and the black stone is glass.
+
+**The sixth house's stone [C].** **Blood red** — you named the colour, and it is the colour of the thing
+*You shall not kill* is about. **[P] The mineral is sard** (*'odem*, the ephod's first stone; carnelian) and it
+is **translucent**: the laws pass light, the rite pairs law and gem as one object, and *Nifkhad* means *a life
+laid open*. In the memorial room a lamp behind the tablet makes it the red of a hurt under skin.
+
+**The black stone [P].** The blessing stone is clear and light passes it whole; the cursing stone should be
+**obsidian** — black glass, opaque in the hand and barely translucent at a fresh break, so light gets in only
+where it has been broken. The doctrine in one property: the sacred is not absent, it is occluded.
+
+**The ephod parallel [I].** Nine law-stones and the priestly one draw from the ephod's twelve; the two gateway
+stones deliberately do not, because they mark a threshold and not a law.
+
+**And the naming rule tightens [P].** *Koornif* works as a father's name, *Arkoor* does not, so — if the office
+displaced the name — nine houses and the priestly one are named for their fathers, and the two that guard the
+crossing are named for the crossing.
+
+Recorded in [05](canon/05-religion-artifacts-factions.md), with the room's lamp in [03](canon/03-places.md).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

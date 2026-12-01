@@ -244,20 +244,21 @@ the far bank — and their office is the crossing itself.
     be worn casually for two centuries; *Kireennif* / *Garadnif* ("light of life" / "life scraped away")
     gives a pretty phonetic pair but makes the curse a specific scourge rather than a withdrawal.
 
-**[?] And the progenitor rule now presses on these two names.** The houses are named for patriarchal progenitors
-(see *Nifkhad*), so *Koornif* reads perfectly as a father's name — "sacred life" is exactly what a parent says
-over a child — while *Arkoor*, "the sacred removed," is not a thing anyone says over a baby. Two ways to keep
-both:
+**[C] And the progenitor rule holds — *Arkoor* is a lament, 2026-12-01.** Houses are named for patriarchal
+progenitors (see *Nifkhad*), so *Koornif*, "sacred life," is a plain parental name — and *Arkoor* only looks like
+a problem until you remember what parents actually name children. The canon is built on *Ichabod*, named in the
+hour the glory went out, and on the pattern of *Jabez*, called "he causes pain" by the mother who bore him in it
+— and then out-praying his own name. **A name may be a grief.**
 
-- **(a) The offices displaced the names [P].** Koornif and Arkoor are what the crossing calls the two houses;
-  their founders' birth names are not kept, and they are the only two houses of the twelve remembered by their
-  office instead of their father — which is precisely what guarding no law should cost them.
-- **(b) The names are the words they said [P].** The two founders stood on the flanks of the valley and read,
-  and their houses are named for the utterance and not for the man — blessing to one flank, curse to the other.
+So "the sacred removed" is not an office worn as a name. It is a **lament spoken over a birth** — a family that
+had already lost something, naming the child for the loss — and the house kept the sentence, which is all a house
+ever does with a name. The rule stays whole and needs no carve-out: **every one of the twelve is named for its
+father, and some of those fathers were named in sorrow.**
 
-I would take **(a)**: it is cheaper, it needs no new characters, and it makes the asymmetry doctrinal rather than
-etymological. Either way the rule tightens to: **the nine houses and the priestly house are named for their
-fathers; the two that guard the crossing are named for the crossing.**
+**[X] Retired the same day:** *(a)* the offices displaced the names, and *(b)* the names are the words the
+founders spoke. Both were patches for a problem the lament-name answers better; (a) in particular cost the house
+its founder, which is too high a price for a naming problem. The gateway two are still remembered by what they
+guard — but their names are their fathers', and one of those fathers was named in grief.
 
 ### What it costs to carry *Arkor* **[I]**
 

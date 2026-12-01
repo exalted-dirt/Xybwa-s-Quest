@@ -2229,6 +2229,22 @@ visible on the page.
 
 Recorded in [01](canon/01-vrak-language.md) §3 (*Xukap, in the signs*) and §9.
 
+### 2026-12-01 — A name may be a grief: *Arkoor* is a lament, and the twelve need no exception.
+
+**The pattern [C].** Parental names are not all hopes. *Ichabod* was given in the hour the glory went out;
+*Jabez* — "he causes pain" — was given by the mother who bore him in it, and the man then out-prayed his own
+name. A name that states a grief is still a sentence, and in-world *Agnemnas*, "lost memory," is already that
+kind of name.
+
+**What it fixes [C].** *Arkoor*, "the sacred removed," had no reading as a wish over a baby, and I had patched
+it twice — the office displacing the name, or the name being the words the founders spoke. Both retired **[X]**:
+the name is a **lament spoken over a birth**, given by a family that had already lost something, and the house
+kept the sentence. The rule therefore stays whole with no carve-out: **every one of the twelve is named for its
+father, and some of those fathers were named in sorrow.**
+
+Recorded in [01](canon/01-vrak-language.md) §9, [05](canon/05-religion-artifacts-factions.md) (the gateway
+tribes), and [02](canon/02-characters.md) (Agnemnas).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

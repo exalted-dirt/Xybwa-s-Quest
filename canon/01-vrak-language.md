@@ -740,10 +740,18 @@ law's house, is *nif* + *khad*: **"a life laid open"** as his parents said it, *
 house reads it. Both are true of the same verb, so the second sense is an interpretation and not a rescued
 gloss — which is the only way a double meaning is allowed to stand in this language, and the reason the
 two readings must never be swapped: the name was a hope before it was a law, and the law did not consult it.
-**[?] One exception, and it is the gateway pair:** *Koornif* works as a father's name ("sacred life"), *Arkoor*
-does not ("the sacred removed"). If the office displaced the name there, the rule becomes exact: **nine houses and
-the priestly one are named for their fathers; the two that guard the crossing are named for the crossing.** See
-[05](05-religion-artifacts-factions.md).
+**And not every parental name is a hope [C], 2026-12-01.** Some are **laments**, which is the older pattern and
+the one the canon already leans on twice over: *Ichabod*, named in the hour the glory went out; *Jabez*, called
+"he causes pain" by the mother who bore him in it — and then out-praying his own name; and in-world *Agnemnas*,
+"lost memory," which is what a mother calls a child only when the loss is already in the room. **A name that
+states a grief is still a sentence**, and a house keeps the sentence it was given even when the sentence was not
+a kind one.
+
+**Which settles *Arkoor* without an exception.** "The sacred removed" is not a wish spoken over a baby; it is a
+**lament spoken over a birth** — a family that had already lost something, naming the child for the loss — and
+the house of the cursing stone is named for the grief its founder was born into, not for the office he later
+held. So the rule stays whole and needs no carve-out: **every one of the twelve is named for its father, and
+some of those fathers were named in sorrow.** See [05](05-religion-artifacts-factions.md).
 
 | Name | Decomposition | Reading |
 |---|---|---|

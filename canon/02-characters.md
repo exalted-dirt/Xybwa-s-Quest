@@ -68,6 +68,9 @@ will never have known him personally.
 - **Name.** *agne* (lost) + *minas* (memory): "lost memory." Dual meaning you chose — the
   forgotten knowledge his parents hunted, and the parents themselves, who died when he was a
   baby and of whom he has no memory at all.
+- **[I] And it is a lament-name, not a hope-name** — the kind a mother gives when the loss is already in the
+  room, as *Ichabod* is in the hour the glory went out and *Jabez* is at a hard birth. Naming a child for a
+  grief is the older practice, not a cruelty (see [01-vrak-language.md](01-vrak-language.md) §9).
 - **Parents.** Archaeologists of pre-kingdom Abraknyr — people who dug up the antiquities of
   earlier civilizations. Their work was a violation of a lesser precept of Xyhura (not one of
   the ten): the command not to learn the ways of the surrounding nations and their gods. In a

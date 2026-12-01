@@ -336,8 +336,11 @@ reason the crew could put a lamp to him and draw him.
 **[C] Settled 2026-12-01: Hadol's stone did not come from this working.** The town and temple were
 built from nearer stone, and that keeps Hadol ordinary. What the working gives the story instead is the
 **murder stone** — the sixth tablet, *You shall not kill*, buried deep in the galleries, at the centre of a memorial room of Agnemnas' own making ([03](03-places.md), [05](05-religion-artifacts-factions.md)). 
-**[C] And the conqueror is named, 2026-12-01:** ***Xyhurak***, written *Xyhurakap*, "Xyhura grasps" — see [01](01-vrak-language.md) §9 and [03](03-places.md). **Still open:** whether he killed any *irazar* during the campaign, and
-what later tradition did with the name — the canon has only "the founders," plural and nine generations dead. The
+**[C] And the conqueror is named, 2026-12-01:** ***Xukap***, written *Xyhurakap*, said formally *Xyhurak*, "Xyhura grasps" — see [01](01-vrak-language.md) §9 and [03](03-places.md).
+**[C] The wearing is settled too:** the street's *Xukap* is the man history keeps, his own following keep
+*Xyhurak* whole, and the scribes keep *Xyhurakap*; the worn form carries no reading of its own and is not to be
+glossed. **Still open:** whether he killed any *irazar* during the campaign, and
+what the temple's own account did with him — the canon has only "the founders," plural and nine generations dead. The
 quarry's ground is settled; the man's place in the temple's account is not.
 
 ### S17. The founding narrative — Abrahamic, not Exodus **[settled 2026-10-31]**

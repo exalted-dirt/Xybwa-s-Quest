@@ -2138,9 +2138,12 @@ and never carrion, whose pellets are the trace a tracker reads and the thing tha
 scavenged when it is not. Recorded in [04](canon/04-fauna-flora/cave-owl-arnat.md), with the name in
 [01](canon/01-vrak-language.md) §8 and §11.
 
-**The conqueror [C].** ***Xyhurak***, written *Xyhurakap*, **"Xyhura grasps"** — *Xyhura* + *kap* (a
-hand; to grasp), worn the way *Yamyat* wore to *yamit*; the whole conquest in one name. His following
-are *pur Xyhurak*, a syllable from *purxyhura*, "those of Xyhura"; **[I]** that is the claim he was
+**The conqueror [C].** ***Xukap***, written *Xyhurakap*, said formally *Xyhurak*, **"Xyhura grasps"** — *Xyhura* + *kap* (a
+hand; to grasp), worn the way *Yamyat* wore to *yamit*; the whole conquest in one name. Three registers
+survive: the scribes keep the sentence, the temple and his own men keep *Xyhurak*, and the street — and
+then history — wears the man to *Xukap*. The worn form carries **no reading of its own** and is never to
+be glossed (the Hebrew ear hears *Ya'aqob*; that stays an accident). His following
+keep the *whole* form — *pur Xyhurak*, a syllable from *purxyhura*, "those of Xyhura"; **[I]** that is the claim he was
 making, and the likely reason later tradition keeps "the founders" and not the man. Recorded in
 [01](canon/01-vrak-language.md) §9 and [03](canon/03-places.md). Whether he killed any *irazar*
 remains open.

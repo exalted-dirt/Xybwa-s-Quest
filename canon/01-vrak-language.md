@@ -667,13 +667,28 @@ side without either being the "real" name: *Xyhura* against *ha-*, *Xyhudol* aga
 *Manarog-gav* against Gavar. Which one a character uses is information about the character. Which
 one is correct is not a question the language asks.
 
+**[C] The conqueror is the language's clearest case of wear, 2026-12-01.** Three registers
+survive for one man, and each belongs to a different mouth: **Xyhurakap** in the scribes'
+hand, because a scribe writes what the sentence says; **Xyhurak** in the temple's account and
+in the mouths of his own following, because a war-band does not wear down its own boast
+(*pur Xyhurak*, "those of Xyhurak"); and **Xukap** everywhere else, and then in history,
+because the street grinds a name to what fits in a shout. The order runs from written to
+spoken, not from false to true — but the three are not equal in information, and only the
+long one still carries the sentence. **The worn form is not to be glossed.** *Xu-* is not a
+root and *Xukap* is not a compound; a later hand that "recovers" a meaning for it would be
+rebuilding a gloss to keep a word alive, which is the one thing this section forbids. **[I]**
+And the Hebrew ear will hear *Ya'aqob*, glossed "he grasps the heel": the resonance is a real
+accident of two languages naming a man for what his hands do, and it should stay an accident —
+no patriarch, no ladder, no wrestling.
+
 | Name | Decomposition | Reading |
 |---|---|---|
 | **Xybwa** | xybwa < xybwiss | "small fire," hence flame, torch, lamp |
 | **Xyhura** | xyhuk + xyhu + xyhur | "was, is, will be" |
 | **Abraknyr** | abrak + nyr | "crossed river" / river-crossed land |
 | **Vrak** | < abrak | "the crossed," worn to slang |
-| **Xyhurak** | Xyhurakap → Xyhurak | "Xyhura grasps" — the conqueror; *Xyhura* + *kap* (a hand; to grasp). A sentence worn down to a name: the conquest is what he is called |
+| **Xyhurak** | Xyhurakap → Xyhurak | "Xyhura grasps" — the conqueror; *Xyhura* + *kap* (a hand; to grasp). A sentence worn down to a name: the conquest is what he is called. **The formal form:** scribes write *Xyhurakap*, and the men who follow him say *Xyhurak* |
+| **Xukap** | Xyhurak → Xukap | the same man in every street mouth, **zhu-KUP** — two syllables with the sentence gone out of them. *Xukap* has **no reading of its own**: the reading is *Xyhurakap*'s, and inventing one for the worn form is the exact mistake this section exists to prevent |
 | **Agnemnas** | agne + minas | "lost memory" — the knowledge his parents hunted, and the parents he cannot remember |
 | **Tipherac** | tipha + prach | "beautiful flower" |
 | **Aliton** | alu + etan, with *alith* sounding underneath | "strong oak," truth by ear |
@@ -900,6 +915,6 @@ gah-RAHD · nah-gah-RAHD · YAHM · yahm-YAHT · yah-MEET · nah-yah-MEET ·
 SAHB · nah-SAHB · sahb-NEEF · GOHL · SAHB-gohl · nah-GOHL ·
 gah-RAH-du · gar-DU · ga-RAHD-zar · gar-ZAHR · SOOR · su-RAK · NEER-soor ·
 DOOB · MOR · MOR-wah · ee-rah-ZAHR · nah-ee-rah-ZAHR ·
-zhee-HOO-rak · zhee-hoo-rah-KAHP · ar-NAHT · ar-NAHT-kahn · nar-NAHT
+zhee-HOO-rak · zhee-hoo-rah-KAHP · zhu-KUP *(the name worn bare; the vowels go slack with it — see §9)* · ar-NAHT · ar-NAHT-kahn · nar-NAHT
 
 **[?]** I have guessed at six of these. Correct them once and they go in this table for good.

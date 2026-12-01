@@ -2148,6 +2148,27 @@ making, and the likely reason later tradition keeps "the founders" and not the m
 [01](canon/01-vrak-language.md) §9 and [03](canon/03-places.md). Whether he killed any *irazar*
 remains open.
 
+### 2026-12-01 — The ending is the rite, and then a day.
+
+**No teller [C].** The old man with the cord and the scribe telling it are both **retired as voices**.
+The year-cord stays canon as an object the temple counts with; the boy's out-loud narration in the
+Hollow is the only voice the player ever hears.
+
+**The ending [C].** The restoration's last scene is the **rite** — the tablets displayed in the precinct
+for the first time in twelve years, the year's knot tied, the town glad, the boy somewhere in the crowd
+and not asked to speak. Not a cleanup, not a reward screen.
+
+**Then a day [P].** A short, plotless coda of ordinary days in Hadol: chores and Elju being dull, the
+half-tame kit grown and indifferent, the wild survivor at the edge of the Hollow given no verdict, the
+Hollow's mouth still open and the boy not going in, a lamp lit at home. It places the opening's
+unplaced note *the survivor should be seen again*, and pays off the torchlight of the first scene.
+
+**The fade [C].** No voice-over and no reveal. **[P]** Fade mid-afternoon rather than at dusk: the
+world is not closing, the player has merely stopped watching.
+
+Recorded in [06](canon/06-story-continuity.md) § **The ending** and [07](canon/07-open-questions.md)
+S19.
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

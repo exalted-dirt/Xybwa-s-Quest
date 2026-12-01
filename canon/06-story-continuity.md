@@ -24,7 +24,7 @@ a cleanup.
 **[I] The rule is worth writing down because the instinct runs the other way**, and any quest that
 mends the world physically has quietly replaced the story's claim with a metaphor for a resource. What
 the player should see change is the temple, the rite, the stones and the behaviour of people — not
-the terrain. What the player sees *at the end* is still open; see S19 in
+the terrain. What the player sees *at the end* is settled — **the rite, and then a day**; see **The ending** below and S19 in
 [07-open-questions.md](07-open-questions.md).
 
 ## Themes **[C]**
@@ -380,3 +380,50 @@ confession.
 becomes a quest log, and these people should be selling fish. And let at least one of them be *unbothered*:
 not everyone carries it, and a man who says "he was always kind to me" is more unsettling than any
 penitent.
+
+## The ending — the rite, then a day **[C]** (settled 2026-12-01)
+
+**No teller.** The old man with the cord, and the scribe telling it, are both retired as *voices*
+(S19 in [07](07-open-questions.md)). Nothing in the game is being told to anyone: the boy's out-loud
+narration in the Hollow is the only voice the player hears, and it stops when he stops playing. The
+year-cord survives as an **object** the temple uses and counts with — not as a device that turns out to
+have been the story all along.
+
+**1. The rite is the ending [C].** The restoration's last set piece is not a reward after the last
+fight; it **is** the last fight's answer, and it is a rite: the tablets back in the precinct and the
+**display** performed for the first time in twelve years — the thing the 250th anniversary could not
+do, because the originals were in a quarry ([07](07-open-questions.md)). The cords are counted, the
+year's knot is tied, the courtyard is full. The celebration belongs to **Hadol, not to the hero**: the
+player watches a town be glad, and the boy is somewhere in the crowd, not asked to speak. Whatever the
+temple says from the altar, it says as liturgy — the player has spent the whole game learning the
+words, so it lands as furniture rather than as exposition.
+
+**2. And then a day [P].** After the rite, a coda: one ordinary day, or three short ones, with no plot
+in them at all. Its job is the one thing a celebration cannot do — show what he has come back to, and
+that the world has not rearranged itself around him. In the order that pays off the earliest scenes:
+
+- **Chores, and Elju being dull.** The first instruction in the game was comfort after a killing; the
+  last is a lesson with nothing dangerous in it.
+- **The half-tame kit, grown and indifferent** — at the koorog keeper's, alive because one person in
+  town chose to raise a predator on purpose. It is the town's single good decision in the opening,
+  and it produced an animal that does not care who he is.
+- **The wild survivor**, seen at the edge of the Hollow: grown, unbonded, neither grateful nor hostile.
+  This is where the opening's unplaced note lands — *the survivor should be seen again* — and it is
+  the only verdict any of it offers, which is to say it offers none.
+- **The Hollow's mouth**, still open, still not forbidden. He does not go in. That is the whole
+  difference: at twelve he went in because nobody stopped him; now nobody needs to.
+- **A lamp lit at home.** The first image of the game is a boy pretending to be a hero by torchlight;
+  the last is an ordinary light, lit for no audience.
+
+**3. The fade [C].** No voice-over, no reveal, no pull-back to a room where somebody has been keeping
+this account. Fade on the day continuing. **[P] Fade mid-afternoon, not at dusk** — dusk reads as a
+close, and the theme wants the other thing: the player was inside a boy's imagination, and the
+imagination did not end because the game did.
+
+**[P] Playable, not a cutscene.** The coda should use the verbs the tutorial already taught — walk,
+talk, lift, light — with nothing left to fight. The game opens as a lesson in swinging a sword at
+imaginary dragons; it should end on the same controls with nothing to prove.
+
+**The cost, stated honestly [I].** A coda after a rite risks anticlimax, and the defence is length:
+short enough to feel like a held breath, and scored once or not at all rather than swelling. Past a few
+minutes it stops being a return to ordinary life and becomes a second ending.

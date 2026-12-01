@@ -465,25 +465,37 @@ wanted, put it at the tower and against the animal, where the tactics are alread
 
 ---
 
-### S19. Is there a narrator? **[new, 2026-12-01]**
+### S19. Is there a narrator? — **settled 2026-12-01: no teller; the ending is the rite, then a day**
 
-You have floated Xybwa as an old man telling the story, with the game as the telling. It is the
-strongest answer yet to *what does the player see at the end*, and it is a structural commitment
+**The question, as it stood.** You floated Xybwa as an old man telling the story, with the game as the telling. It was the
+strongest answer yet to *what does the player see at the end*, and it was a structural commitment
 rather than a device.
 
-**[I] What it costs.** A narrated game is a remembered one, and a remembered game has already
+**[X] The old man telling it — retired 2026-12-01. What it cost:** a narrated game is a remembered one, and a remembered game has already
 survived: the player's failures arrive pre-forgiven, which softens a story whose whole point is that
 a twelve-year-old can be hurt. It also promises a frame that has to appear more than once or it reads
 as a gimmick.
 
-**[P] The canon-native version, if you want one:** the narrator is a **scribe**, not a voice. The
-canon already has the trade (*garadzar*) and the act — *khad*, to set a thing before someone who is
+**[X] The scribe telling it — retired as a voice, kept as an object, 2026-12-01.** The narrator would have been a **scribe**, not a voice, and the canon does have the trade (*garadzar*) and the act — *khad*, to set a thing before someone who is
 not there — and the instrument, the **year-cord**, one knot per year. An old man with a cord is how a
 Vrak tells a life, and the game is the thing he set down.
 
-**[P] The cheapest version that still lands:** no voice-over at all. Open and close on the same small
-image — a hand, a cord, a lamp — and let the last scene be the room the story is being told in. The
+**[P→C] The cheapest version that still lands — adopted 2026-12-01, minus its last clause:** no voice-over at all. Open and close on the same small
+image — a hand, a cord, a lamp — [X] and **not** the room the story is being told in: the last scene is the rite and the day after it. The
 theme lands, the promise is kept once, and nothing has to be cast.
+
+**[C] Settled 2026-12-01 — the silent frame, ending on the rite, with a day after it.** You chose the
+rite over the room: the game's last set piece is the **rite** (the tablets' display, the year's knot
+tied, Hadol glad), and the last thing the player sees is not a reveal of who has been telling this but
+**ordinary life resuming** — a short, plotless coda of small days, and then the fade. No voice-over, no
+pull-back to a room, no old man; the boy's out-loud narration in the Hollow stays the only voice in the
+game. Staging is in [06-story-continuity.md](06-story-continuity.md) § **The ending**.
+
+**Why the silent frame wins on this answer.** It is the only option in which the rite stays the
+*ending* instead of becoming evidence inside a telling. Any teller puts a room after the rite, and the
+room is the smaller thing: the celebration would arrive as something remembered rather than witnessed,
+and a remembered restoration is one that has already been survived. Ending on the rite and then on a
+day says the opposite — that it happened, and that afterwards there was a Tuesday.
 
 ## Language
 

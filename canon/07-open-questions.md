@@ -294,7 +294,11 @@ The quarry is deep, dark, and worked, and it is somewhere else.
 emptied chambers. But the temple-stone connection was **my assumption, not in your material**, and
 it was withdrawn as a claim; 2026-12-01 settled it the other way: Hadol's stone is not from this working. The quarry's gift to the story is the murder stone instead — see [03](03-places.md).
 
-**[C] Where it sits, settled 2026-12-01:** in the mountains inside the ground of the tribe that keeps the sixth law — see [03](03-places.md). The three addresses below are retired **[X]** and kept as the reasoning that was on the table. Abraknyr is a conquered land
+**[C] Where it sits, settled 2026-12-01:** in the mountains inside the ground of **Nifkhad**, the house that keeps the sixth law — see [03](03-places.md).
+**[C] And the house is named, 2026-12-01:** ***Nifkhad***, the sixth law's tribe, named for its progenitor —
+*a life laid open* as his parents said it, *the life set before* as his house reads it ([01](01-vrak-language.md) §9).
+Remaining open about the house: its place among the twelve, the other eleven progenitors' names, and the colour
+of its stone. The three addresses below are retired **[X]** and kept as the reasoning that was on the table. Abraknyr is a conquered land
 holding what it holds, tribe by tribe — post-Joshua in shape, with nations never driven out, ground
 never walked, and places everybody can name and nobody has searched. So the quarry had three
 addresses: **(a)** an old working inside held territory that every child knows and no adult enters;

@@ -2169,6 +2169,26 @@ world is not closing, the player has merely stopped watching.
 Recorded in [06](canon/06-story-continuity.md) § **The ending** and [07](canon/07-open-questions.md)
 S19.
 
+### 2026-12-01 — The sixth law's house is *Nifkhad*, named by a father and mother.
+
+**The name [C].** ***Nifkhad*** (NIF-khad) = *nif* (life, soul) + *khad* (to set down, to lay out, to spread
+open). The sixth law's tribe, the one whose mountains hold the quarry and whose tablet and gem Agnemnas keeps.
+
+**Two senses, one verb [C].** Every house of the twelve is named for its **patriarchal progenitor**, so a house
+name is a *parental* sentence before it is an institutional one. *Nifkhad* was **"a life laid open"** — what a
+Vrak father and mother say over a newborn, meaning *nothing is closed to him yet*. His house reads the same two
+roots as **"the life set before"** — a life placed where it must be answered for — which is the sixth law in
+four syllables. The parental sense is the name; the legal sense is the house's reading of its founder; the verb
+bears both, so nothing was rebuilt to keep a word alive. The reverse move — reading the possibility back into the
+commandment — is forbidden, though the law does turn on it: a life laid open is exactly what a killing closes.
+
+**And the room answers the name [I].** He built his gallery of set-before objects on ground belonging to a house
+named *a life laid open*.
+
+Recorded in [03](canon/03-places.md) (the quarry's ground), [01](canon/01-vrak-language.md) §9 and §11, and
+[05](canon/05-religion-artifacts-factions.md) (law six, the gems). Still open: the other eleven progenitors, the
+house's place among the twelve, and the colour of its stone.
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

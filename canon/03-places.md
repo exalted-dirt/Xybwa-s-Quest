@@ -512,7 +512,7 @@ worked-out chambers the dream described.
 built from nearer workings, and the quarry's own stone went into the settlements and fields around
 it, not into the ford. That keeps Hadol ordinary, and it keeps the quarry a place you travel to rather than a hole in the town's own cellar. **What the quarry gives the story instead is not masonry.**
 
-**[C] Where it sits (locked 2026-12-01).** In the **mountains**, inside the territory of the tribe that keeps the **sixth law** — near enough to Hadol to walk out to and back, far enough that it is not the town's own cellar. Hadol sits at the centre of the land, so that house's ground runs up into the near mountains, and the quarry is the sixth house's ground before it is anyone else's. **[C]** The irony is the point: the law against killing is kept in the earth of the house that keeps it.
+**[C] Where it sits (locked 2026-12-01).** In the **mountains**, inside the territory of **Nifkhad**, the house that keeps the **sixth law** — near enough to Hadol to walk out to and back, far enough that it is not the town's own cellar. Hadol sits at the centre of the land, so that house's ground runs up into the near mountains, and the quarry is the sixth house's ground before it is anyone else's. **[C]** The irony is the point: the law against killing is kept in the earth of the house that keeps it.
 
 **The three old addresses are retired [X].** Each described a quarry that could be anywhere; the tribe's ground buys more than the freedom did, and each is kept only as what it would have cost:
 
@@ -524,7 +524,16 @@ it, not into the ford. That keeps Hadol ordinary, and it keeps the quarry a plac
 
 **[C] The hands were Vrak, and the working is older than the town.** It was cut and emptied by Vrak quarrymen long before the dig of fifty-odd years ago, and Hadol was built from nearer stone while this working was already old. **[C]** **[I]** Whether the house hired the gangs or cut it with its own men is not settled and does not need to be.
 
-**[?] The tribe's name is yours to give.** The ground is now referenced by its keeper, so the canon needs one; until then it is "the sixth house."
+**[C] The house is Nifkhad, 2026-12-01.** The tribe whose mountains hold this quarry — and whose law Agnemnas took — is ***Nifkhad*** (NIF-khad), the house of the sixth law. Like every one of the twelve it is named for its **patriarchal progenitor**: the houses are not regions, trades or offices, they are twelve men, and each keeps a founder's given name. So the name says two things at once, and neither sense was invented for it:
+
+- **What his parents meant.** *nif* (life, soul) + *khad* (to set down, to lay out, to spread open) — **"a life laid open,"** which is what a Vrak father and mother say over a newborn when they mean *nothing is closed to him yet*. Tremendous possibility, said in two roots. This is the **original** sense: it was spoken over a baby by people with no idea what he would become.
+- **What his house means by it.** The same two roots read as a demand — **"the life set before,"** a life placed where it must be answered for. That is the sixth law in four syllables, and it is why the house that keeps *You shall not kill* is also the house that keeps that name.
+
+**And the order matters.** The parental sense is the name; the legal sense is the house's own reading of its founder, and the verb genuinely bears both, so nothing was rebuilt to keep a word alive. What is forbidden later is the reverse move — reading the possibility back into the commandment, as if *You shall not kill* were a remark about what a life might have been. **[I]** Except that it is: a life laid open is exactly what a killing closes, and that is the whole of the sixth law.
+
+**[I] And the room answers the name.** Agnemnas built his gallery on the ground of a house named *a life laid open*, and filled it with objects set before him — the verb of the founder's name turned into furniture, with no life in it anywhere. He could not have picked a worse place to be judged, or a better one to be caught.
+
+**[?] Still open about the house itself.** Where Nifkhad stands among the twelve, whether the houses are ordered as the laws are, the other eleven progenitors' names, and the colour of this house's stone.
 
 **[?] The skeleton is the question.** How tall, human in what proportion, laid out or fallen, alone
 or one of several, and does anybody in Hadol know it is down there? Two directions, and they are not
@@ -571,7 +580,7 @@ alone, on a fox and a thin roof, and the worked dark can wait for the act that c
 - **[I] The row is not finished.** A few pedestals at the end stand empty and waiting, because the men they belong to are still alive. Nothing marks which is which except where the row stops.
 - **The centre is the tablet and the gem.** Not a plinth: the sixth law and **the stone of the house that keeps it**, paired the way the annual rite pairs them — law and tribe, one above the other, in the middle of the room, with every man who proves the law standing around them. **[C]**
 - **[I] Which makes the room a claim, not only a monument.** He did not take a law and leave the tribe; he took the house's law and the house's name in one gesture, and set them where he could look at both. He is not hiding the law from the world — he has built a court with himself as its only member, and arranged the evidence for a trial that will never be held. **[I]**
-- **[I] And it names the house, to anyone who can read a gem.** Which of the nine houses held the sixth law is a thing the town may no longer be able to check, since the stones went out of the temple with the tablets twelve years ago. That is the sort of detail Aliton would notice and nobody else would.
+- **[I] And it names the house, to anyone who can read a gem.** The stone is **Nifkhad's**, and which of the nine houses held the sixth law is a thing the town may no longer be able to check, since the stones went out of the temple with the tablets twelve years ago. That is the sort of detail Aliton would notice and nobody else would.
 - **The order of the finds is the story's own argument.** A player who goes deep enough meets the giant first, in a robbed grave with the roof off, and thinks the place is about an old world. Then the galleries keep going down, and the place turns out to be about the new one. **[I]**
 
 **Why there [I].** He has no grave of his parents — nothing was ever returned — so he visits the hole instead of a stone. Making the place where they died the place where he keeps his account is the only funeral he was ever able to hold, and it is the reason the tablet is not simply hidden somewhere no one would look.

@@ -136,9 +136,10 @@ and not to parallel every biblical detail. **[C]**
   tablet — see [03](03-places.md). **[?] Still open** — its placement, and whether it is one
   he hides rather than gives away.
 - **[C] The sixth is written and placed, 2026-12-01.** *"I am Xyhura who brought you into this land.
-  You shall not kill."* **It is the one Agnemnas kept.** Not hidden, not sold, not traded: buried deep
+  You shall not kill."* **It is the one Agnemnas kept**, and its house is ***Nifkhad*** — the tribe named for a
+  founder whose parents called him *a life laid open* (see [01](01-vrak-language.md) §9). Not hidden, not sold, not traded: buried deep
   in the abandoned quarry above Hadol, at the centre of a memorial room of his own making — the tablet with
-  the gem of the house that keeps the sixth law.
+  the gem of **Nifkhad**, the house that keeps the sixth law.
   The tablet is a monument, not a concealment — the difference between him and a thief, and
   between a mystery and a confession. **[C]** See [03](03-places.md).
 
@@ -156,7 +157,7 @@ Adopt or reject in [07-open-questions.md](07-open-questions.md).
 Gemstones tied to the familial factions, in parallel to the twelve stones of the priestly
 ephod — each tribe with its own stone, its own heritage, its own standing. **[C]**
 
-- **[C] One pair is placed, 2026-12-01.** The sixth law's tablet and the gem of the house that keeps it stand together in Agnemnas' room in the quarry, law and tribe in one object, as the rite displays them. The other nine pairings are not yet named at this level of detail. See [03](03-places.md).
+- **[C] One pair is placed, 2026-12-01.** The sixth law's tablet and the gem of **Nifkhad**, the house that keeps it, stand together in Agnemnas' room in the quarry, law and tribe in one object, as the rite displays them. The other nine pairings are not yet named at this level of detail. See [03](03-places.md).
 - Stolen along with the laws. **[C]** The two sets are linked: the gems are how the tribes are
   named, the tablets are what binds them.
 - **[C] The arithmetic is settled, 2026-11-22: twelve houses, twelve stones, ten laws.** **Nine houses guard

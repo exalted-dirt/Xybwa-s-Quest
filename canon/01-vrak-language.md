@@ -681,6 +681,14 @@ And the Hebrew ear will hear *Ya'aqob*, glossed "he grasps the heel": the resona
 accident of two languages naming a man for what his hands do, and it should stay an accident —
 no patriarch, no ladder, no wrestling.
 
+**[C] The houses are named for men, 2026-12-01.** All twelve houses carry a **progenitor's given name**, which
+means every house name is a *parental* sentence before it is an institutional one — a hope spoken over an
+infant, kept for nine generations by people who mostly know only the office. *Nifkhad* (NIF-khad), the sixth
+law's house, is *nif* + *khad*: **"a life laid open"** as his parents said it, **"the life set before"** as his
+house reads it. Both are true of the same verb, so the second sense is an interpretation and not a rescued
+gloss — which is the only way a double meaning is allowed to stand in this language, and the reason the
+two readings must never be swapped: the name was a hope before it was a law, and the law did not consult it.
+
 | Name | Decomposition | Reading |
 |---|---|---|
 | **Xybwa** | xybwa < xybwiss | "small fire," hence flame, torch, lamp |
@@ -689,6 +697,7 @@ no patriarch, no ladder, no wrestling.
 | **Vrak** | < abrak | "the crossed," worn to slang |
 | **Xyhurak** | Xyhurakap → Xyhurak | "Xyhura grasps" — the conqueror; *Xyhura* + *kap* (a hand; to grasp). A sentence worn down to a name: the conquest is what he is called. **The formal form:** scribes write *Xyhurakap*, and the men who follow him say *Xyhurak* |
 | **Xukap** | Xyhurak → Xukap | the same man in every street mouth, **zhu-KUP** — two syllables with the sentence gone out of them. *Xukap* has **no reading of its own**: the reading is *Xyhurakap*'s, and inventing one for the worn form is the exact mistake this section exists to prevent |
+| **Nifkhad** | nif + khad | "a life laid open" — a father's and mother's name over a newborn, meaning *nothing is closed to him yet*; the founder of the sixth house. His house reads the same roots as **"the life set before,"** which is the sixth law. Two senses, one verb, and neither invented |
 | **Agnemnas** | agne + minas | "lost memory" — the knowledge his parents hunted, and the parents he cannot remember |
 | **Tipherac** | tipha + prach | "beautiful flower" |
 | **Aliton** | alu + etan, with *alith* sounding underneath | "strong oak," truth by ear |
@@ -915,6 +924,6 @@ gah-RAHD · nah-gah-RAHD · YAHM · yahm-YAHT · yah-MEET · nah-yah-MEET ·
 SAHB · nah-SAHB · sahb-NEEF · GOHL · SAHB-gohl · nah-GOHL ·
 gah-RAH-du · gar-DU · ga-RAHD-zar · gar-ZAHR · SOOR · su-RAK · NEER-soor ·
 DOOB · MOR · MOR-wah · ee-rah-ZAHR · nah-ee-rah-ZAHR ·
-zhee-HOO-rak · zhee-hoo-rah-KAHP · zhu-KUP *(the name worn bare; the vowels go slack with it — see §9)* · ar-NAHT · ar-NAHT-kahn · nar-NAHT
+zhee-HOO-rak · zhee-hoo-rah-KAHP · zhu-KUP *(the name worn bare; the vowels go slack with it — see §9)* · NIF-khad · ar-NAHT · ar-NAHT-kahn · nar-NAHT
 
 **[?]** I have guessed at six of these. Correct them once and they go in this table for good.

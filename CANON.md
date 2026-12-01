@@ -2068,6 +2068,56 @@ symbolic echo, the dual-authority loop — is discarded rather than recorded.
 *(Two corrections, same day: this entry first left the mating pit open and wrote the offerings as
 containment alone. Both are amended above, on your ruling.)*
 
+### 2026-12-01 — "Restoring the land" is spiritual, not physical.
+
+The kingdom era belongs to the sister game, so the premise is not environmental healing: the
+glory returns **with the objects**, and the land's condition is a symptom of *Ichabod*, not a
+wound to be cleaned. No regrown fields, no purified water, no Sonic-Unleashed restoration pass —
+the restoration is a **rite**, and its content is the return of the law and the stones to the
+people who are named by them. **[C]** Recorded in [06](canon/06-story-continuity.md); the
+narrator question that hangs off it is S19 in [07](canon/07-open-questions.md).
+
+### 2026-12-01 — *Irazar* is the Vrak word for the giants.
+
+*ira* (person) + *zar* (above): "person of above." Chosen because it carries both readings at
+once — the thing that came from above, and the thing that stands above — and the second is what
+the Vrak actually saw, since Joshua's spies described the giants as grasshoppers by comparison.
+**[C]** The gloss is **not** "born from above": that is doctrine laid over the word, not what
+the word says, and the canon keeps the two apart. *n'arira* is retired as redundant. Recorded in
+[01](canon/01-vrak-language.md) §10 and §11.
+
+### 2026-12-01 — The quarry: a mine that broke into a sealed tomb, and Hadol's stone is not from it.
+
+The working was cut **for building stone** — galleries and props and chambers emptied by the
+cartload — and it broke into a **tomb that had been sealed for centuries**, then quarried the
+**roof** off the burial chamber. None of that was chosen: the mine was not opened for the tomb,
+and nobody was looking. **[C]** The man inside was **buried** under a **decorated lid** by his
+own people, ages before the Vrak came; the **archaeologists' dig** is what exposed him; the site
+was abandoned when they were killed, and **looting** followed, which is why the lid is gone and
+he is not. **[C]** The Vrak had held the land **better than two hundred years** when he was found
+— *pur Abrak* 200, some fifty-one years before the present, so the discovery is Vrak-era and
+nothing to do with the conquest. **[C]/[I]** Two earlier claims are struck: the miners were not
+his people and did not honour him **[X]**, and the cave birds did not clean the bones **[X]**.
+**Hadol's stone came from nearer workings, not from this quarry** **[C]** — which keeps the town
+ordinary and the quarry a place you travel to. Recorded in [03](canon/03-places.md) and
+S16b of [07](canon/07-open-questions.md).
+
+### 2026-12-01 — Agnemnas' vendetta is slow, unfinished, and remembered in a room under the quarry.
+
+He began killing only **after** he left the confines of the Xyhura priesthood to begin his
+*ascent*, so the murders belong to a man who had already walked out of the system rather than to
+a priest working it from inside. **[C]** The deaths span **a number of years and are still
+occurring** — some of the men are still alive — and each one looks natural or accidental: a fall,
+a fever, a rope that gave, a horse that shied. Every one is dubious enough that the people wonder
+and fear without being able to name why. **[C]** Deep in the abandoned mine he keeps a **memorial
+room**: one pedestal per victim, each holding a single personal thing — a sword, a severed hand,
+a book of prayers — with the row left unfinished, and at the centre the **sixth tablet**, *You
+shall not kill*, with **the gem of the house that keeps it**. **[C]** He takes the thing, not the
+man: an object goes in a bag, where a corpse has to be dug up, carried and explained, and a
+violated grave is the one crime a village never stops discussing **[I]**. The earlier reading that
+he exhumed the bodies is struck **[X]**. Recorded in [02](canon/02-characters.md),
+[03](canon/03-places.md) and [05](canon/05-religion-artifacts-factions.md).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

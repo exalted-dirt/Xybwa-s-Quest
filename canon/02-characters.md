@@ -77,13 +77,30 @@ will never have known him personally.
   than worshipped. To him Xyhura is an impersonal power source. This is the core of him.
 - **Exposure and prophecy.** His pluralism became known among the priests at the temple. One of
   his colleagues then prophesied the power he would obtain.
-- **The crime.** He stole the sacred originals from the temple altar — the laws and the gems
-  belonging to the tribes. The result is the land's *Ichabod*: the glory has departed.
+- **[C] The vendetta (locked 2026-12-01).** The men who killed his parents were never tried and never named; he did not wait for a court. He began killing only after he had decided to leave the confines of the Xyhura priesthood and begin his *ascent* — so the murders are not the work of a priest with a grievance inside the system but of a man who had already walked out of it. **[C]**
 - **[C] No lock was defeated.** He was a priest of standing — Elju's disciple, his pluralism known among the
   priests, his face familiar to every guard in the precinct — so the temple was open to him and the guard
   existed for threats from outside the walls. What the theft required was not cunning but the willingness
   to walk to an altar he had served at. **[I]** That is the stronger shape: nothing dramatic happened, no
   watchman was bribed, no door was broken, and the horror is how ordinary it was.
+- **[C] Slow, methodical, and not finished.** The vendetta is a string of deaths spread across a number of
+  years, and it is **still occurring** when the story opens. None of them looks like a murder: a fall, a
+  fever, a rope that gave, a horse that shied — each one natural or accidental in appearance, and every one
+  dubious enough that the people wonder and are afraid without being able to say of what. **[C]**
+- **[C] The memorial.** In the abandoned quarry mine above Hadol he has built a room: one pedestal for
+  every man of the faction he has killed, each holding a single personal thing — a sword, a severed hand,
+  a book of prayers — and at the centre the sixth tablet, *You shall not kill*, with the gem of the house
+  that keeps it. Nobody is
+  meant to see it. It is a memorial he built for himself. **[C]** See [03](03-places.md).
+- **[I] He takes the thing, not the man.** An object goes in a bag; a corpse has to be dug up, carried
+  across country and explained, and an opened grave is the one crime a village never stops discussing.
+  He is methodical, and stealing a dead man's sword is invisible where stealing the dead man is not.
+- **[I] Some of them are still alive.** The row of pedestals is not finished, and the men who are not
+  on it yet know nothing about it. That is the shape of the fear: the deaths look natural, the survivors
+  cannot prove a pattern, and the one room that holds the proof is a place nobody has any reason to go.
+- **[I] Why nobody has stopped him.** Each death is explicable on its own. The pattern only exists if you
+  line them up and count, and the people who could do that are the people who would have to admit they
+  were his enemies — which, by then, is the one thing nobody wants to be.
 - **[P] The men at the door are still out there.** The guard that night is now a set of ordinary strangers
   Xybwa can meet on the road, each carrying the one small thing he did. See *the witnesses* in
   [06-story-continuity.md](06-story-continuity.md).

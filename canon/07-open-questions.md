@@ -87,6 +87,10 @@ would owe him: a border lord, a pagan temple, the Nodo, a rival faction. That gi
 geography for free, makes every recovery a negotiation or a fight, and explains why the land
 is still in chaos — the objects are now in the wrong hands.
 
+**[C] One is placed, 2026-12-01:** the sixth tablet, *You shall not kill*, with the gem of its
+house, in the memorial room under the quarry — the one he did not give away. That fixes the floor
+of the count: at most nine tablets ever left his hands. See [03](03-places.md).
+
 ---
 
 ## Story
@@ -288,7 +292,7 @@ The quarry is deep, dark, and worked, and it is somewhere else.
 
 **The quarry reading itself stands** — galleries, props, dead ends, and a reason for all those
 emptied chambers. But the temple-stone connection was **my assumption, not in your material**, and
-it is withdrawn as a claim. Nothing says where Hadol's stone came from.
+it was withdrawn as a claim; 2026-12-01 settled it the other way: Hadol's stone is not from this working. The quarry's gift to the story is the murder stone instead — see [03](03-places.md).
 
 **Where it sits is the open question, and the conquest answers it.** Abraknyr is a conquered land
 holding what it holds, tribe by tribe — post-Joshua in shape, with nations never driven out, ground
@@ -309,6 +313,31 @@ would not build the first without you.
 roof is enough, and it is exactly the scale a twelve-year-old can survive. An unexplained giant
 shown early is a promise the story has to keep for the rest of the game, and this one already has a
 slow reveal it is doing properly.
+
+### S16b. The quarry: a mine and a tomb, and why nobody found it **[new, 2026-12-01]**
+
+What is settled about the skeleton is in [03-places.md](03-places.md). The place's own logic is
+settled as of 2026-12-01; the three questions that were open are answered together below, because they answer each other.
+
+1. **Why a mine next to a tomb?** Because nobody put them next to each other. The tomb is older than
+the Vrak by centuries, cut into a mass of rock that the Vrak quarried some two hundred years later.
+Quarries break into tombs — that is how most rock-cut tombs in the world were found — and it needs no
+plan, no discoverer and no conspiracy. **[C]** (locked 2026-12-01)
+2. **Did the mine start because of the tomb?** It should not. A working opened for what is inside it
+is not a mine, it is a robbery with a rock face in front of it, and it spends the accident the
+discovery depends on. **[X]**
+3. **Then how was it hidden for two hundred years?** Three things, none of them clever: the tomb was
+**sealed by design** — plugged, unmarked, no door, which is what a tomb is for; the rock over it was
+**intact**; and the quarrymen were **not looking**. **[C] (locked 2026-12-01) The image that ties all three together:**
+the working took the **roof** off the burial chamber, so he is lying in an open grave with a hole in
+its ceiling — the dream's own phrase, *as if lying there in an excavated grave*, made literal, and the
+reason the crew could put a lamp to him and draw him.
+
+**[C] Settled 2026-12-01: Hadol's stone did not come from this working.** The town and temple were
+built from nearer stone, and that keeps Hadol ordinary. What the working gives the story instead is the
+**murder stone** — the sixth tablet, *You shall not kill*, buried deep in the galleries, at the centre of a memorial room of Agnemnas' own making ([03](03-places.md), [05](05-religion-artifacts-factions.md)). **Also open:** who the Vrak conqueror was (the Joshua-type has no name, and is
+not yet even a slot — the canon has only "the founders," plural and nine generations dead), and
+whether he killed any *irazar* during the campaign.
 
 ### S17. The founding narrative — Abrahamic, not Exodus **[settled 2026-10-31]**
 
@@ -431,6 +460,26 @@ which makes the conversation the dangerous scene and keeps the canon's fight rul
 wanted, put it at the tower and against the animal, where the tactics are already built.
 
 ---
+
+### S19. Is there a narrator? **[new, 2026-12-01]**
+
+You have floated Xybwa as an old man telling the story, with the game as the telling. It is the
+strongest answer yet to *what does the player see at the end*, and it is a structural commitment
+rather than a device.
+
+**[I] What it costs.** A narrated game is a remembered one, and a remembered game has already
+survived: the player's failures arrive pre-forgiven, which softens a story whose whole point is that
+a twelve-year-old can be hurt. It also promises a frame that has to appear more than once or it reads
+as a gimmick.
+
+**[P] The canon-native version, if you want one:** the narrator is a **scribe**, not a voice. The
+canon already has the trade (*garadzar*) and the act — *khad*, to set a thing before someone who is
+not there — and the instrument, the **year-cord**, one knot per year. An old man with a cord is how a
+Vrak tells a life, and the game is the thing he set down.
+
+**[P] The cheapest version that still lands:** no voice-over at all. Open and close on the same small
+image — a hand, a cord, a lamp — and let the last scene be the room the story is being told in. The
+theme lands, the promise is kept once, and nothing has to be cast.
 
 ## Language
 

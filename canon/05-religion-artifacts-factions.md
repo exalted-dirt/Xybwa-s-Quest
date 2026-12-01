@@ -130,10 +130,17 @@ and not to parallel every biblical detail. **[C]**
   speak falsely against your neighbour."* **[P] The ten share one recital and differ in the demand**,
   which is why a tablet found alone in a field can still say whose it is — the opening belongs to the
   document, not to the law. **[I] This is the only one of the ten that is about speech**, and if it is
-  the one Agnemnas hides rather than gives away, it is because it is the law he breaks every day.
+  the one Agnemnas hides rather than gives away, it would be because he breaks it every day. **[X] That
+  reading is retired: the one he keeps is the sixth, and the ninth's placement is open again.**
   **[X] Struck, 2026-11-27: *cached on the witch's hill*.** The hill holds the cursing stone and no
-  tablet — see [03](03-places.md). **[?] Its placement is open again**, and so is whether it is the one
-  he keeps.
+  tablet — see [03](03-places.md). **[?] Still open** — its placement, and whether it is one
+  he hides rather than gives away.
+- **[C] The sixth is written and placed, 2026-12-01.** *"I am Xyhura who brought you into this land.
+  You shall not kill."* **It is the one Agnemnas kept.** Not hidden, not sold, not traded: buried deep
+  in the abandoned quarry above Hadol, at the centre of a memorial room of his own making — the tablet with
+  the gem of the house that keeps the sixth law.
+  The tablet is a monument, not a concealment — the difference between him and a thief, and
+  between a mystery and a confession. **[C]** See [03](03-places.md).
 
 **[?] Tablets versus scrolls.** Your earliest notes had each law on a separate **scroll**;
 you later moved to **tablets**. Both survive in your material — "each law written on a
@@ -149,6 +156,7 @@ Adopt or reject in [07-open-questions.md](07-open-questions.md).
 Gemstones tied to the familial factions, in parallel to the twelve stones of the priestly
 ephod — each tribe with its own stone, its own heritage, its own standing. **[C]**
 
+- **[C] One pair is placed, 2026-12-01.** The sixth law's tablet and the gem of the house that keeps it stand together in Agnemnas' room in the quarry, law and tribe in one object, as the rite displays them. The other nine pairings are not yet named at this level of detail. See [03](03-places.md).
 - Stolen along with the laws. **[C]** The two sets are linked: the gems are how the tribes are
   named, the tablets are what binds them.
 - **[C] The arithmetic is settled, 2026-11-22: twelve houses, twelve stones, ten laws.** **Nine houses guard

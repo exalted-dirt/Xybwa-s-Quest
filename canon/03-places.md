@@ -494,13 +494,21 @@ dangerous only in that a fox is denning in it. The quarry is deep, worked, and d
 not be reachable through the tutorial cave — if it were, the Hollow would stop being the safe place
 the opening needs it to be.
 
-**[P] The plainest reading, and the one that pays.** The labyrinth is a **quarry**. Quarries are
+**[C] The quarry reading, locked 2026-12-01.** The labyrinth is a **quarry**. Quarries are
 ledges, galleries, props and dead ends — they *look* like a maze, and they leave exactly the kind of
 worked-out chambers the dream described.
 
-**[X] The temple-stone link was my assumption and is withdrawn as a claim.** Nothing in the sources
-says the temple's stone came from a quarry at all. It survives only as one possible payoff, and
-only if you later decide the quarry is within hauling distance of Hadol.
+**What the working was, and what it broke into [C] (locked 2026-12-01).** Three things, and they are one story:
+
+- **It was worked for stone.** A building working: ledges, galleries, props, chambers emptied by the cartload. Nobody cut that rock for show, and nobody cut it for a grave. **[C]**
+- **It broke into a tomb that had been sealed for centuries.** The tomb is older than the Vrak by ages, cut into the same mass of rock, plugged and unmarked — which is what a tomb is for. The working reached it from the side and from below, the way workings do, and met a wall that was not rock. **[C]**
+- **It took the roof off the burial chamber.** Not the lid, the *ceiling*. The quarrymen quarried the rock over him away, so he lies in an open grave with a hole in its roof — which is how a lamp could be put to him, and how he could be drawn. **[C]**
+
+**[I] Nobody chose any of that.** The mine did not start because of the tomb: a working opened for what is inside it is a robbery with a rock face in front of it, and it would spend the accident the whole discovery depends on. **[X]** The mine was there for stone, the tomb was there because it had been sealed, and the two met because quarries meet tombs.
+
+**[C] Hadol's stone did not come from here (locked 2026-12-01).** The town and the temple were
+built from nearer workings, and the quarry's own stone went into the settlements and fields around
+it, not into the ford. That keeps Hadol ordinary, and it keeps the quarry a place you travel to rather than a hole in the town's own cellar. **What the quarry gives the story instead is not masonry.**
 
 **[?] Where it sits.** Undecided. The post-Joshua shape of the conquest gives it three natural
 addresses, and they produce very different places:
@@ -522,9 +530,46 @@ powers behind false gods, and a giant's bones are the sort of thing a priest wou
 exorcise, or bury and never mention. **(ii)** is the richer one, and it also explains why the story would
 be told in whispers.
 
+**What is settled about him [C] (2026-12-01).** Your account, and it settles the posture and the
+opening of the grave:
+
+- **He was buried.** Not a body left where it fell. **[C]**
+- **A decorated lid was laid over him** by his own people, ages before the Vrak came. **[C]**
+- **The archaeologists exposed him.** The dig is what opened the grave — no animal, no weather, no
+  accident of time. **[C]** *(An earlier note of mine, that the cave birds had cleaned the bones,
+  is withdrawn: **[X]**.)*
+- **Then the site was abandoned**, when the parents were killed, and **looting followed**. That is
+  why he lies there uncovered and still mostly undisturbed: the lid went, the man did not. **[C]**
+- **The Vrak had held the land better than two hundred years when the site was found** — so the
+  discovery is recent, Vrak-era, and nothing to do with the old conquest. **[C]**
+- **[I] The arithmetic places it.** Two hundred years of possession is about *pur Abrak* 200, some
+  fifty-one years before the present and within a year or two of the dig Agnemnas' parents died at.
+  The place was found by them.
+
+**[P] Who he was.** An ancient champion of the peoples the Vrak dispossessed, enshrined by his own
+people long before the Vrak came — older than the conquest, since the conquest is at most two hundred
+and fifty years old and he is not.
+
+**[X] Withdrawn: that the miners were his people, or honoured him.** You are right that it need not
+follow. The quarrymen broke into the chamber without knowing what they had opened, and nothing about
+the working has to belong to the man inside it.
+
 **[I] Where it belongs in play.** An unexplained giant in act one is a promise the game then has to
 keep for twenty hours. The quarry is not the tutorial's cave either: the Hollow carries act one
 alone, on a fox and a thin roof, and the worked dark can wait for the act that can answer for it.
+
+**What is actually down there now [C] (locked 2026-12-01).** Not the giant — he is the tomb's, and the tomb sits at the top of the working. Below him, deep in the abandoned galleries, Agnemnas has made a room of his own:
+
+- **The murder stone is in it.** One of the ten tablets, *You shall not kill*, carried out of the temple with the rest twelve years ago and then not sold, not traded, not parceled out to a border lord. Buried deep in the worked dark. **[C]**
+- **So are his dead — as things, not as bodies.** Every man of the faction that killed his parents has a pedestal in that room, and on it a single personal thing: the sword of one, the severed hand of another, a book of prayers from a third. The man himself was left where he fell and buried by his own people. **[C]** *(An earlier note of mine — that he exhumed the corpses and laid them out — is withdrawn: **[X]**.)*
+- **[I] Why things and not corpses.** A sword goes into a saddlebag. A body has to be dug up, carried across country, and explained, and a violated grave is the one crime a village never stops talking about — which is exactly the attention he cannot afford while men are still alive to notice it. **[I]** The room also stays a room, and that matters to a man who was a priest: it is a **relic display**, built the way a temple builds one, and that is the shape his grief takes.
+- **[I] The row is not finished.** A few pedestals at the end stand empty and waiting, because the men they belong to are still alive. Nothing marks which is which except where the row stops.
+- **The centre is the tablet and the gem.** Not a plinth: the sixth law and **the stone of the house that keeps it**, paired the way the annual rite pairs them — law and tribe, one above the other, in the middle of the room, with every man who proves the law standing around them. **[C]**
+- **[I] Which makes the room a claim, not only a monument.** He did not take a law and leave the tribe; he took the house's law and the house's name in one gesture, and set them where he could look at both. He is not hiding the law from the world — he has built a court with himself as its only member, and arranged the evidence for a trial that will never be held. **[I]**
+- **[I] And it names the house, to anyone who can read a gem.** Which of the nine houses held the sixth law is a thing the town may no longer be able to check, since the stones went out of the temple with the tablets twelve years ago. That is the sort of detail Aliton would notice and nobody else would.
+- **The order of the finds is the story's own argument.** A player who goes deep enough meets the giant first, in a robbed grave with the roof off, and thinks the place is about an old world. Then the galleries keep going down, and the place turns out to be about the new one. **[I]**
+
+**Why there [I].** He has no grave of his parents — nothing was ever returned — so he visits the hole instead of a stone. Making the place where they died the place where he keeps his account is the only funeral he was ever able to hold, and it is the reason the tablet is not simply hidden somewhere no one would look.
 
 ## The raptors' hollow **[P]** — across the river
 

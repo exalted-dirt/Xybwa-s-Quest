@@ -14,6 +14,19 @@ Many in Abraknyr grieve what their country has become. Their repentant prayers a
 with a boy: Xybwa, twelve years old, called as the judges were called, to go out and bring the
 laws and the gems home.
 
+**"Restoring the land" is spiritual, not physical [C] (2026-12-01).** Nothing about the country
+heals: there is no blight to lift, no soil to mend, no zone that turns green when the player is done
+with it. What left was the **glory** — the premise's own *Ichabod* — and what comes back is the
+glory, carried by the objects that were taken. So the regathering of the ten laws and the twelve gems
+is not the means to the restoration; it **is** the restoration, and the ending is a rite rather than
+a cleanup.
+
+**[I] The rule is worth writing down because the instinct runs the other way**, and any quest that
+mends the world physically has quietly replaced the story's claim with a metaphor for a resource. What
+the player should see change is the temple, the rite, the stones and the behaviour of people — not
+the terrain. What the player sees *at the end* is still open; see S19 in
+[07-open-questions.md](07-open-questions.md).
+
 ## Themes **[C]**
 
 - **Faithfulness versus technique.** Whether the holy is a Person to be obeyed or a force to

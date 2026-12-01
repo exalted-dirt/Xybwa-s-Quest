@@ -871,6 +871,7 @@ nobody stopped him: it sounds like a proverb, and a proverb is not a heresy.
 
 | **Tal** | **he answers** | a **verb used as a name**, which is how a title becomes one — the god of the witch's hill, said over the fire every year in a liturgy that can no longer translate it ([05](05-religion-artifacts-factions.md)). **[P] The verb died outside the formula and the name outlived it**; not a proper name at all, since the Vrak never inherited the god's own |
 | **mor** | **dread, terror** | the gap the lexicon had: **no word for fear at all** — *xyb'nif* carries anger and lust, *arira* carries the grave, and nothing carried dread. **[P] A hill-country word, younger than the fear it names**, which spread with the animal that caused it; the diminutive **morwa**, "little terror," is what Minas calls the thing on the tower (03, 04) |
+| **irazar** | **a giant; the giants** — literally **"person of above"**; pl. *nairazar* (ee-rah-ZAHR) | *ira* (high, above — and also the sky, §8) + *zar* (person), modifier first, built exactly like *koorzar* and *nifzar*. **[C] Adopted 2026-12-01.** It says two things, and they are the same word: **tall**, and **from above** — because *ira* is both the height and the sky, so a Vrak can hear either, and which one he hears tells you about the Vrak and not about the giant. **What the word does not say is *fallen*:** no Vrak root carries that, so the fall is doctrine laid over the word rather than something it means — *they were above and they are in the ground now*, which is the faith's paradox and not the morphology's. **[I] It costs nothing to let both readings stand**, since the scripture for the feeling is the scouts' report — *we were like grasshoppers* — and a word that means both "high" and "of the sky" is already saying it. *Irazar* is a **class and a people**, not one man: one of them is *zar irazar*, "a person of the giants" (03, 05) |
 
 **Still needed, no proposal from me:** glory (unless *makireen* carries it), kingdom, city,
 door/gate, key, name (as such), witness, demon, spirit-of-a-false-god, king, war, peace, bread,
@@ -896,6 +897,6 @@ KAHN · nah-KAHN · NAHT · nah-NAHT · naht-KAHP *(the beast, written Nat-kap)*
 gah-RAHD · nah-gah-RAHD · YAHM · yahm-YAHT · yah-MEET · nah-yah-MEET ·
 SAHB · nah-SAHB · sahb-NEEF · GOHL · SAHB-gohl · nah-GOHL ·
 gah-RAH-du · gar-DU · ga-RAHD-zar · gar-ZAHR · SOOR · su-RAK · NEER-soor ·
-DOOB · MOR · MOR-wah
+DOOB · MOR · MOR-wah · ee-rah-ZAHR · nah-ee-rah-ZAHR
 
 **[?]** I have guessed at six of these. Correct them once and they go in this table for good.

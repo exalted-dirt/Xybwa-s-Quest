@@ -674,12 +674,33 @@ in the mouths of his own following, because a war-band does not wear down its ow
 (*pur Xyhurak*, "those of Xyhurak"); and **Xukap** everywhere else, and then in history,
 because the street grinds a name to what fits in a shout. The order runs from written to
 spoken, not from false to true — but the three are not equal in information, and only the
-long one still carries the sentence. **The worn form is not to be glossed.** *Xu-* is not a
+long one still carries the sentence. **Truncation is ordinary; invention is not.** *Xu-* is not a
 root and *Xukap* is not a compound; a later hand that "recovers" a meaning for it would be
 rebuilding a gloss to keep a word alive, which is the one thing this section forbids. **[I]**
 And the Hebrew ear will hear *Ya'aqob*, glossed "he grasps the heel": the resonance is a real
 accident of two languages naming a man for what his hands do, and it should stay an accident —
 no patriarch, no ladder, no wrestling.
+
+**[C] And the truncation itself is not a defect, 2026-12-01.** A theophoric name sheds its divine element
+faster than it sheds anything else, and it does so licitly: Hebrew closes *-yahu* to *-iah* and lets *Yah*
+stand alone in poetry, and the Vrak already do the same — *xyhu* wears to the breath *ha-* in **Hadol**, the
+town the story happens in, whose formal doublet is *Xyhudol*. So *Xukap* keeping almost none of *Xyhura* is the
+expected direction of travel, not a thing to be argued away. What has to hold up is the **progression**, which
+is why it is written out:
+
+| Step | Form | What happened |
+|---|---|---|
+| 1 | **Xyhurakap** | the sentence, as a scribe writes it: *zhee-hoo-rah-KAHP* |
+| 2 | **Xyhurkap** | the medial short vowel syncopates: *-ra-* goes, as it does in any fast compound |
+| 3 | **Xyhukap** | *r* drops before the stop, which is the one step with no second example in the lexicon yet **[?]** |
+| 4 | **Xukap** | the divine element reduces to *xu-*: *y* and *h* collapse into the *zh*, as *xyhu* → *ha-* in Hadol; final *-kap* slackens to *-kup* in rapid speech |
+
+Steps 2 and 4 are the kinds of change the language already shows elsewhere — syncope in compounds, aphesis in
+*Vrak* < *abrak*, and the god's name worn to a breath in the town's own name. Step 3 is the only one that
+needs a second witness **[?]**: either find another *r*-before-stop reduction in the lexicon, or accept it as
+the single shortcut in the chain. **None of this licenses reading the worn form**: *Xu-* is not a root and
+*Xukap* is not a compound, so the reading stays *Xyhurakap*'s, and a later hand that "recovers" a meaning for
+*xu-* is rebuilding a gloss to keep a word alive.
 
 **[C] The houses are named for men, 2026-12-01.** All twelve houses carry a **progenitor's given name**, which
 means every house name is a *parental* sentence before it is an institutional one — a hope spoken over an

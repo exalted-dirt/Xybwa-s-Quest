@@ -2142,7 +2142,10 @@ scavenged when it is not. Recorded in [04](canon/04-fauna-flora/cave-owl-arnat.m
 hand; to grasp), worn the way *Yamyat* wore to *yamit*; the whole conquest in one name. Three registers
 survive: the scribes keep the sentence, the temple and his own men keep *Xyhurak*, and the street — and
 then history — wears the man to *Xukap*. The worn form carries **no reading of its own** and is never to
-be glossed (the Hebrew ear hears *Ya'aqob*; that stays an accident). His following
+be glossed (the Hebrew ear hears *Ya'aqob*; that stays an accident). **[C] And the truncation itself is ordinary,** not a
+propriety problem: a theophoric name sheds its divine element first (*xyhu* → *ha-* in Hadol; Hebrew *-yahu* →
+*-iah*, and *Yah* alone in poetry), so the test is the stepwise progression of the phonetics, tabulated in
+[01](canon/01-vrak-language.md) §9. His following
 keep the *whole* form — *pur Xyhurak*, a syllable from *purxyhura*, "those of Xyhura"; **[I]** that is the claim he was
 making, and the likely reason later tradition keeps "the founders" and not the man. Recorded in
 [01](canon/01-vrak-language.md) §9 and [03](canon/03-places.md). Whether he killed any *irazar*

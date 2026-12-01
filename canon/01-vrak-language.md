@@ -273,7 +273,38 @@ box: anything that inserts by code can reproduce U+10904 without the original fi
   (*Zuk*, *Isufris*, *Isaksud*), and its principle is **syllabic** — a glyph carries its vowel and
   syllables run together — so a name is not spelled letter by letter. Nothing has yet spelled
   *Xybwa*, *Abraknyr* or *Hadol* in the script, and doing it properly needs that rule written down
-  first. Flagged, not guessed.
+  first. **[C] One name is now spelled — *Xukap*, four lines below — and it demonstrates the rule.**
+  *Xybwa*, *Abraknyr* and *Hadol* remain unspelled. Flagged, not guessed.
+
+### Xukap, in the signs **[C]** — 2026-12-01
+
+You spelled it: **⋈ ⵇ ᐸ 𝄫** — *zhi · uk · ka · pa*, four letters, no space between them.
+
+| | ⋈ | ⵇ | ᐸ | 𝄫 |
+|---|---|---|---|---|
+| letter | **zhi** | **uk** | **ka** | **pa** |
+| code point | U+22C8 | U+2D47 | U+1438 | U+1D12B |
+| reads | *zhi* — the *x*, as in Xyhura | *uk* — a *k* **closing** | *ka* — a *k* **opening** | *p* |
+
+Read exactly as written it is *zhi-uk-ka-p*. Said across a room it is **zhu-KUP**, and both are the same
+four signs:
+
+- **zhi + uk → zhuk.** The vowel of *zhi* is unstressed, and an unstressed Vrak vowel is **deleted**, never
+  reduced (§2) — so *zhi-uk* runs together as *zhuk*. Nothing consonantal is lost: **the consonant of the
+  god's syllable is still on the page**, which is why the name still reads as His even in the mouth that has
+  eaten the vowel. A written name keeps what a shouted one drops, and that is not a defect of the spelling —
+  it is what writing is for.
+- **ka + p → kup.** *ka* keeps its *k* to open the last syllable, the bare *p* closes it, and the vowel
+  between them goes slack in a name the street says twice a day.
+- **And the two *k* letters are doing their actual job here.** *zhi-uk* closes on one *k* and *ka-p* opens on
+  the other, so the word is written with two different letters for the same sound and spoken as one
+  *zhuk-kap*. That is the positional rule (§3) not as a curiosity but as the reason a worn name can still be
+  read aloud correctly by someone who has never heard it said.
+
+**[I] And the sign is written without the capitalization mark.** △ belongs before names of royalty, nobility
+or deity, and *Xukap* was none of the three — so the man whose name sounds like the Creator's is written on the
+page as a common noun and left to be read that way. That is the priesthood filing him down, made visible: the
+consonant is all they could not remove.
 
 ### Writing a number
 
@@ -721,7 +752,7 @@ the priestly one are named for their fathers; the two that guard the crossing ar
 | **Abraknyr** | abrak + nyr | "crossed river" / river-crossed land |
 | **Vrak** | < abrak | "the crossed," worn to slang |
 | **Xyhurak** | Xyhurakap → Xyhurak | "Xyhura grasps" — the conqueror; *Xyhura* + *kap* (a hand; to grasp). A sentence worn down to a name: the conquest is what he is called. **The formal form:** scribes write *Xyhurakap*, and the men who follow him say *Xyhurak* |
-| **Xukap** | Xyhurak → Xukap | the same man in every street mouth, **zhu-KUP** — two syllables with the sentence gone out of them. *Xukap* has **no reading of its own**: the reading is *Xyhurakap*'s, and inventing one for the worn form is the exact mistake this section exists to prevent |
+| **Xukap** | Xyhurak → Xukap | the same man in every street mouth, **zhu-KUP** — two syllables with the sentence gone out of them. *Xukap* has **no reading of its own**: the reading is *Xyhurakap*'s, and inventing one for the worn form is the exact mistake this section exists to prevent. **In the script: ⋈ⵇᐸ𝄫**, *zhi-uk-ka-p* — see §3 |
 | **Nifkhad** | nif + khad | "a life laid open" — a father's and mother's name over a newborn, meaning *nothing is closed to him yet*; the founder of the sixth house. His house reads the same roots as **"the life set before,"** which is the sixth law. Two senses, one verb, and neither invented |
 | **Agnemnas** | agne + minas | "lost memory" — the knowledge his parents hunted, and the parents he cannot remember |
 | **Tipherac** | tipha + prach | "beautiful flower" |

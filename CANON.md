@@ -2212,6 +2212,23 @@ crossing are named for the crossing.
 
 Recorded in [05](canon/05-religion-artifacts-factions.md), with the room's lamp in [03](canon/03-places.md).
 
+### 2026-12-01 — *Xukap* in the signs: ⋈ⵇᐸ𝄫.
+
+**The spelling [C].** Four letters, *zhi · uk · ka · pa* — **zhi** U+22C8, **uk** U+2D47, **ka** U+1438, **pa**
+U+1D12B — read as written *zhi-uk-ka-p*, said across a room **zhu-KUP**. The first canon name spelled under the
+script's syllabic principle, which until now was stated but never demonstrated.
+
+**Why the two readings are one word [C].** Unstressed *zhi* loses its vowel before the next one — Vrak deletes an
+unstressed vowel rather than reducing it — so *zhi-uk* runs to *zhuk*; *ka* opens the last syllable and the bare
+*p* closes it. **The god's consonant stays on the page after the mouth has eaten its vowel**, which is why a
+shouted street name still reads as His.
+
+**And no capitalization mark [I].** △ belongs to royalty, nobility and deity; the conqueror was none of the
+three, so the name that sounds like the Creator's is written as a common noun. The priesthood filing him down,
+visible on the page.
+
+Recorded in [01](canon/01-vrak-language.md) §3 (*Xukap, in the signs*) and §9.
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

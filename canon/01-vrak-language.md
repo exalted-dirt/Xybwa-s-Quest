@@ -301,6 +301,10 @@ four signs:
   *zhuk-kap*. That is the positional rule (§3) not as a curiosity but as the reason a worn name can still be
   read aloud correctly by someone who has never heard it said.
 
+**And the missing syllable is not a corruption.** Vrak spelling follows sound (§3, *Spelling follows sound*), so
+a name can stand on stone without the syllable a mouth has already dropped, and a second spelling of the same
+name is not an error to be reconciled — the script records a voice, and there is more than one voice.
+
 **[I] And the sign is written without the capitalization mark.** △ belongs before names of royalty, nobility
 or deity, and *Xukap* was none of the three — so the man whose name sounds like the Creator's is written on the
 page as a common noun and left to be read that way. That is the priesthood filing him down, made visible: the
@@ -723,13 +727,13 @@ is why it is written out:
 |---|---|---|
 | 1 | **Xyhurakap** | the sentence, as a scribe writes it: *zhee-hoo-rah-KAHP* |
 | 2 | **Xyhurkap** | the medial short vowel syncopates: *-ra-* goes, as it does in any fast compound |
-| 3 | **Xyhukap** | *r* drops before the stop, which is the one step with no second example in the lexicon yet **[?]** |
+| 3 | **Xyhukap** | *r* drops before the stop — the syllable the sign-spelling already does without (⋈ⵇᐸ𝄫, §3), and it needs no witness |
 | 4 | **Xukap** | the divine element reduces to *xu-*: *y* and *h* collapse into the *zh*, as *xyhu* → *ha-* in Hadol; final *-kap* slackens to *-kup* in rapid speech |
 
 Steps 2 and 4 are the kinds of change the language already shows elsewhere — syncope in compounds, aphesis in
-*Vrak* < *abrak*, and the god's name worn to a breath in the town's own name. Step 3 is the only one that
-needs a second witness **[?]**: either find another *r*-before-stop reduction in the lexicon, or accept it as
-the single shortcut in the chain. **None of this licenses reading the worn form**: *Xu-* is not a root and
+*Vrak* < *abrak*, and the god's name worn to a breath in the town's own name. Step 3 needs no witness,
+because Vrak spelling follows sound (§3): a scribe writes what he hears, so one name may stand on stone in
+two spellings and nobody has to decide which is right. **The demand for a second witness is withdrawn [X].** **None of this licenses reading the worn form**: *Xu-* is not a root and
 *Xukap* is not a compound, so the reading stays *Xyhurakap*'s, and a later hand that "recovers" a meaning for
 *xu-* is rebuilding a gloss to keep a word alive.
 

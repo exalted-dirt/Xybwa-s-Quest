@@ -2245,6 +2245,15 @@ father, and some of those fathers were named in sorrow.**
 Recorded in [01](canon/01-vrak-language.md) §9, [05](canon/05-religion-artifacts-factions.md) (the gateway
 tribes), and [02](canon/02-characters.md) (Agnemnas).
 
+### 2026-12-01 — A phonetic script makes alternate spellings ordinary.
+
+**The r-loss needs no witness [C].** Vrak spelling follows sound, so *zhi-uk-ka-p* on the page is not evidence
+about a sound-law — it is one hand writing what it heard. Alternate spellings are therefore **ordinary**, not
+corruptions, and the demand for a second example of *Xyhurakap* → *Xyhukap* is withdrawn **[X]**. What still
+cannot be done is reading a meaning into the worn form: the reading stays the long form's.
+
+Recorded in [01](canon/01-vrak-language.md) §3 and §9.
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

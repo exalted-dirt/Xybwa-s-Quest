@@ -294,9 +294,9 @@ The quarry is deep, dark, and worked, and it is somewhere else.
 emptied chambers. But the temple-stone connection was **my assumption, not in your material**, and
 it was withdrawn as a claim; 2026-12-01 settled it the other way: Hadol's stone is not from this working. The quarry's gift to the story is the murder stone instead — see [03](03-places.md).
 
-**Where it sits is the open question, and the conquest answers it.** Abraknyr is a conquered land
+**[C] Where it sits, settled 2026-12-01:** in the mountains inside the ground of the tribe that keeps the sixth law — see [03](03-places.md). The three addresses below are retired **[X]** and kept as the reasoning that was on the table. Abraknyr is a conquered land
 holding what it holds, tribe by tribe — post-Joshua in shape, with nations never driven out, ground
-never walked, and places everybody can name and nobody has searched. So the quarry has three
+never walked, and places everybody can name and nobody has searched. So the quarry had three
 addresses: **(a)** an old working inside held territory that every child knows and no adult enters;
 **(b)** ground in the gaps, claimed on a map and never taken; **(c)** somewhere unnamed. (a) is
 cheapest and the most frightening, because the danger is already local gossip; (b) is an expedition,
@@ -335,9 +335,10 @@ reason the crew could put a lamp to him and draw him.
 
 **[C] Settled 2026-12-01: Hadol's stone did not come from this working.** The town and temple were
 built from nearer stone, and that keeps Hadol ordinary. What the working gives the story instead is the
-**murder stone** — the sixth tablet, *You shall not kill*, buried deep in the galleries, at the centre of a memorial room of Agnemnas' own making ([03](03-places.md), [05](05-religion-artifacts-factions.md)). **Also open:** who the Vrak conqueror was (the Joshua-type has no name, and is
-not yet even a slot — the canon has only "the founders," plural and nine generations dead), and
-whether he killed any *irazar* during the campaign.
+**murder stone** — the sixth tablet, *You shall not kill*, buried deep in the galleries, at the centre of a memorial room of Agnemnas' own making ([03](03-places.md), [05](05-religion-artifacts-factions.md)). 
+**[C] And the conqueror is named, 2026-12-01:** ***Xyhurak***, written *Xyhurakap*, "Xyhura grasps" — see [01](01-vrak-language.md) §9 and [03](03-places.md). **Still open:** whether he killed any *irazar* during the campaign, and
+what later tradition did with the name — the canon has only "the founders," plural and nine generations dead. The
+quarry's ground is settled; the man's place in the temple's account is not.
 
 ### S17. The founding narrative — Abrahamic, not Exodus **[settled 2026-10-31]**
 

@@ -25,6 +25,7 @@ map each time the player returns.
 | The swamp centipede **[C]** — **dakar**, the bowl strider | `swamp-centipede-dakar.md` |
 | The feather-hand **[C]** — **Natkap** | `feather-hand-natkap.md` |
 | The carrion bird **[C]** — **Gorkan**, the dark wing | `carrion-bird-gorkan.md` |
+| The bald cave owl **[C]** — ***Arnat***, the unplumed | `cave-owl-arnat.md` |
 | The yamit **[C]** — the sea-barb: a hedgehog built like a sea cow | `yamit.md` |
 | Rats **[C]** — **khol** | `rats-khol.md` |
 | Koorog **[C]** | `koorog.md` |

@@ -606,6 +606,7 @@ Everything here is **[C]** unless marked.
 | **gorkan** | "dark wing" — the raven-like carrion bird, and the courier bird of the temple's post; *gor* + *kan* (wing, the bird class); pl. *nagorkan* **[C]** |
 | ker | horn; a horn, a hard point (kehr) — **new root [C]**, the word the lexicon had for nothing horned |
 | **kersab** | "horn-beast" — the horn-back; *ker* + *sab* (hide, the beast), so it describes and classifies in one word; pl. *nakersab* **[C]** |
+| **arnat** | "unplumed" — the bald cave owl; written ***arnatkan***, "unfeathered wing," and worn to *arnat* in every mouth; pl. *narnat* (ar-NAHT). *ar-* (not) + *nat* (plumage) + *kan* (wing, the bird class). Named for the one bare part of it **[C] 2026-12-01** |
 
 ### Built things
 
@@ -672,6 +673,7 @@ one is correct is not a question the language asks.
 | **Xyhura** | xyhuk + xyhu + xyhur | "was, is, will be" |
 | **Abraknyr** | abrak + nyr | "crossed river" / river-crossed land |
 | **Vrak** | < abrak | "the crossed," worn to slang |
+| **Xyhurak** | Xyhurakap → Xyhurak | "Xyhura grasps" — the conqueror; *Xyhura* + *kap* (a hand; to grasp). A sentence worn down to a name: the conquest is what he is called |
 | **Agnemnas** | agne + minas | "lost memory" — the knowledge his parents hunted, and the parents he cannot remember |
 | **Tipherac** | tipha + prach | "beautiful flower" |
 | **Aliton** | alu + etan, with *alith* sounding underneath | "strong oak," truth by ear |
@@ -897,6 +899,7 @@ KAHN · nah-KAHN · NAHT · nah-NAHT · naht-KAHP *(the beast, written Nat-kap)*
 gah-RAHD · nah-gah-RAHD · YAHM · yahm-YAHT · yah-MEET · nah-yah-MEET ·
 SAHB · nah-SAHB · sahb-NEEF · GOHL · SAHB-gohl · nah-GOHL ·
 gah-RAH-du · gar-DU · ga-RAHD-zar · gar-ZAHR · SOOR · su-RAK · NEER-soor ·
-DOOB · MOR · MOR-wah · ee-rah-ZAHR · nah-ee-rah-ZAHR
+DOOB · MOR · MOR-wah · ee-rah-ZAHR · nah-ee-rah-ZAHR ·
+zhee-HOO-rak · zhee-hoo-rah-KAHP · ar-NAHT · ar-NAHT-kahn · nar-NAHT
 
 **[?]** I have guessed at six of these. Correct them once and they go in this table for good.

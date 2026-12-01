@@ -335,6 +335,8 @@ and it is the single most useful thing about the migration: it makes the foundin
 - **[I] Two phases, not one event.** The traverse was slow movement among nations; the conquest came
   afterwards, tribal and uneven and post-Joshua. The neighbors remember the first as migration and the
   second as theft. The Vrak remember them as one thing — the promise, and then its keeping.
+- **[C] The conquest has a name on it, 2026-12-01.** The man the Vrak remember as the one who took the land is ***Xyhurak*** — written *Xyhurakap*, **"Xyhura grasps,"** worn in every mouth to *Xyhurak*. The name is a sentence and the sentence is the conquest: they do not say he conquered, they call him what the grasping was. See [01](01-vrak-language.md) §9.
+- **[I] And the wearing is the politics.** His following are *pur Xyhurak*, "those of Xyhurak" — one worn syllable from *purxyhura*, "those of Xyhura." That is the claim he was making without making it, and it is the likeliest reason later tradition keeps "the founders" in the plural and not the man: a name that close to the Creator's is a name a priesthood files down.
 - **[I] The route is archaeology.** Wells, cairns, and graves, cut and dug by people who did not know
   whether they were coming back. It is also how the neighbors know exactly which direction the Vrak
   came from, and one of the few facts both sides agree on. A group that left no trace would leave the
@@ -510,16 +512,19 @@ worked-out chambers the dream described.
 built from nearer workings, and the quarry's own stone went into the settlements and fields around
 it, not into the ford. That keeps Hadol ordinary, and it keeps the quarry a place you travel to rather than a hole in the town's own cellar. **What the quarry gives the story instead is not masonry.**
 
-**[?] Where it sits.** Undecided. The post-Joshua shape of the conquest gives it three natural
-addresses, and they produce very different places:
+**[C] Where it sits (locked 2026-12-01).** In the **mountains**, inside the territory of the tribe that keeps the **sixth law** — near enough to Hadol to walk out to and back, far enough that it is not the town's own cellar. Hadol sits at the centre of the land, so that house's ground runs up into the near mountains, and the quarry is the sixth house's ground before it is anyone else's. **[C]** The irony is the point: the law against killing is kept in the earth of the house that keeps it.
 
-- **(a) An old working inside held territory** that everybody knows about and nobody has searched.
-  Cheapest, most medieval, and the most frightening: children dare each other to go in.
-- **(b) A place in the gaps** — ground claimed on somebody's map and never taken, where the mining
-  is older than the claim and older than the language that renamed it.
-- **(c) Somewhere nobody names at all** — found, not known. The most work, the least grounded.
+**The three old addresses are retired [X].** Each described a quarry that could be anywhere; the tribe's ground buys more than the freedom did, and each is kept only as what it would have cost:
 
-Also undecided: **who** worked it, and whether the mining is older than the town.
+- **[X] (a)** an old working everybody knows and nobody searches — cheap and familiar, and its familiarity survives: the town can name the place.
+  It was the cheapest of the three, and the most frightening, because the danger would have been local gossip.
+- **[X] (b)** ground in the gaps, claimed on a map and never taken — retired: this quarry is inside a holding, older
+  than the claim on it, and named in a language that came after it.
+- **[X] (c)** somewhere unnamed — retired: it has a place on a map and owes its tribe a name.
+
+**[C] The hands were Vrak, and the working is older than the town.** It was cut and emptied by Vrak quarrymen long before the dig of fifty-odd years ago, and Hadol was built from nearer stone while this working was already old. **[C]** **[I]** Whether the house hired the gangs or cut it with its own men is not settled and does not need to be.
+
+**[?] The tribe's name is yours to give.** The ground is now referenced by its keeper, so the canon needs one; until then it is "the sixth house."
 
 **[?] The skeleton is the question.** How tall, human in what proportion, laid out or fallen, alone
 or one of several, and does anybody in Hadol know it is down there? Two directions, and they are not
@@ -570,6 +575,10 @@ alone, on a fox and a thin roof, and the worked dark can wait for the act that c
 - **The order of the finds is the story's own argument.** A player who goes deep enough meets the giant first, in a robbed grave with the roof off, and thinks the place is about an old world. Then the galleries keep going down, and the place turns out to be about the new one. **[I]**
 
 **Why there [I].** He has no grave of his parents — nothing was ever returned — so he visits the hole instead of a stone. Making the place where they died the place where he keeps his account is the only funeral he was ever able to hold, and it is the reason the tablet is not simply hidden somewhere no one would look.
+
+**[C] The visit comes first (locked 2026-12-01).** Agnemnas' mourning visit is placed **very early in Xybwa's Quest — before any of the boy's exploits, before the first artifact**, and before anyone has told Xybwa who this man is. He goes out to see a grave and finds a man standing at a hole instead. **[C]** It is a cheap scene and it is the whole story in one image: the antagonist is introduced grieving, at a grave he cannot visit properly, with no reason yet for the boy to be afraid of him.
+
+**[C] The vault is found late (locked 2026-12-01).** The murder stone and the memorial room are discovered **much further down the timeline**; the two beats are deliberately far apart. A boy can stand in that quarry in the first hours and learn nothing about what is under him, and the descent into the room comes much later, when there is enough of the man for the room to mean something. **[C]** The spacing is the design: the early visit plants a person, and the later discovery cashes him in.
 
 ## The raptors' hollow **[P]** — across the river
 

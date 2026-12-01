@@ -2118,6 +2118,33 @@ violated grave is the one crime a village never stops discussing **[I]**. The ea
 he exhumed the bodies is struck **[X]**. Recorded in [02](canon/02-characters.md),
 [03](canon/03-places.md) and [05](canon/05-religion-artifacts-factions.md).
 
+### 2026-12-01 — The quarry's ground, the visit, the vault, the owl, and the conqueror's name.
+
+**Ground [C].** The dig, the working and the room under them sit in the **mountains inside the
+territory of the tribe that keeps the sixth law**, near Hadol, which is at the centre of the land —
+so the law against killing is kept in the earth of the house that keeps it. The three older addresses
+are retired **[X]**. The hands were Vrak and the working is older than the town **[C]**. The tribe's
+own name is still yours to give. Recorded in [03](canon/03-places.md) and S16 of
+[07](canon/07-open-questions.md).
+
+**Timing [C].** Agnemnas' visit to the hole is placed **very early in Xybwa's Quest, before any of
+the boy's exploits and before the first artifact**; the murder stone and the memorial room are found
+**much further down the timeline**. The two beats are deliberately far apart — an early grave with a
+man standing at it, and a late descent into the room he built.
+
+**The owl [C].** ***Arnat***, written *arnatkan*, "unfeathered wing" — *ar-* (not) + *nat* (plumage)
++ *kan* (wing, the bird class). A bald-headed carnivorous cave owl, nocturnal, taking live small prey
+and never carrion, whose pellets are the trace a tracker reads and the thing that makes a place look
+scavenged when it is not. Recorded in [04](canon/04-fauna-flora/cave-owl-arnat.md), with the name in
+[01](canon/01-vrak-language.md) §8 and §11.
+
+**The conqueror [C].** ***Xyhurak***, written *Xyhurakap*, **"Xyhura grasps"** — *Xyhura* + *kap* (a
+hand; to grasp), worn the way *Yamyat* wore to *yamit*; the whole conquest in one name. His following
+are *pur Xyhurak*, a syllable from *purxyhura*, "those of Xyhura"; **[I]** that is the claim he was
+making, and the likely reason later tradition keeps "the founders" and not the man. Recorded in
+[01](canon/01-vrak-language.md) §9 and [03](canon/03-places.md). Whether he killed any *irazar*
+remains open.
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

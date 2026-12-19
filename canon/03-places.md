@@ -397,6 +397,18 @@ phrasing, but it is the only geography the hometown file gives, and it is worth 
 Hadol in a bowl, explains why the pilgrimage road matters, and gives the Hollow somewhere to
 be. **[?]** Which range, and whether the town sits in a pass.
 
+**Where Hadol sits — the hub and the spokes [P].** Hadol is the hub of Abraknyr: the temple sits
+at the center of the land, and the tribal country lies around it as a wheel. The priestly house is
+the one house with no land, and the one that holds the center — its precinct, its fields and the
+roads that meet there. The nine law-houses are the nine spokes, each with its chapel in its own
+country. The two gateway houses stand at the rim, at the ford where the road leaves the nation,
+one to the north and one to the south. The spokes are pilgrimage roads, not lines drawn on the
+ground: the borders between them follow natural features — ridges, river bends, treelines — while
+each road runs from its own chapel inward to the temple. The trench cuts across the spokes like a
+chord, because it is older than they are. The desert is the northern wedge: the one region nobody
+lives in, with Atun's Monument on the fringe of its badlands. Hadol's bowl sits just south of it,
+divided from the sand by the mountains that surround the town.
+
 **The town, as furnished in `Xybwa's hometown.rtf` [P].** That file is almost entirely Copilot's
 generic medieval-town survey, so treat this as a shopping list rather than canon:
 

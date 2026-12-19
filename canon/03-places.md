@@ -409,6 +409,18 @@ chord, because it is older than they are. The desert is the northern wedge: the 
 lives in, with Atun's Monument on the fringe of its badlands. Hadol's bowl sits just south of it,
 divided from the sand by the mountains that surround the town.
 
+**The gateway tribes, right-triangular [P].** The two houses on the far bank hold their land as a
+pair of right triangles that share one base. The base is the approach route of the ancestors,
+running west from the ford; the leg of each triangle is the river bank itself. The right angle
+sits where route and river meet, at the crossing. The blessing tribe's leg runs north from the
+crossing and the cursing tribe's runs south, so the road to the ford is the seam between them —
+blessing rock on one side, cursing rock on the other. The gate town stands at the corner, where
+the base meets the river, and belongs to neither tribe: the priestly house governs it. The
+hypotenuse of each triangle is the outer border, and follows a natural edge — a ridge, an
+escarpment, or the end of the old route. The shape is "somewhat" triangular only: where the bank
+bends, the leg bends with it. Together the two wings repeat the rite they guard — blessing on one
+flank, curse on the other, one way through.
+
 **The town, as furnished in `Xybwa's hometown.rtf` [P].** That file is almost entirely Copilot's
 generic medieval-town survey, so treat this as a shopping list rather than canon:
 

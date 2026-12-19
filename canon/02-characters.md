@@ -58,6 +58,9 @@ texts, the history of the people, and the ways of Xyhura.
   origins, which is why the explanation has to come from Aliton. **[C]**
 - **Guilt.** He feels responsible for Agnemnas and is determined not to repeat the mistake with
   Xybwa. **[C]**
+- **Where he lives [C].** The parsonage in the temple precinct at Hadol — a small house a short
+  distance from the temple, not joined to it. Xybwa grew up there with him. The fenced yard
+  behind the house holds Din's doghouse.
 
 ## Agnemnas **[C]**
 
@@ -234,6 +237,11 @@ red, with legs of dark red-orange, almost blood-like but rustier in tone. Traina
 dedicated trainers; domesticated koorogs are genuinely rare, which is why most people find them
 frightening or repulsive. Nicknamed **Din-din** — a twelve-year-old's silliness, which is the
 joke. *Din* = friend, companion, with a connotation of faithfulness.
+
+- **His house [C].** Din lives in a doghouse: a simple one-room structure with a slanted roof and
+  one large opening. It stands inside the fenced yard behind the parsonage where Xybwa and Elju
+  live. The game introduces him with the joke — Xybwa calls to him and the player expects a dog,
+  and out comes a giant spider.
 
 ## Minas — the priestess of the hill **[P]**
 

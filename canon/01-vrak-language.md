@@ -822,11 +822,10 @@ where a baby was left, and why the temple stands in it.
 registers for one town, and a quiet way to show them being precise about a name the people have
 smoothed over. Since both forms end in the same word, the relationship is legible on the page.
 
-**[C] The old spelling.** Older material writes the town **Jadaol**, and the game project has
-drifted further to **Jodyeil**. Neither is Vrak: both keep a *J*, which the alphabet does not
-have, and vowel clusters (*-ao-*, *-yei-*) that a consonant script never writes. That is the
-useful part — the variants are an earlier and a later hand on one name rather than three words,
-and **Hadol** is the only form a Vrak scribe actually sets down.
+**[X] The old spellings, struck 2026-12-19.** Older material wrote the town **Jadaol**, and the
+game project drifted further to **Jodyeil**. Neither is Vrak: both keep a *J*, which the alphabet
+does not have, and vowel clusters (*-ao-*, *-yei-*) that a consonant script never writes. Both
+are withdrawn; **Hadol** is the only spelling, and the only form a Vrak scribe sets down.
 
 ### Nodo, two ways **[P]**
 

@@ -376,13 +376,12 @@ inside compounds. It means, exactly, **house of God**, and it is said "ha-DOHL."
 is h-a-d-l, the *h* breathing the vowel, or the bare h-d-l of a hurried hand. The full working is
 in [01-vrak-language.md](01-vrak-language.md).
 
-**The older spelling is *Jadaol* [C].** Older material writes the town that way, and the game
-project has it worn further still to **Jodyeil**. Both keep a *J* and a vowel cluster Vrak has
-no letters for, which is what makes them read as pre-alphabet spellings rather than Vrak ones:
-the *ja + daol* reading was withdrawn when the name was coined, but the spelling outlived the
-argument. Three hands, one town — *Jodyeil* in the game files, *Jadaol* in the older notes,
-**Hadol** on the page and in the street. **[?]** Which of them a speaker of Vrak would even
-recognise as the name is a question the alphabet settles: only Hadol.
+**The old spellings are struck [X] (2026-12-19).** Older material wrote the town *Jadaol*, and
+the game project wore it further to *Jodyeil*. Both kept a *J* and vowel clusters Vrak has no
+letters for, which is what made them read as pre-alphabet spellings rather than Vrak ones. Both
+are withdrawn: **Hadol** is the only spelling, on the page, in the street and in the files. The
+`Jodyeil_Cave_Settings` script keeps its old name in the project, but it names Hadol's cave and
+nothing else.
 
 That is not decoration. The town is named *house of God*, and somebody left a baby on the
 threshold of that house. **[I]** The name and the story touch, which is the best thing a place
@@ -416,6 +415,12 @@ generic medieval-town survey, so treat this as a shopping list rather than canon
   relics are kept**;
 - pilgrimage paths lined with vendors, monastic housing for priests and scholars, gardens and
   sacred groves, workshops for vestments and vessels, hospices for travellers.
+
+**The parsonage [C].** Xybwa and Elju live in a small house of their own in the precinct, a short
+distance from the temple and not joined to it. It is the priest's house for the resident priest of
+Hadol: front door to the lane, back door to a fenced yard. Din's doghouse stands in that yard,
+behind the house. A separate building suits the 2.5D view of the town, and it keeps two things
+apart: the temple keeps its threshold, where the baby was left, and the boy keeps an ordinary home.
 
 **[P] This resolves a piece of A1/A3 for free.** Put the tablets and gems in the inner sanctum
 and bring them out to the courtyard altar once a year for the display. That gives the theft a
@@ -462,9 +467,9 @@ plays at being a hero and kills something real.
   **[C, from the `.rtf`]** The siren is the story told to the children; the reasons given to their
   parents are the two below, and those are real.
 - **In the project [C].** The `Jodyeil_Cave_Settings` script in `Xybwa's_Quest.gmk` is this
-  cave, not another one. *Jodyeil* is a later spelling of the old **Jadaol**, which is Hadol, so
-  the file names the town's cave and nothing else — the Hollow keeps no name of its own beyond
-  the one the town gives it.
+  cave, not another one. The script keeps the struck spelling *Jodyeil* in its name, which named
+  Hadol, so the file names the town's cave and nothing else — the Hollow keeps no name of its own
+  beyond the one the town gives it.
 - **Not a dangerous place, and that is the point.** There are no enemies in it. **[C]** The only
   thing that can hurt Xybwa is the Furrow Fox, and she is defending young rather than hunting — the
   cave teaches him that the world can hurt him, not that the world is full of monsters.

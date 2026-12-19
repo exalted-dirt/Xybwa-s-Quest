@@ -81,7 +81,7 @@ produced under the retired backward-Spanish method.
 | **Abraknyr** | Irodazurk | The nation, with its political boundaries. "River-crossed." |
 | **Xyhura** | Isufris | The Creator. Fused past/present/future of "to be." |
 | **Nyr-abraknif**, **Abraknif** | Hazurk | The great river and boundary; also the figurative line between the living and the dead. |
-| **Hadol** | Isaksud | Xybwa's hometown and the site of the temple. **ha + dol** = "God-house," i.e. house of God; said "ha-DOHL," written h-a-d-l (h-d-l worn). Older spellings **Jadaol**, **Jodyeil** — same town. |
+| **Hadol** | Isaksud | Xybwa's hometown and the site of the temple. **ha + dol** = "God-house," i.e. house of God; said "ha-DOHL," written h-a-d-l (h-d-l worn). The spellings **Jadaol** and **Jodyeil** are struck **[X]** (2026-12-19); Hadol only. |
 | **the Hollow** | Ichnak Ukeu ("Songmaiden Hollow") | The cave outside Hadol where the game opens. Vrak name not yet coined **[?]**. |
 | **Alith** | Aleth | Truth. You switched from *aleth* to *alith* (ah-LEETH) mid-conversation. |
 | **Alith'ra**, **Makrin'ra** | Aleth'ra, Makireen'ra | The two manifestations of Xyhura's glory. |
@@ -798,6 +798,9 @@ hands on one name, not three places. **[?]** Why the project drifted to a form f
 Hadol than Jadaol is not explained, and does not need to be; nobody in Abraknyr would read
 either as the town. Noted in [03-places.md](canon/03-places.md) under Hadol and the Hollow, and
 in [01-vrak-language.md](canon/01-vrak-language.md) §Hadol.
+
+**Struck 2026-12-19 [X]:** *Jadaol* and *Jodyeil* are withdrawn. **Hadol** is the only spelling;
+the script name remains in the project only as a legacy label.
 
 ### 2026-10-31 — The crossing named as the Jordan parallel, and the map's ancestry settled.
 
@@ -2253,6 +2256,29 @@ corruptions, and the demand for a second example of *Xyhurakap* → *Xyhukap* is
 cannot be done is reading a meaning into the worn form: the reading stays the long form's.
 
 Recorded in [01](canon/01-vrak-language.md) §3 and §9.
+
+### 2026-12-19 — *Jadaol* and *Jodyeil* struck; the town is **Hadol** only.
+
+**[C]** Both alternate spellings are withdrawn. Older notes wrote *Jadaol*, and the game project wore
+it further to *Jodyeil*; neither is used now — not on the page, not in the street, not in new files.
+**Hadol** is the only spelling of Xybwa's hometown. The `Jodyeil_Cave_Settings` script in
+`Xybwa's_Quest.gmk` keeps its existing name as a legacy label, and still names the cave outside Hadol.
+
+Recorded in [03](canon/03-places.md) (Hadol, the Hollow) and [01](canon/01-vrak-language.md) §Hadol.
+
+### 2026-12-19 — Xybwa and Elju live in a parsonage, not in the temple.
+
+**[C]** Their home is a small, separate house in the temple precinct at Hadol, a short distance from
+the temple and not joined to it — the resident priest's house. It has a front door to the lane and
+a back door to a fenced yard. A separate building suits the 2.5D look of the town, and it keeps the
+temple threshold where Xybwa was left distinct from the ordinary home where he grew up.
+
+**[C] Din's doghouse** sits in the fenced yard behind the parsonage: a simple one-room structure
+with a slanted roof and one large opening. The opening scene plays on it — Xybwa calls, the player
+expects a dog, and a giant spider comes out.
+
+Recorded in [03](canon/03-places.md) (Hadol, the temple precinct), [02](canon/02-characters.md)
+(Elju, Din).
 
 ## House rules for future canon
 

@@ -2350,6 +2350,28 @@ left. The ephod parallel stays partial: this is the one stone outside the ephod.
 Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the gateway tribes),
 [03](canon/03-places.md) (the witch's hill) and [07](canon/07-open-questions.md) (A2).
 
+### 2026-12-22 — The tenth law's stone is translucent green jade.
+
+**[C]** The stone of the tenth law's house (unnamed) is **translucent green jade** (`#6E9C7F`) — your call.
+Green is the colour of envy, and the tenth law is about the eye on what is another's. Jade is soft and waxy
+and cool in the hand — a stone held, not one that throws fire — the look of contentment, the law's other
+face. Thin jade looks grey until light is behind it, and coveting is hidden: it shows when the light is put
+behind it.
+
+**[C] It keeps the ephod list whole.** The ephod's last stone, *yashepheh* (Ex 28:20), is jasper in most
+Bibles and jade in the New World Translation; its Persian cousin *yashm* means jade, and scholars allow
+nephrite or jadeite. Pliny calls *iaspis*, the Greek behind "jasper", a green stone often translucent,
+where modern jasper is opaque. So the canon keeps the ephod's twelfth stone and reads it as translucent
+green jade, as *'odem* is read as ruby. Every law-stone now passes light, and obsidian is still the only
+stone outside the ephod.
+
+**[I] On "jaded":** the pun is English only and not an etymology — gemstone *jade* is from Spanish *piedra
+de ijada*, "stone of the flank", and *jaded* is from an old word for a worn-out horse. The reader may hear
+it; the canon does not claim it.
+
+Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
+[07](canon/07-open-questions.md) (A2).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

@@ -225,15 +225,30 @@ red meet. **[I]**
 for the priestly house, gold for Arkap, and the violet of a king's robe for the third law's house (your
 reading, 2026-12-22).
 
+**[C] The tenth law's stone is translucent green jade** — your call, 2026-12-22. The house that keeps the
+tenth law has no name yet; its stone is **jade** (`#6E9C7F`), green and translucent. Green is the colour of
+envy, and the tenth law is about the eye on what is another's. Jade is soft and waxy, cool in the hand, a
+stone held rather than a stone that throws fire: the look of contentment, which is the law's other face.
+Thin jade looks grey until light is behind it, and coveting is hidden — it shows when the light is put
+behind it. **[I]**
+
+**[C] And jade is the ephod's twelfth stone under its other reading.** The ephod's last stone, *yashepheh*
+(Ex 28:20), is **jasper** in most Bibles and **jade** in the New World Translation; its Persian cousin
+*yashm* means jade, and scholars allow nephrite or jadeite. Pliny calls *iaspis*, the Greek word behind
+"jasper", "a green stone that is often translucent", where modern jasper is opaque. So the canon keeps the
+ephod's last stone and reads it as translucent green jade, as *'odem* is read as ruby. **Every law-stone
+now passes light.**
+
 **[I] And the ephod parallel stays honest by staying partial.** The nine law-stones and the priestly one
 draw from the twelve of the ephod — ruby for Nifkhad, gold topaz for Arkap, amethyst for the third law's
-house, and sapphire for the priestly house. The gateway stones mark a threshold rather than a law, so they
+house, jade for the tenth law's house, and sapphire for the priestly house. The gateway stones mark a
+threshold rather than a law, so they
 are not on that list by right — with one exception, 2026-12-22: the blessing stone takes the ephod's own
 clear stone, the **diamond**, because the ephod has a clear stone and a blessing needs it. The cursing
 stone stays deliberately outside: black glass, a stone the priest never wore. Same distinction the
 arithmetic already makes: ten parts of the law, two marks on the crossing.
 
-**[?] Still open:** the other six law-stones. Both gateway stones are named above.
+**[?] Still open:** the other five law-stones. Both gateway stones are named above.
 
 ### The two gateway tribes **[C]** — 2026-11-22
 

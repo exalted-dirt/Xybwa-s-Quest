@@ -2291,6 +2291,17 @@ stone, and the translucency argument in [05](canon/05-religion-artifacts-faction
 Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones), [03](canon/03-places.md)
 (Agnemnas' room), [07](canon/07-open-questions.md) (Nifkhad).
 
+### 2026-12-22 — Arkap's stone is gold topaz.
+
+**[C] Arkap's stone is gold topaz** (`#E0A21B`) — your call. The house that keeps the second law, the law
+against a god made and handled, wears the ephod's second stone in gold: the colour of the metal a made god
+is covered with and of the price a bought blessing is paid in, which is the apportioning the second law
+reserves to Xyhura. Topaz is bright and hard and still a stone — gold without being gold. With Nifkhad's
+ruby, the ephod's first two stones are now the two law-stones named.
+
+Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, and the second law's house) and
+[03](canon/03-places.md) (Arkap's ground).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

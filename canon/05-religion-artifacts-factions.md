@@ -191,12 +191,20 @@ fresh break** — hold the chipped edge to a lamp and a brown light comes throug
 doctrine of the second stone in one property: the sacred is not *absent*, it is **occluded**, and light gets in
 only where the thing has been broken. It also cuts, which is fair for a stone of cursing.
 
-**[I] And the ephod parallel stays honest by staying partial.** The nine law-stones and the priestly one draw from
- the twelve of the ephod — ruby for Nifkhad, the ephod's first stone — while the two gateway stones are deliberately **not** on that list,
+**[C] Arkap's stone is gold topaz** — your call, 2026-12-22. Topaz is the ephod's second stone, and the
+house that keeps the second law wears it in **gold** (`#E0A21B`): the colour of the metal a made god is
+covered with, and of the price a bought blessing is paid in. The second law's recital reserves the
+apportioning of blessing and curse to Xyhura and not to payment, and the cult on the hill sells outcomes.
+Topaz is bright and hard and worth a great deal, and it is still a stone — gold without being gold, which
+is what an image is. **[I]**
+
+**[I] And the ephod parallel stays honest by staying partial.** The nine law-stones and the priestly one
+draw from the twelve of the ephod — ruby for Nifkhad, the ephod's first stone, and gold topaz for Arkap,
+the second — while the two gateway stones are deliberately **not** on that list,
 because they mark a threshold rather than a law. Same distinction the arithmetic already makes: ten parts of the
  law, two marks on the crossing.
 
-**[?] Still open:** the other eight law-stones, and the priestly house's. The gateway pair's optics are settled by
+**[?] Still open:** the other seven law-stones, and the priestly house's. The gateway pair's optics are settled by
 the contrast above, but not written until you take them.
 
 ### The two gateway tribes **[C]** — 2026-11-22
@@ -527,6 +535,9 @@ distribution the second law reserves.**
 - **[P] It holds the hill country, and by design.** Guardian houses were settled **against the thing
   their law forbids**, so the house of the second law was posted where the high places are. **Its
   charge is to keep that ground clear of gods that answer.**
+- **[C] Its stone is gold topaz** (2026-12-22) — the colour of the gold a made god is covered with and the
+  price a bought blessing is paid in. Bright, hard, and gold without being gold: what the law forbids, in
+  the stone of the house that keeps it. See *the stones themselves* above.
 - **[I] It has failed for twenty years and cannot say so.** The cult has been answering since the
   curses began landing, and nothing about a stone, a fire and a priestess looks like an image until it
   *works*. **[P] So there is a house that wants this hill cleaned and wants the cleaning kept quiet.**

@@ -700,7 +700,8 @@ borders, pagan, and the border runs around it rather than through it.
 **Whose ground it is [P].** **Arkap** — the house that keeps the second law, the one against a god you
 can make and then operate. **The posting is the design and not a coincidence:** guardian houses were
 settled **against the thing their law forbids**, so the house of the second law was given the high
-places to hold. **Its charge is to keep this ground clear of gods that answer.** **[I] It has been
+places to hold. **Its charge is to keep this ground clear of gods that answer.** Its stone is
+**gold topaz** ([05](05-religion-artifacts-factions.md)). **[C]** **[I] It has been
 failing for twenty years and cannot say so**, because nothing about a stone, a fire and a priestess
 looks like an image until it works. **[I] And the wrong house wears the blame:** *Arkor*, across the
 water, is already the house the nation distrusts and already blamed for bad harvests and the Ichabod

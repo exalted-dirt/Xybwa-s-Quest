@@ -733,7 +733,7 @@ for it at all**, and calls the hill after the woman instead.
 altar with a congregation, and hers began answering a few years ago.
 
 **What is actually there [P].** One of the stolen things, and not where she left it: the **cursing
-stone**, in the animal's bower at the top of her hoard. **[I] It stood on her altar before the animal
+stone** — black obsidian — in the animal's bower at the top of her hoard. **[I] It stood on her altar before the animal
 took it, and nobody thought it strange there:** a crowded shrine takes all comers, and a black stone in
 a cursing shrine needs no explaining at all — see *one among many* in
 [05](05-religion-artifacts-factions.md). **[I] That is the whole of the hiding.** Not a secret: a shelf.

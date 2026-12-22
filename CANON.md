@@ -2334,6 +2334,22 @@ never wore. Five stones are named so far, and all but the cursing stone are draw
 Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the gateway tribes) and
 [03](canon/03-places.md) (the witch's hill).
 
+### 2026-12-22 — The cursing stone is black obsidian.
+
+**[C]** The black stone of cursing, held by **Arkoor**, is **obsidian in its blackest form** (`#121212`) —
+your call. It is volcanic glass, born in lava and quenched too fast to become a crystal: opaque in the
+hand, barely translucent at a fresh break, and sharp. The earlier [P] doctrine stands as canon: the
+blessing stone passes light whole, and the cursing stone is **occluded** — the sacred is not absent, and
+light gets in only where the thing has been broken.
+
+**[I] Lava deepens it.** Obsidian is the earth's deep fire cooled to glass. The curse is not a rival flame
+but a fire gone out: black, cold in the hand, and still sharp. Polished, it is a black mirror — a man who
+looks into it sees himself and no light behind him, which is *the sacred removed* with only the witness
+left. The ephod parallel stays partial: this is the one stone outside the ephod.
+
+Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the gateway tribes),
+[03](canon/03-places.md) (the witch's hill) and [07](canon/07-open-questions.md) (A2).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

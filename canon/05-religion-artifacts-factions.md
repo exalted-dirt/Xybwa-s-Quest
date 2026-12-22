@@ -190,11 +190,17 @@ ephod's sixth stone (Ex 28:18, *yahalom*; the old translations say **diamond**, 
 not certain). Light passes it whole, and it is the hardest stone there is, so the blessing stone is the one
 stone in the set that cannot be cut or broken. White holds every colour and gives it back as fire. **[I]**
 
-**[P] Which makes the black stone the contrast the system needs.** The blessing stone is clear — light passes it
-whole. The cursing stone should be **black glass, obsidian**: opaque in the hand, and **barely translucent at a
-fresh break** — hold the chipped edge to a lamp and a brown light comes through the width of a hair. That is the
-doctrine of the second stone in one property: the sacred is not *absent*, it is **occluded**, and light gets in
-only where the thing has been broken. It also cuts, which is fair for a stone of cursing.
+**[C] The cursing stone is black obsidian** — your call, 2026-12-22. **Obsidian in its blackest form**
+(`#121212`), held by Arkoor: volcanic glass, born in lava and quenched too fast to become a crystal. It is
+opaque in the hand and **barely translucent at a fresh break** — hold the chipped edge to a lamp and a brown
+light comes through the width of a hair. That is the doctrine of the second stone in one property: the
+sacred is not *absent*, it is **occluded**, and light gets in only where the thing has been broken. It
+also cuts, which is fair for a stone of cursing. **[I]**
+
+**[I] Its origin in lava deepens it.** Obsidian is the earth's deep fire poured out and cooled too fast to
+crystallise: black, cold in the hand, and still sharp. The curse is not a rival flame but a fire **gone
+out**. Polished, obsidian is a black mirror: a man who looks into it sees himself and no light behind him.
+That is *the sacred removed*, with only the witness left. **[I]**
 
 **[C] Arkap's stone is gold topaz** — your call, 2026-12-22. Topaz is the ephod's second stone, and the
 house that keeps the second law wears it in **gold** (`#E0A21B`): the colour of the metal a made god is
@@ -227,8 +233,7 @@ clear stone, the **diamond**, because the ephod has a clear stone and a blessing
 stone stays deliberately outside: black glass, a stone the priest never wore. Same distinction the
 arithmetic already makes: ten parts of the law, two marks on the crossing.
 
-**[?] Still open:** the other six law-stones. Of the gateway pair, the blessing stone is named above;
-the cursing stone's **obsidian** is still **[P]**, not taken.
+**[?] Still open:** the other six law-stones. Both gateway stones are named above.
 
 ### The two gateway tribes **[C]** — 2026-11-22
 
@@ -237,7 +242,8 @@ and the exclusion is the point:** they are settled **across the river** — the 
 the far bank — and their office is the crossing itself.
 
 - **They stand on either side of the path of crossing [C]**, and their stones say what a crossing is: one
-  holds the **white or clear stone of blessing** — the diamond — the other the **black stone of cursing**. The scene they
+  holds the **white or clear stone of blessing** — the diamond — the other the **black stone of cursing**
+  — obsidian in its blackest form. The scene they
   mark is the one where the people stood on the hill on either side of the valley — blessing read to one
   flank, curse to the other, and the way between them the only way through.
 - **[I] That is why ten-and-ten never squared.** Twelve stones against ten laws always left two unpaired.
@@ -270,7 +276,7 @@ the far bank — and their office is the crossing itself.
     way *Yamyat* wears to *Yamit*. Their stone is the clear one — the diamond — and the stone takes the
     name: the *kornif* stone, the Koornif house.
   - **The cursing house: *Arkoor*** — *ar-* (negation) + koor, **"the sacred removed."** Worn to ***Arkor***.
-    Their stone is the black one: the *arkor* stone, the Arkoor house.
+    Their stone is the black one — obsidian in its blackest form: the *arkor* stone, the Arkoor house.
   - **[I] The pair is asymmetric on purpose.** The blessing is named for what it *contains*, the curse for
     what it *lacks*. There is no second sacred power in this faith, only its absence — which is exactly what
     the balance-reading gets wrong, and the names say so before anyone explains it.

@@ -2320,6 +2320,20 @@ of a king's robe (your note, 2026-12-22).
 Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones) and [07](canon/07-open-questions.md)
 (A2).
 
+### 2026-12-22 — The blessing stone is a diamond.
+
+**[C]** The clear (white) stone of blessing, held by **Koornif**, is a **diamond** (`#F2F2EC`) — your call.
+It is the ephod's sixth stone (Ex 28:18, *yahalom*; the old translations say diamond, though the stone meant
+is not certain): clear, so light passes it whole, and the hardest stone there is, so the blessing stone is
+the one stone in the set that cannot be cut or broken. White holds every colour and gives it back as fire.
+
+**[I] The ephod parallel changes shape with it.** The blessing stone takes one of the ephod's twelve; the
+cursing stone stays deliberately outside the list — black glass (obsidian, still [P]), a stone the priest
+never wore. Five stones are named so far, and all but the cursing stone are drawn from the ephod.
+
+Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the gateway tribes) and
+[03](canon/03-places.md) (the witch's hill).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

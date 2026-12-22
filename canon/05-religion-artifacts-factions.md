@@ -185,6 +185,11 @@ gem that blocked light would be the only opaque thing in a pairing built out of 
   red of a hurt under skin: the sixth law lit from behind in a worked-out quarry, with the men who broke it
   standing around it in a row. Nobody has to say anything in that room. The object says it.
 
+**[C] The blessing stone is a diamond** — your call, 2026-12-22. Clear and white (`#F2F2EC`), the
+ephod's sixth stone (Ex 28:18, *yahalom*; the old translations say **diamond**, though the stone meant is
+not certain). Light passes it whole, and it is the hardest stone there is, so the blessing stone is the one
+stone in the set that cannot be cut or broken. White holds every colour and gives it back as fire. **[I]**
+
 **[P] Which makes the black stone the contrast the system needs.** The blessing stone is clear — light passes it
 whole. The cursing stone should be **black glass, obsidian**: opaque in the hand, and **barely translucent at a
 fresh break** — hold the chipped edge to a lamp and a brown light comes through the width of a hair. That is the
@@ -215,14 +220,15 @@ for the priestly house, gold for Arkap, and the violet of a king's robe for the 
 reading, 2026-12-22).
 
 **[I] And the ephod parallel stays honest by staying partial.** The nine law-stones and the priestly one
-draw from the twelve of the ephod — ruby for Nifkhad, gold topaz for Arkap, amethyst for the third
-law's house, and sapphire for the priestly house — while the two gateway stones are deliberately **not** on
-that list,
-because they mark a threshold rather than a law. Same distinction the arithmetic already makes: ten parts of the
- law, two marks on the crossing.
+draw from the twelve of the ephod — ruby for Nifkhad, gold topaz for Arkap, amethyst for the third law's
+house, and sapphire for the priestly house. The gateway stones mark a threshold rather than a law, so they
+are not on that list by right — with one exception, 2026-12-22: the blessing stone takes the ephod's own
+clear stone, the **diamond**, because the ephod has a clear stone and a blessing needs it. The cursing
+stone stays deliberately outside: black glass, a stone the priest never wore. Same distinction the
+arithmetic already makes: ten parts of the law, two marks on the crossing.
 
-**[?] Still open:** the other six law-stones. The gateway pair's optics are settled by
-the contrast above, but not written until you take them.
+**[?] Still open:** the other six law-stones. Of the gateway pair, the blessing stone is named above;
+the cursing stone's **obsidian** is still **[P]**, not taken.
 
 ### The two gateway tribes **[C]** — 2026-11-22
 
@@ -231,7 +237,7 @@ and the exclusion is the point:** they are settled **across the river** — the 
 the far bank — and their office is the crossing itself.
 
 - **They stand on either side of the path of crossing [C]**, and their stones say what a crossing is: one
-  holds the **white or clear stone of blessing**, the other the **black stone of cursing**. The scene they
+  holds the **white or clear stone of blessing** — the diamond — the other the **black stone of cursing**. The scene they
   mark is the one where the people stood on the hill on either side of the valley — blessing read to one
   flank, curse to the other, and the way between them the only way through.
 - **[I] That is why ten-and-ten never squared.** Twelve stones against ten laws always left two unpaired.
@@ -261,8 +267,8 @@ the far bank — and their office is the crossing itself.
   present and a curse is the same sacred *withdrawn*.**
   - **The blessing house: *Koornif*** — koor + nif, "sacred life," which is what a blessing asks for.
     Scribal and formal. **Worn in every mouth to *Kornif***, the long *o* shortening against the *n* seam the
-    way *Yamyat* wears to *Yamit*. Their stone is the clear one, and the stone takes the name: the *kornif*
-    stone, the Koornif house.
+    way *Yamyat* wears to *Yamit*. Their stone is the clear one — the diamond — and the stone takes the
+    name: the *kornif* stone, the Koornif house.
   - **The cursing house: *Arkoor*** — *ar-* (negation) + koor, **"the sacred removed."** Worn to ***Arkor***.
     Their stone is the black one: the *arkor* stone, the Arkoor house.
   - **[I] The pair is asymmetric on purpose.** The blessing is named for what it *contains*, the curse for

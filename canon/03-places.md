@@ -739,8 +739,8 @@ a cursing shrine needs no explaining at all — see *one among many* in
 [05](05-religion-artifacts-factions.md). **[I] That is the whole of the hiding.** Not a secret: a shelf.
 **[I] There is no tablet here and never was** — see [05](05-religion-artifacts-factions.md) on where
 the ninth law sits now. **[?] The blessing stone is
-not here either.** The two gateway stones should not be cached together; the clear one is the better
-gift, since a pagan power holding the blessing of the crossing is a scandal the player can be sent to
+not here either.** The two gateway stones should not be cached together; the clear one — the diamond — is
+the better gift, since a pagan power holding the blessing of the crossing is a scandal the player can be sent to
 settle.
 
 **[I] She does not know what the stone is.** She knows what it does, and she believes that is her god.

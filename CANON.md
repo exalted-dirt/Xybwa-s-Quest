@@ -2365,10 +2365,6 @@ where modern jasper is opaque. So the canon keeps the ephod's twelfth stone and 
 green jade, as *'odem* is read as ruby. Every law-stone now passes light, and obsidian is still the only
 stone outside the ephod.
 
-**[I] On "jaded":** the pun is English only and not an etymology — gemstone *jade* is from Spanish *piedra
-de ijada*, "stone of the flank", and *jaded* is from an old word for a worn-out horse. The reader may hear
-it; the canon does not claim it.
-
 Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
 [07](canon/07-open-questions.md) (A2).
 

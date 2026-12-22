@@ -170,8 +170,12 @@ rather than two merely left aside.)
 **[C] Nifkhad's stone is blood red** — your call, and the right one, because it is the stone of *You shall not
 kill*: the colour of the thing the law is about, kept in the room where the blood is accounted for.
 
-**[P] What kind of red: sard.** (*'odem*, the first stone of the ephod, which older English calls **sardius**;
-carnelian on a trader's tongue.) Blood-red and **translucent** — and the translucency is an argument, not a taste:
+**[P] What kind of red: ruby.** Named 2026-12-22. (*'odem*, the first stone of the ephod —
+**sardius** in older English, **carnelian** in most current translations, **ruby** in others, among them the
+NASB and the Berean Standard Bible. The Hebrew word means *red* and names the stone by its colour. Ruby is
+red corundum, the hardest of red stones; sard and carnelian are softer forms of chalcedony, and most
+scholars take the softer stone to be the one meant. The canon takes **ruby** for its colour and its name.)
+Blood-red and **translucent** — and the translucency is an argument, not a taste:
 
 - **The laws pass light.** They are ethereal sapphire, and the rite sets law and gem together as *one object*; a
 gem that blocked light would be the only opaque thing in a pairing built out of it.
@@ -188,7 +192,7 @@ doctrine of the second stone in one property: the sacred is not *absent*, it is 
 only where the thing has been broken. It also cuts, which is fair for a stone of cursing.
 
 **[I] And the ephod parallel stays honest by staying partial.** The nine law-stones and the priestly one draw from
- the twelve of the ephod — sard for Nifkhad — while the two gateway stones are deliberately **not** on that list,
+ the twelve of the ephod — ruby for Nifkhad, the ephod's first stone — while the two gateway stones are deliberately **not** on that list,
 because they mark a threshold rather than a law. Same distinction the arithmetic already makes: ten parts of the
  law, two marks on the crossing.
 

@@ -2280,6 +2280,17 @@ expects a dog, and a giant spider comes out.
 Recorded in [03](canon/03-places.md) (Hadol, the temple precinct), [02](canon/02-characters.md)
 (Elju, Din).
 
+### 2026-12-22 — Nifkhad's red stone is ruby.
+
+**[C]** The blood-red stone of Nifkhad, the sixth law's house, is called **ruby** — your call. It replaces
+the earlier **[P]** of sard (*'odem*): *'odem* is the first stone of the ephod, rendered *sardius* in older
+English, *carnelian* in most current translations, and *ruby* in some, among them the NASB and the Berean
+Standard Bible. The Hebrew names the stone by its colour (*red*); ruby is the harder and better-known red
+stone, and the translucency argument in [05](canon/05-religion-artifacts-factions.md) is unchanged.
+
+Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones), [03](canon/03-places.md)
+(Agnemnas' room), [07](canon/07-open-questions.md) (Nifkhad).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

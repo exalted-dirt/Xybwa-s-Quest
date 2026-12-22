@@ -297,7 +297,7 @@ it was withdrawn as a claim; 2026-12-01 settled it the other way: Hadol's stone 
 **[C] Where it sits, settled 2026-12-01:** in the mountains inside the ground of **Nifkhad**, the house that keeps the sixth law — see [03](03-places.md).
 **[C] And the house is named, 2026-12-01:** ***Nifkhad***, the sixth law's tribe, named for its progenitor —
 *a life laid open* as his parents said it, *the life set before* as his house reads it ([01](01-vrak-language.md) §9).
-**[C] Its stone is blood red (sard); [P] translucency,** argued in [05](05-religion-artifacts-factions.md).
+**[C] Its stone is blood red (ruby, named 2026-12-22); [P] translucency,** argued in [05](05-religion-artifacts-factions.md).
 Remaining open about the house: its place among the twelve, the other eleven progenitors' names, and the other
 eight law-stones. The three addresses below are retired **[X]** and kept as the reasoning that was on the table. Abraknyr is a conquered land
 holding what it holds, tribe by tribe — post-Joshua in shape, with nations never driven out, ground

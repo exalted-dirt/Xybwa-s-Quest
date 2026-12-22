@@ -2368,6 +2368,23 @@ stone outside the ephod.
 Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
 [07](canon/07-open-questions.md) (A2).
 
+### 2026-12-22 — The fifth law's stone is amber.
+
+**[C]** The stone of the fifth law's house (unnamed) is **warm golden-honey amber** (`#C47A2C`) — your call,
+from Copilot's suggestion. Amber is resin from a tree that lived long ago and still holds what fell into
+it: time kept, and warm in the hand. That is the fifth law in one object — *Honour thy father and thy
+mother*, the past preserved and thanked. It is the soft stone and the warm one, where the others are cold
+and hard.
+
+**[C] It keeps the ephod list whole.** *Leshem* (Ex 28:19) is ligure in the KJV and jacinth in most modern
+Bibles; the old Greek word behind it was read as amber by Theophrastus and Dioscorides, and the Revised
+Version margin says "amber". So the canon reads *leshem* as amber, as *'odem* is read as ruby and
+*yashepheh* as jade. Amber is resin, not a mineral, and is counted here with the stones. Rose quartz, the
+suggested second choice, was not taken.
+
+Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
+[07](canon/07-open-questions.md) (A2).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

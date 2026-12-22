@@ -2302,6 +2302,24 @@ ruby, the ephod's first two stones are now the two law-stones named.
 Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, and the second law's house) and
 [03](canon/03-places.md) (Arkap's ground).
 
+### 2026-12-22 — Violet amethyst for the third law, and sapphire for the priestly house.
+
+**[C] The third law's stone is violet amethyst** (`#7A4BB5`) — your call. The house that keeps the third
+law has no name yet. The stone's name is Greek for *not drunk*: the Greeks and Romans held that it kept a
+man sober, and cut their drinking cups from it. A law about the Lord's name asks for a sober mouth; the
+violet is the colour of kings and of the temple cloth, where blue and red meet.
+
+**[C] The priestly stone is blue sapphire** (`#1F4FB4`) — your call, recorded with it: the stone of the
+house that keeps the first law is the stone of the law tablets themselves, with the parallel in Exodus —
+the sapphire pavement under the God of Israel (Ex 24:10), and the throne above it (Ezek 1:26). The priestly
+house holds no ground, so the colour appears on the map only at the temple in the hub.
+
+**[I] The first three stones read as divinity and royalty** — the sapphire of heaven, gold, and the violet
+of a king's robe (your note, 2026-12-22).
+
+Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones) and [07](canon/07-open-questions.md)
+(A2).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

@@ -198,13 +198,30 @@ apportioning of blessing and curse to Xyhura and not to payment, and the cult on
 Topaz is bright and hard and worth a great deal, and it is still a stone — gold without being gold, which
 is what an image is. **[I]**
 
+**[C] The priestly stone is blue sapphire** — your call, 2026-12-22. The stone of the house that keeps the
+first law is the stone of the law itself: **sapphire** (`#1F4FB4`), as the tablets are ethereal sapphire,
+with the parallel in Exodus — the sapphire pavement under the God of Israel (Ex 24:10), and the throne
+above it, like sapphire in appearance (Ezek 1:26). The priestly house holds no ground, so on a map this
+colour appears only at the temple in the hub. **[I]**
+
+**[C] The third law's stone is violet amethyst** — your call, 2026-12-22. The house that keeps the third law
+has no name yet; its stone is **violet amethyst** (`#7A4BB5`). The stone's name is Greek for *not drunk*:
+the Greeks and Romans held that it kept a man sober, and cut their drinking cups from it. A law about the
+Lord's name asks for a sober mouth. Violet is the colour of kings and of the temple cloth, where blue and
+red meet. **[I]**
+
+**[I] Together the first three stones are the colours of divinity and royalty** — the sapphire of heaven
+for the priestly house, gold for Arkap, and the violet of a king's robe for the third law's house (your
+reading, 2026-12-22).
+
 **[I] And the ephod parallel stays honest by staying partial.** The nine law-stones and the priestly one
-draw from the twelve of the ephod — ruby for Nifkhad, the ephod's first stone, and gold topaz for Arkap,
-the second — while the two gateway stones are deliberately **not** on that list,
+draw from the twelve of the ephod — ruby for Nifkhad, gold topaz for Arkap, amethyst for the third
+law's house, and sapphire for the priestly house — while the two gateway stones are deliberately **not** on
+that list,
 because they mark a threshold rather than a law. Same distinction the arithmetic already makes: ten parts of the
  law, two marks on the crossing.
 
-**[?] Still open:** the other seven law-stones, and the priestly house's. The gateway pair's optics are settled by
+**[?] Still open:** the other six law-stones. The gateway pair's optics are settled by
 the contrast above, but not written until you take them.
 
 ### The two gateway tribes **[C]** — 2026-11-22

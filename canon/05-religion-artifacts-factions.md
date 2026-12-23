@@ -252,17 +252,29 @@ Theophrastus and Dioscorides (the Revised Version margin says "amber"). So the c
 amber, as *'odem* is read as ruby and *yashepheh* as jade. Amber is resin, not a mineral, and the canon
 takes it as an organic gem, counted with the stones.
 
-**[I] And the ephod parallel stays honest by staying partial.** The nine law-stones and the priestly one
-draw from the twelve of the ephod — ruby for Nifkhad, gold topaz for Arkap, amethyst for the third law's
-house, amber for the fifth law's house, jade for the tenth law's house, and sapphire for the priestly
-house. The gateway stones mark a
-threshold rather than a law, so they
-are not on that list by right — with one exception, 2026-12-22: the blessing stone takes the ephod's own
-clear stone, the **diamond**, because the ephod has a clear stone and a blessing needs it. The cursing
-stone stays deliberately outside: black glass, a stone the priest never wore. Same distinction the
-arithmetic already makes: ten parts of the law, two marks on the crossing.
+**[C] The fourth law's stone is moonstone** — your call, 2026-12-22. The house that keeps the fourth
+law has no name yet; its stone is **moonstone** (`#C5D0E0`), pale and blue-white, a feldspar that holds
+the light of the moon and gives it back as a soft glow. The Sabbath begins at evening — "from evening to
+evening" (Lev 23:32) — and the moon marks the seasons (Ps 104:19); the canon's moon festivals are night
+gatherings. So rest begins in the dark, with the stone that has no fire of its own but returns the light
+it was given. It is translucent, and light passes it. **[I]**
 
-**[?] Still open:** the other four law-stones. Both gateway stones are named above.
+**[C] The ephod is a parallel, not a rule** — your call, 2026-12-22. This is not Israel: the canon draws
+its stones from the ephod's twelve where the parallel serves, not by obligation. Moonstone is not in most
+ephod lists, and the canon keeps it anyway.
+
+**[I] And the ephod parallel stays honest by staying partial.** Where the parallel serves, the houses draw
+from the twelve of the ephod — ruby for Nifkhad, gold topaz for Arkap, amethyst for the third law's
+house, amber for the fifth law's house, jade for the tenth law's house, and sapphire for the priestly
+house. The gateway stones mark a threshold rather than a law, so they are not on that list by right —
+with one exception, 2026-12-22: the blessing stone takes the ephod's own clear stone, the **diamond**,
+because the ephod has a clear stone and a blessing needs it. (In the NRSV the ephod's sixth stone,
+*yahalom*, is read as "moonstone": the fourth law's stone and the blessing stone meet at the same stone
+in two readings, and the canon lets both stand.) The cursing stone stands outside too: black glass, a
+stone the priest never wore. Same distinction the arithmetic already makes: ten parts of the law, two
+marks on the crossing.
+
+**[?] Still open:** the other three law-stones. Both gateway stones are named above.
 
 ### The two gateway tribes **[C]** — 2026-11-22
 

@@ -2385,6 +2385,22 @@ suggested second choice, was not taken.
 Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
 [07](canon/07-open-questions.md) (A2).
 
+### 2026-12-22 — The fourth law's stone is moonstone; the ephod is a parallel, not a rule.
+
+**[C]** The stone of the fourth law's house (unnamed) is **moonstone** (`#C5D0E0`) — your call. It is a
+feldspar that holds the light of the moon and gives it back as a soft glow. The Sabbath begins at evening
+(Lev 23:32) and the moon marks the seasons (Ps 104:19), so rest begins in the dark, with the stone that
+has no fire of its own but returns the light it was given. It is translucent; light passes it.
+
+**[C] Your ruling on the ephod:** the pattern need not be followed exactly — "this is not Israel, but a
+parallel." Stones are drawn from the ephod's twelve where the parallel serves, not by obligation. Moonstone
+is not in most ephod lists (the NRSV reads the sixth stone, *yahalom*, as "moonstone", the same stone the
+blessing stone reads as diamond), and the canon keeps it anyway. The ephod paragraph in 05 is rewritten to
+match: no law-stone owes the ephod its name.
+
+Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
+[07](canon/07-open-questions.md) (A2).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

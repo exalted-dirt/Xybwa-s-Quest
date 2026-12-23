@@ -54,12 +54,12 @@ tribes are not defined by a law, and both Agnemnas and the militant faction have
 why. It also gives you two spare gems to use as early-game rewards without breaking the
 "every artifact matters" rule. Downside: the player will count, so have the answer ready.
 
-**[C] In progress, 2026-12-22.** The shape is settled (9 law houses + 1 priestly + 2 gateway, see
-[05](05-religion-artifacts-factions.md)), and nine stones are named: sapphire for the priestly house,
+**[C] In progress, 2026-12-23.** The shape is settled (9 law houses + 1 priestly + 2 gateway, see
+[05](05-religion-artifacts-factions.md)), and ten stones are named: sapphire for the priestly house,
 gold topaz for Arkap (law 2), violet amethyst for the third law's house, moonstone for the fourth law's
-house, amber for the fifth law's house, ruby for Nifkhad (law 6), translucent green jade for the tenth
-law's house, diamond for the blessing gateway house, Koornif, and black obsidian for the cursing gateway
-house, Arkoor.
+house, amber for the fifth law's house, ruby for Nifkhad (law 6), pale translucent aquamarine for the
+ninth law's house, translucent green jade for the tenth law's house, diamond for the blessing gateway
+house, Koornif, and black obsidian for the cursing gateway house, Arkoor.
 
 ### A3. How are the laws displayed?
 

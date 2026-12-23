@@ -2401,6 +2401,23 @@ match: no law-stone owes the ephod its name.
 Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
 [07](canon/07-open-questions.md) (A2).
 
+### 2026-12-23 — The ninth law's stone is pale translucent aquamarine.
+
+**[C]** The stone of the ninth law's house (unnamed) is **pale, translucent aquamarine** (`#7FD4CF`) —
+your call, from Copilot's suggestion. The ninth law is *You shall not speak falsely against your
+neighbour*: a false word muddies what it names, and a true word is clear water — you can see through it,
+and it does not change what lies under it. So the stone's note is transparency, not brightness. The
+diamond throws light back as fire and the moonstone returns the light it is given; aquamarine neither
+shines nor reflects, and lets you see through to the bottom. In canon, still water belongs to the
+drowning dragon, *Nyrsur*, so the image is clear, flowing water.
+
+**[C] It stands outside the ephod list** — your call, like the moonstone. Aquamarine is a blue kind of
+beryl, and the ephod's tenth stone, *tarshish* (Ex 28:20), is "beryl" in the KJV, ESV, CSB and NASB
+("topaz" in the NIV). The canon does not claim that stone for aquamarine.
+
+Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
+[07](canon/07-open-questions.md) (A2).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

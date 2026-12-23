@@ -259,9 +259,24 @@ evening" (Lev 23:32) — and the moon marks the seasons (Ps 104:19); the canon's
 gatherings. So rest begins in the dark, with the stone that has no fire of its own but returns the light
 it was given. It is translucent, and light passes it. **[I]**
 
+**[C] The ninth law's stone is pale translucent aquamarine** — your call, 2026-12-23. The house that keeps
+the ninth law has no name yet; its stone is **pale, translucent aquamarine** (`#7FD4CF`), clear and
+sea-blue. The ninth law is *You shall not speak falsely against your neighbour*: a false word muddies what
+it names, and a true word is clear water — you can see through it, and it does not change what lies under
+it. So the stone's note is **transparency**, not brightness: the diamond gives light back as fire and the
+moonstone returns the light it is given, but aquamarine neither shines nor reflects. It lets you see
+through to the bottom. **[I]**
+
+**[I] One image to avoid:** in canon, still water is the home of the drowning dragon, *Nyrsur*. The water
+of this stone is clear and flowing — shallows you can see the bottom of, not a still pool.
+
+**[C] Aquamarine stands outside the ephod list** — your call, 2026-12-23, like the moonstone. It is a
+blue kind of beryl, and the ephod's tenth stone, *tarshish* (Ex 28:20), is **beryl** in the KJV, ESV, CSB
+and NASB (**topaz** in the NIV); the canon does not claim that stone for aquamarine. **[I]**
+
 **[C] The ephod is a parallel, not a rule** — your call, 2026-12-22. This is not Israel: the canon draws
 its stones from the ephod's twelve where the parallel serves, not by obligation. Moonstone is not in most
-ephod lists, and the canon keeps it anyway.
+ephod lists, and aquamarine is not on the ephod list at all; the canon keeps both anyway.
 
 **[I] And the ephod parallel stays honest by staying partial.** Where the parallel serves, the houses draw
 from the twelve of the ephod — ruby for Nifkhad, gold topaz for Arkap, amethyst for the third law's
@@ -274,7 +289,7 @@ in two readings, and the canon lets both stand.) The cursing stone stands outsid
 stone the priest never wore. Same distinction the arithmetic already makes: ten parts of the law, two
 marks on the crossing.
 
-**[?] Still open:** the other three law-stones. Both gateway stones are named above.
+**[?] Still open:** the other two law-stones. Both gateway stones are named above.
 
 ### The two gateway tribes **[C]** — 2026-11-22
 

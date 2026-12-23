@@ -290,6 +290,22 @@ so the fill reads pink and stays apart from cream ground, honey amber and blood-
 **[C] Rose beryl stands outside the ephod list** — your call, 2026-12-23, like the moonstone and the
 aquamarine. No stone of the ephod is pink, and the canon claims no ephod stone for rose beryl. **[I]**
 
+**[C] The eighth law's stone is carnelian** — your call, 2026-12-23. The house that keeps the eighth law
+has no name yet; its stone is **carnelian** (`#BC4A1E`), translucent and deep burnt orange. Carnelian is
+chalcedony coloured by iron oxide, so its colour is rust: the red of the ground and of the iron tool that
+turns it. Gold topaz (law 2) is the metal of payment; carnelian is the colour of work. And carnelian was
+the favourite seal stone of the ancient world: a seal is the mark that says whose a thing is, which is the
+law against stealing in one object. In the row of the neighbour laws, law 7 is the honest body, law 8 is
+honest work, and law 9 is the honest word. Its meaning stays on iron, earth and the seal; flesh and blush
+belong to law 7. On the map it is a deep burnt red-orange, apart from amber's honey and ruby's blood.
+**[I]**
+
+**[C] And carnelian is *'odem* under the second reading** — your call, 2026-12-23. *'Odem* (Ex 28:17) is
+**sardius** in the KJV and **carnelian** in most modern Bibles; the canon had read it as **ruby** for
+Nifkhad (law 6), noting that most scholars take the softer stone to be the one meant. So the canon lets
+two readings of *'odem* stand, as it does for *yahalom* (diamond and moonstone): ruby for the sixth law's
+house, and carnelian for the eighth law's house. Carnelian adds no new stone to the ephod's twelve.
+
 **[C] The ephod is a parallel, not a rule** — your call, 2026-12-22. This is not Israel: the canon draws
 its stones from the ephod's twelve where the parallel serves, not by obligation. Moonstone is not in most
 ephod lists, aquamarine is not on the ephod list at all, and rose beryl (pink beryl) is not in the ephod
@@ -297,8 +313,8 @@ either; the canon keeps all three anyway.
 
 **[I] And the ephod parallel stays honest by staying partial.** Where the parallel serves, the houses draw
 from the twelve of the ephod — ruby for Nifkhad, gold topaz for Arkap, amethyst for the third law's
-house, amber for the fifth law's house, jade for the tenth law's house, and sapphire for the priestly
-house. The gateway stones mark a threshold rather than a law, so they are not on that list by right —
+house, amber for the fifth law's house, carnelian for the eighth law's house (*'odem* under the second
+reading, with ruby), jade for the tenth law's house, and sapphire for the priestly house. The gateway stones mark a threshold rather than a law, so they are not on that list by right —
 with one exception, 2026-12-22: the blessing stone takes the ephod's own clear stone, the **diamond**,
 because the ephod has a clear stone and a blessing needs it. (In the NRSV the ephod's sixth stone,
 *yahalom*, is read as "moonstone": the fourth law's stone and the blessing stone meet at the same stone
@@ -306,7 +322,10 @@ in two readings, and the canon lets both stand.) The cursing stone stands outsid
 stone the priest never wore. Same distinction the arithmetic already makes: ten parts of the law, two
 marks on the crossing.
 
-**[?] Still open:** the other law-stone (the eighth). Both gateway stones are named above.
+**[C] All twelve stones are named**, 2026-12-23: sapphire for the priestly house, gold topaz for
+Arkap (law 2), violet amethyst (law 3), moonstone (law 4), amber (law 5), ruby for Nifkhad (law 6), rose
+beryl (law 7), carnelian (law 8), aquamarine (law 9), jade (law 10), diamond for Koornif (blessing), and
+obsidian for Arkoor (cursing). No stone is left open.
 
 ### The two gateway tribes **[C]** — 2026-11-22
 

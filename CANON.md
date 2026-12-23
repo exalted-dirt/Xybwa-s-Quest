@@ -2437,6 +2437,31 @@ of the ephod is pink, and the canon claims no ephod stone for rose beryl.
 Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
 [07](canon/07-open-questions.md) (A2).
 
+### 2026-12-23 — The eighth law's stone is carnelian, *'odem* under the second reading.
+
+**[C]** The stone of the eighth law's house (unnamed) is **carnelian** (`#BC4A1E`), translucent and deep
+burnt orange — your call, from Copilot's suggestion. Carnelian is chalcedony coloured by iron oxide, so
+its colour is rust: the red of the ground and of the iron tool that turns it. Gold topaz (law 2) is the
+metal of payment; carnelian is the colour of work. It was the favourite seal stone of the ancient world,
+and a seal is the mark that says whose a thing is — the law against stealing in one object. In the row of
+the neighbour laws: law 7 is the honest body, law 8 is honest work, law 9 is the honest word. Its meaning
+stays on iron, earth and the seal; flesh and blush belong to law 7. On the map it is a deep burnt
+red-orange, apart from amber's honey and ruby's blood.
+
+**[C] It is *'odem* under the second reading** — your call, not outside the ephod list. *'Odem*
+(Ex 28:17) is "sardius" in the KJV and "carnelian" in most modern Bibles, and the canon had read it as
+ruby for Nifkhad (law 6). The canon now lets two readings of *'odem* stand, as it does for *yahalom*
+(diamond and moonstone): ruby for the sixth law's house and carnelian for the eighth. Carnelian adds no
+new stone to the ephod's twelve.
+
+**All twelve stones are now named:** sapphire (priestly house), gold topaz (Arkap, law 2), violet
+amethyst (law 3), moonstone (law 4), amber (law 5), ruby (Nifkhad, law 6), rose beryl (law 7), carnelian
+(law 8), aquamarine (law 9), jade (law 10), diamond (Koornif, blessing) and obsidian (Arkoor, cursing).
+No stone is left open.
+
+Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
+[07](canon/07-open-questions.md) (A2).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not

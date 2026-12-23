@@ -170,7 +170,7 @@ rather than two merely left aside.)
 **[C] Nifkhad's stone is blood red** — your call, and the right one, because it is the stone of *You shall not
 kill*: the colour of the thing the law is about, kept in the room where the blood is accounted for.
 
-**[P] What kind of red: ruby.** Named 2026-12-22. (*'odem*, the first stone of the ephod —
+**[C] What kind of red: ruby** (`#A3161B`), your call. Named 2026-12-22. (*'odem*, the first stone of the ephod —
 **sardius** in older English, **carnelian** in most current translations, **ruby** in others, among them the
 NASB and the Berean Standard Bible. The Hebrew word means *red* and names the stone by its colour. Ruby is
 red corundum, the hardest of red stones; sard and carnelian are softer forms of chalcedony, and most
@@ -322,10 +322,12 @@ in two readings, and the canon lets both stand.) The cursing stone stands outsid
 stone the priest never wore. Same distinction the arithmetic already makes: ten parts of the law, two
 marks on the crossing.
 
-**[C] All twelve stones are named**, 2026-12-23: sapphire for the priestly house, gold topaz for
-Arkap (law 2), violet amethyst (law 3), moonstone (law 4), amber (law 5), ruby for Nifkhad (law 6), rose
-beryl (law 7), carnelian (law 8), aquamarine (law 9), jade (law 10), diamond for Koornif (blessing), and
-obsidian for Arkoor (cursing). No stone is left open.
+**[C] All twelve stones are named**, 2026-12-23, with their map colours: sapphire (`#1F4FB4`) for
+the priestly house, gold topaz (`#E0A21B`) for Arkap (law 2), violet amethyst (`#7A4BB5`, law 3),
+moonstone (`#C5D0E0`, law 4), amber (`#C47A2C`, law 5), ruby (`#A3161B`) for Nifkhad (law 6), rose beryl
+(`#E9B5A6`, law 7), carnelian (`#BC4A1E`, law 8), aquamarine (`#7FD4CF`, law 9), jade (`#6E9C7F`,
+law 10), diamond (`#F2F2EC`) for Koornif (blessing), and obsidian (`#121212`) for Arkoor (cursing). No
+stone is left open.
 
 ### The two gateway tribes **[C]** — 2026-11-22
 

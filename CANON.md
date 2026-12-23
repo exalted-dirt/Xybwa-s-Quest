@@ -2282,7 +2282,7 @@ Recorded in [03](canon/03-places.md) (Hadol, the temple precinct), [02](canon/02
 
 ### 2026-12-22 — Nifkhad's red stone is ruby.
 
-**[C]** The blood-red stone of Nifkhad, the sixth law's house, is called **ruby** — your call. It replaces
+**[C]** The blood-red stone of Nifkhad, the sixth law's house, is called **ruby** (`#A3161B`) — your call. It replaces
 the earlier **[P]** of sard (*'odem*): *'odem* is the first stone of the ephod, rendered *sardius* in older
 English, *carnelian* in most current translations, and *ruby* in some, among them the NASB and the Berean
 Standard Bible. The Hebrew names the stone by its colour (*red*); ruby is the harder and better-known red
@@ -2454,10 +2454,11 @@ ruby for Nifkhad (law 6). The canon now lets two readings of *'odem* stand, as i
 (diamond and moonstone): ruby for the sixth law's house and carnelian for the eighth. Carnelian adds no
 new stone to the ephod's twelve.
 
-**All twelve stones are now named:** sapphire (priestly house), gold topaz (Arkap, law 2), violet
-amethyst (law 3), moonstone (law 4), amber (law 5), ruby (Nifkhad, law 6), rose beryl (law 7), carnelian
-(law 8), aquamarine (law 9), jade (law 10), diamond (Koornif, blessing) and obsidian (Arkoor, cursing).
-No stone is left open.
+**All twelve stones are now named, with map colours:** sapphire `#1F4FB4` (priestly house), gold
+topaz `#E0A21B` (Arkap, law 2), violet amethyst `#7A4BB5` (law 3), moonstone `#C5D0E0` (law 4), amber
+`#C47A2C` (law 5), ruby `#A3161B` (Nifkhad, law 6), rose beryl `#E9B5A6` (law 7), carnelian `#BC4A1E`
+(law 8), aquamarine `#7FD4CF` (law 9), jade `#6E9C7F` (law 10), diamond `#F2F2EC` (Koornif, blessing)
+and obsidian `#121212` (Arkoor, cursing). No stone is left open.
 
 Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
 [07](canon/07-open-questions.md) (A2).

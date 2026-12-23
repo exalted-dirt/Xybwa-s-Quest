@@ -274,9 +274,26 @@ of this stone is clear and flowing — shallows you can see the bottom of, not a
 blue kind of beryl, and the ephod's tenth stone, *tarshish* (Ex 28:20), is **beryl** in the KJV, ESV, CSB
 and NASB (**topaz** in the NIV); the canon does not claim that stone for aquamarine. **[I]**
 
+**[C] The seventh law's stone is pale peach-pink rose beryl** — your call, 2026-12-23. The house that
+keeps the seventh law has no name yet; its stone is **rose beryl** (`#E9B5A6`), pale peach-pink and
+translucent. The seventh law guards a promise made with the body — the Bible's marriage words are "the
+two shall become one flesh" (Gen 2:24) — so the stone is the colour of skin and blush. It is not the
+colour of Vrak skin: the blush shows on every skin, and it is the body's honest colour. Law 7 is the
+honest body, as law 9 is the honest word. **[I]**
+
+**[C] Rose beryl is the stone's name** — your call, 2026-12-23. Pink-to-peach beryl has been called
+morganite since 1910, after the financier J. P. Morgan; the canon uses the plain name instead, rose
+beryl. It is a beryl, the same mineral family as emerald and aquamarine, so laws 7 and 9 are both
+beryls; their colours keep them apart. **[I]** On the map the rose leads and the peach is the undertone,
+so the fill reads pink and stays apart from cream ground, honey amber and blood-red ruby.
+
+**[C] Rose beryl stands outside the ephod list** — your call, 2026-12-23, like the moonstone and the
+aquamarine. No stone of the ephod is pink, and the canon claims no ephod stone for rose beryl. **[I]**
+
 **[C] The ephod is a parallel, not a rule** — your call, 2026-12-22. This is not Israel: the canon draws
 its stones from the ephod's twelve where the parallel serves, not by obligation. Moonstone is not in most
-ephod lists, and aquamarine is not on the ephod list at all; the canon keeps both anyway.
+ephod lists, aquamarine is not on the ephod list at all, and rose beryl (pink beryl) is not in the ephod
+either; the canon keeps all three anyway.
 
 **[I] And the ephod parallel stays honest by staying partial.** Where the parallel serves, the houses draw
 from the twelve of the ephod — ruby for Nifkhad, gold topaz for Arkap, amethyst for the third law's
@@ -289,7 +306,7 @@ in two readings, and the canon lets both stand.) The cursing stone stands outsid
 stone the priest never wore. Same distinction the arithmetic already makes: ten parts of the law, two
 marks on the crossing.
 
-**[?] Still open:** the other two law-stones. Both gateway stones are named above.
+**[?] Still open:** the other law-stone (the eighth). Both gateway stones are named above.
 
 ### The two gateway tribes **[C]** — 2026-11-22
 

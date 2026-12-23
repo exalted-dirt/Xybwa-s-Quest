@@ -2418,6 +2418,25 @@ beryl, and the ephod's tenth stone, *tarshish* (Ex 28:20), is "beryl" in the KJV
 Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
 [07](canon/07-open-questions.md) (A2).
 
+### 2026-12-23 — The seventh law's stone is pale peach-pink rose beryl.
+
+**[C]** The stone of the seventh law's house (unnamed) is **pale peach-pink rose beryl** (`#E9B5A6`) —
+your call. The seventh law guards a promise made with the body, and the Bible's marriage words are "the
+two shall become one flesh" (Gen 2:24). So the stone is the colour of skin and blush, not the colour of
+Vrak skin: the blush shows on every skin, and it is the body's honest colour. Law 7 is the honest body,
+as law 9 is the honest word. On the map the rose leads and the peach is the undertone, so the fill
+reads pink and stays apart from cream ground, honey amber and blood-red ruby.
+
+**[C] Its name is rose beryl** — your call. Pink-to-peach beryl has been called morganite since 1910,
+after the financier J. P. Morgan; the canon uses the plain name, rose beryl. It is a beryl, the same
+family as emerald and aquamarine, so laws 7 and 9 are both beryls; colour keeps them apart.
+
+**[C] It stands outside the ephod list** — your call, like the moonstone and the aquamarine. No stone
+of the ephod is pink, and the canon claims no ephod stone for rose beryl.
+
+Recorded in [05](canon/05-religion-artifacts-factions.md) (the stones, the ephod parallel) and
+[07](canon/07-open-questions.md) (A2).
+
 ## House rules for future canon
 
 - Copilot's output is a *draft*, not a source. Anything Copilot volunteered that you did not
